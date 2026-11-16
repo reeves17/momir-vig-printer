@@ -6,3 +6,6 @@ __pycache__/
 # Generated card data, art and rendered slips (rebuild with `momir build-data` / `momir build-art`)
 data/
 cad/vendor/
+
+# Per-device settings (copy from deploy/momir.ini.example)
+momir.ini

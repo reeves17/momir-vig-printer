@@ -12,6 +12,7 @@ dependencies = ["Pillow>=10.1"]
 [project.optional-dependencies]
 dev = ["pytest>=7"]
 cad = ["manifold3d>=3", "numpy"]
+pi = ["pyserial>=3.5"]   # gpiozero + lgpio come from apt on Raspberry Pi OS
 
 [project.scripts]
 momir = "momir.cli:main"

@@ -7,6 +7,12 @@
     momir roll 4                roll a random MV-4 creature and save its slip PNG
     momir render "Card Name"    render a specific card
     momir samples               render the edge-case set into data/samples/
+
+On the Pi (or with --mock on a computer):
+    momir run                   the Momir box: knob, display, printer
+    momir print 4               roll one MV-4 creature and print it (bench test)
+    momir print-test            print a heat/density test pattern
+    momir display-test          show 123456 and every digit on the TM1637
 """
 
 from __future__ import annotations
@@ -21,6 +27,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 from . import art, paths, pool, render, scryfall, verify
+from . import config as configmod
 from .db import CardDB, write_db
 
 
@@ -183,6 +190,108 @@ def _slug(name: str) -> str:
     return "".join(ch.lower() if ch.isalnum() else "-" for ch in name.split(" // ")[0]).strip("-")[:40]
 
 
+# --------------------------------------------------------------------------- hardware (Pi) commands
+
+
+def _printer(cfg, mock: bool):
+    from .printer import EscPosPrinter, PreviewPrinter, PrinterSettings, SerialTransport
+    if mock:
+        return PreviewPrinter(paths.SAMPLES_DIR / "printed")
+    settings = PrinterSettings(band_rows=cfg.band_rows, feed_lines=cfg.feed_lines,
+                               max_rows_per_sec=cfg.max_rows_per_sec, heat=cfg.heat, density=cfg.density)
+    return EscPosPrinter(SerialTransport(cfg.port, cfg.baud), settings)
+
+
+def _display(cfg, mock: bool):
+    from .display import ConsoleDisplay, gpio_tm1637
+    if mock:
+        return ConsoleDisplay()
+    return gpio_tm1637(cfg.tm1637_clk, cfg.tm1637_dio, cfg.brightness, cfg.digit_order)
+
+
+def cmd_run(a) -> int:
+    import logging
+    import queue
+
+    from .app import MomirApp, system_shutdown
+    from .controls import KEY_HELP, GpioKnob, KeyboardKnob
+
+    logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s")
+    cfg = configmod.load(a.config)
+    events = queue.Queue()
+    display = _display(cfg, a.mock)
+    display.show("boot")
+    printer = _printer(cfg, a.mock)
+    if a.mock:
+        knob = KeyboardKnob(events)
+        print(KEY_HELP, flush=True)
+    else:
+        knob = GpioKnob(events, cfg.encoder_clk, cfg.encoder_dt, cfg.encoder_sw,
+                        cfg.hold_s, cfg.off_s, cfg.encoder_reverse)
+    shutdown = (lambda: print("(mock) would shut down", flush=True)) if a.mock else system_shutdown(cfg.shutdown_command)
+    app = MomirApp(CardDB(paths.DB_PATH), printer, display, start_mv=cfg.start_mv,
+                   include_funny=cfg.include_funny, art=cfg.art, fixed_length=cfg.fixed_length,
+                   lockout_s=cfg.lockout_s, hold_s=cfg.hold_s, off_s=cfg.off_s, shutdown=shutdown)
+    try:
+        app.run(events)
+    except KeyboardInterrupt:
+        pass
+    finally:
+        knob.close()
+        if not app.shutting_down:   # leave "OFF" showing while the Pi powers down
+            display.close()
+        printer.close()
+    return 0
+
+
+def cmd_print(a) -> int:
+    from .app import MomirApp
+    cfg = configmod.load(a.config)
+    from .display import ConsoleDisplay
+    printer = _printer(cfg, a.mock)
+    app = MomirApp(CardDB(paths.DB_PATH), printer, ConsoleDisplay(), start_mv=a.mv,
+                   include_funny=cfg.include_funny, art=cfg.art and not a.no_art,
+                   fixed_length=cfg.fixed_length, threaded=False)
+    t0 = time.time()
+    app.print_random()
+    print(f"{app.last_name}: sent in {time.time() - t0:.1f}s")
+    if a.mock:
+        print(f"saved {printer.printed[-1]}")
+    printer.close()
+    return 0
+
+
+def cmd_print_test(a) -> int:
+    from .printer import test_pattern
+    cfg = configmod.load(a.config)
+    printer = _printer(cfg, a.mock)
+    t0 = time.time()
+    printer.print_image(test_pattern())
+    print(f"test pattern sent in {time.time() - t0:.1f}s (baud {cfg.baud})")
+    if a.mock:
+        print(f"saved {printer.printed[-1]}")
+    printer.close()
+    return 0
+
+
+def cmd_display_test(a) -> int:
+    from .display import SEGMENTS, encode
+    cfg = configmod.load(a.config)
+    d = _display(cfg, a.mock)
+    d.show("123456")
+    print("showing 123456 - if the digits are out of order, set [display] digit_order")
+    time.sleep(3)
+    if hasattr(d, "write_raw"):
+        for seg in (0x01, 0x02, 0x04, 0x08, 0x10, 0x20, 0x40, 0x80):
+            d.write_raw([seg] * len(cfg.digit_order))
+            time.sleep(0.4)
+    for text in (" 3.4533", "16.   1", "14.  --", "PrInt", "rEPr", " OFF"):
+        d.show(text)
+        time.sleep(1.0)
+    d.close()
+    return 0
+
+
 def main(argv=None) -> int:
     p = argparse.ArgumentParser(prog="momir", description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = p.add_subparsers(dest="cmd", required=True)
@@ -222,6 +331,19 @@ def main(argv=None) -> int:
             s.add_argument("--out", type=Path)
         s.add_argument("--no-art", action="store_true")
         s.add_argument("--scale", type=int, default=1, help="upscale PNG for on-screen viewing")
+        s.set_defaults(fn=fn)
+
+    for name, fn, help_ in (("run", cmd_run, "run the Momir box (knob, display, printer)"),
+                            ("print", cmd_print, "roll one creature and print it"),
+                            ("print-test", cmd_print_test, "print a heat/density test pattern"),
+                            ("display-test", cmd_display_test, "exercise the TM1637 display")):
+        s = sub.add_parser(name, help=help_)
+        if name == "print":
+            s.add_argument("mv", type=int)
+            s.add_argument("--no-art", action="store_true")
+        s.add_argument("--mock", action="store_true",
+                       help="no hardware: keyboard knob, console display, slips saved as PNGs")
+        s.add_argument("--config", type=Path, help="INI file (default momir.ini or $MOMIR_CONFIG)")
         s.set_defaults(fn=fn)
 
     a = p.parse_args(argv)

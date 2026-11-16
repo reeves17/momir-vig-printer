@@ -1,0 +1,50 @@
+# Momir printer settings. Copy to momir.ini (next to pyproject.toml) and change what you need;
+# anything left out uses the default shown here.
+
+[printer]
+# The Pi's hardware UART on GPIO14 (pin 8). See docs/pi-setup.md for enabling it.
+port = /dev/serial0
+# Must match the printer. Its self-test page (hold FEED while powering on) shows the baud rate.
+# 9600 baud = ~25 s per slip with art; 115200 = ~2-3 s. Raise it on the printer if you can.
+baud = 9600
+# Raster rows per GS v 0 command. Lower it if the printer garbles images.
+band_rows = 24
+# Blank lines fed after each slip so it clears the tear bar.
+feed_lines = 3
+# Only needed at high baud rates if the printer drops data: rows per second to send (0 = off).
+max_rows_per_sec = 0
+# Optional darkness tuning (CSN-A2-family commands; not every printer supports them).
+# heat = max heating dots, heating time, heating interval   e.g. 11, 120, 40
+heat =
+density =
+# Print every slip at a fixed 88 mm (card length) and include dithered art.
+fixed_length = yes
+art = yes
+
+[gpio]
+# BCM numbers (not physical pin numbers). Defaults match docs/hardware.md.
+encoder_clk = 17
+encoder_dt = 27
+encoder_sw = 22
+# Set to yes if turning clockwise lowers the mana value.
+encoder_reverse = no
+tm1637_clk = 23
+tm1637_dio = 24
+
+[display]
+# 0-7
+brightness = 4
+# Board position of each digit, left to right. Run `momir display-test`; if "123456" is
+# scrambled, change this (common alternative: 0 1 2 3 4 5).
+digit_order = 2 1 0 5 4 3
+
+[app]
+start_mv = 3
+# Include the black-border Unfinity-style cards that are legal in eternal formats.
+include_funny = yes
+# Seconds after a print before the button works again (stops accidental double prints).
+lockout_s = 2.0
+# Hold the knob this long to reprint the last slip, and this long to shut down.
+hold_s = 1.5
+off_s = 5.0
+shutdown_command = sudo systemctl poweroff

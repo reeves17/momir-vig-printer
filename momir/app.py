@@ -1,0 +1,148 @@
+"""The Momir box: knob in, slips out.
+
+    turn          change mana value (0-16); display shows "MV.POOL", e.g. " 3.4533"
+    press         roll a random creature with that MV and print it
+    hold ~2 s     reprint the last slip (someone lost theirs)
+    hold ~5 s     shut the Pi down (display shows "OFF")
+
+Printing runs on a worker thread so the knob stays responsive; presses during a
+print, or within `lockout_s` of the last one, are ignored (no double prints).
+"""
+
+from __future__ import annotations
+
+import logging
+import queue
+import secrets
+import subprocess
+import threading
+import time
+from typing import Callable, List, Optional
+
+from PIL import Image
+
+from . import render
+from .controls import Event
+from .db import MAX_MV, CardDB
+from .display import mv_text
+
+log = logging.getLogger("momir")
+
+
+class MomirApp:
+    def __init__(self, db: CardDB, printer, display, *, start_mv: int = 3, include_funny: bool = True,
+                 art: bool = True, fixed_length: bool = True, lockout_s: float = 2.0,
+                 hold_s: float = 1.5, off_s: float = 5.0,
+                 shutdown: Optional[Callable[[], None]] = None, rng=None,
+                 clock: Callable[[], float] = time.monotonic, threaded: bool = True):
+        self.db, self.printer, self.display = db, printer, display
+        self.include_funny, self.art, self.fixed_length = include_funny, art, fixed_length
+        self.lockout_s, self.hold_s, self.off_s = lockout_s, hold_s, off_s
+        self.shutdown = shutdown or (lambda: None)
+        self.rng = rng or secrets.SystemRandom()
+        self.clock, self.threaded = clock, threaded
+        self.counts = db.counts(include_funny)
+        self.mv = max(0, min(MAX_MV, start_mv))
+        self.last_slip: Optional[Image.Image] = None
+        self.last_name: Optional[str] = None
+        self.busy = False
+        self._last_print_at = -1e9
+        self._lock = threading.Lock()
+        self.history: List[str] = []
+        self.running = True
+        self.shutting_down = False
+        self.refresh()
+
+    # ------------------------------------------------------------------ display
+    def refresh(self) -> None:
+        if not self.busy:
+            self.display.show(mv_text(self.mv, self.counts.get(self.mv, 0)))
+
+    # ------------------------------------------------------------------ events
+    def handle(self, ev: Event) -> None:
+        if ev.kind == "turn":
+            self.mv = max(0, min(MAX_MV, self.mv + int(ev.value)))
+            self.refresh()
+        elif ev.kind == "press":
+            self.print_random()
+        elif ev.kind == "hold":
+            self.reprint()
+        elif ev.kind == "holding":
+            if not self.busy and ev.value >= self.hold_s:
+                self.display.show(" OFF" if ev.value >= self.off_s else "rEPr")
+        elif ev.kind == "off":
+            self.display.show(" OFF")
+            log.info("shutting down")
+            self.running = False
+            self.shutting_down = True
+            self.shutdown()
+        elif ev.kind == "quit":
+            self.running = False
+
+    def run(self, events: "queue.Queue[Event]") -> None:
+        while self.running:
+            try:
+                ev = events.get(timeout=0.5)
+            except queue.Empty:
+                continue
+            self.handle(ev)
+
+    # ------------------------------------------------------------------ printing
+    def _may_print(self) -> bool:
+        if self.busy:
+            return False
+        return self.clock() - self._last_print_at >= self.lockout_s
+
+    def print_random(self) -> None:
+        if not self._may_print():
+            log.info("press ignored (busy or within lockout)")
+            return
+        card = self.db.roll(self.mv, self.rng, self.include_funny)
+        if card is None:
+            slip, name = render.render_no_creature(self.mv, self.fixed_length), f"(no creature at MV {self.mv})"
+        else:
+            art = render.load_art(card["oracle_id"]) if self.art else None
+            pool = self.counts.get(self.mv, 0)
+            slip, name = render.render_card(card, art, pool, self.fixed_length), card["name"]
+        log.info("MV %d -> %s", self.mv, name)
+        self.history.append(name)
+        self.last_slip, self.last_name = slip, name
+        self._send(slip)
+
+    def reprint(self) -> None:
+        if self.last_slip is None:
+            self.refresh()
+            return
+        if not self._may_print():
+            return
+        log.info("reprint %s", self.last_name)
+        self._send(self.last_slip)
+
+    def _send(self, slip: Image.Image) -> None:
+        self.busy = True
+        self._last_print_at = self.clock()
+        self.display.show("PrInt")
+        if self.threaded:
+            threading.Thread(target=self._print_job, args=(slip,), daemon=True).start()
+        else:
+            self._print_job(slip)
+
+    def _print_job(self, slip: Image.Image) -> None:
+        try:
+            with self._lock:
+                self.printer.print_image(slip)
+        except Exception:
+            log.exception("print failed")
+            self.busy = False
+            self.display.show(" Err")
+            return
+        self.busy = False
+        self._last_print_at = self.clock()      # lockout counts from the end of printing
+        self.refresh()
+
+
+def system_shutdown(command: List[str]) -> Callable[[], None]:
+    def go() -> None:
+        time.sleep(1.0)  # let the display show OFF
+        subprocess.run(command, check=False)
+    return go

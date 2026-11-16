@@ -33,8 +33,9 @@ The original body already fits this build:
    Use the WAGOs, solder, or the plugs if they mate.
 3. Screw the Pi 4 onto the standoffs, with the USB-C port toward the back-wall slot.
 4. Wire the Pi to the printer:
-   - Pi pin 8 (TXD) → printer RX
-   - Pi pin 6 (GND) → printer GND
+   - through the MAX3232 converter: Pi pins 4/6/8 → converter VCC/GND/TXD, then converter
+     DB9 → printer RX and GND
+   - put the converter flat on the floor in front of the Pi with foam tape
 
    Then wire the TM1637 display and the KY-040 knob, as in the wiring section of
    [docs/hardware.md](../docs/hardware.md).
