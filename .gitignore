@@ -5,3 +5,4 @@ __pycache__/
 
 # Generated card data, art and rendered slips (rebuild with `momir build-data` / `momir build-art`)
 data/
+cad/vendor/

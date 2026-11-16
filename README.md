@@ -5,6 +5,8 @@ random creature card with that mana value on a 58 mm thermal printer, as the tok
 
 Background research and the build plan are in
 [reports/Momir Vig printer build guide.md](reports/Momir%20Vig%20printer%20build%20guide.md).
+The battery-powered, all-in-one hardware plan, shopping list and wiring are in
+[docs/hardware.md](docs/hardware.md). The 3D-printable case remix is in [cad/](cad/README.md).
 
 ## Status
 

@@ -11,6 +11,7 @@ dependencies = ["Pillow>=10.1"]
 
 [project.optional-dependencies]
 dev = ["pytest>=7"]
+cad = ["manifold3d>=3", "numpy"]
 
 [project.scripts]
 momir = "momir.cli:main"
