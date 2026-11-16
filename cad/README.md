@@ -1,53 +1,50 @@
-# Case remix: battery version
+# Case remix
 
 A remix of the
 [Momir Basic All-In-One MTG Printer](https://www.printables.com/model/1735878-momir-basic-all-in-one-mtg-printer)
 by **streamie_weenie**, licensed **CC BY-NC-SA 4.0**. The remix files are under the same
 license: credit the original, don't sell it, share remixes alike.
 
+## What to print (plugged-in build)
+
 | Print | File | Notes |
 |---|---|---|
 | Lid | original `enclosure_lid.stl` (Printables, or `cad/vendor/` after running the script) | Unchanged. Printer cutout, TM1637 window and encoder hole. |
-| Body | [`out/body_battery.stl`](out/body_battery.stl) | Remixed. Print it in the original orientation, open side up; no supports. |
-| Battery clamp | [`out/battery_clamp.stl`](out/battery_clamp.stl) | Print as exported, flat face down. |
+| Body | [`out/body_plugin.stl`](out/body_plugin.stl) | Print in the original orientation, open side up; no supports. PLA is fine. |
 
-PETG or ABS/ASA is preferable because a battery lives inside; PLA is acceptable for a box kept
-at room temperature.
+![Plugged-in body, cut away](out/preview_plugin_inside.png)
 
-## What changed in the body
+Changes from the original body:
 
-![Cut-away](out/preview_inside.png)
+- **Pi 4 bosses removed.** The floor under the printer is clear.
+- **Pi 4 port cutouts filled.** That covers the USB-C, two micro-HDMI and audio holes. The
+  **round 11.5 mm power-jack hole is kept** for the designer's panel barrel jack.
+- **Pi Zero 2 W standoffs** (M2.5 heat-set inserts) at the front left. Mount the board with
+  the **GPIO header toward the front**: there is about 45 mm of headroom there for the jumper
+  wires, versus about 6 mm under the printer.
+- The front-right floor is flat. Stick the Pololu regulator and the capacitor there with
+  foam or VHB tape.
 
-- **Pi 4 bosses removed.** The floor under the printer is now free.
-- **Pi 4 port cutouts in the back wall filled.**
-- **Battery pocket** under the printer, 79 × 43 mm inside and 8 mm tall, with wire notches at
-  both ends. Two posts (M2.5 heat-set inserts) hold the **battery clamp** across the cells.
-  Fit a thin foam pad under the clamp if your holder is shorter than 21.5 mm.
-- **Pi Zero 2 W standoffs** (M2.5 inserts) at the front left. Mount the board with the **GPIO
-  header toward the front**: there is ~45 mm of headroom there, versus ~6 mm under the printer.
-- **Charger cradle** at the back right. Two rails with lips hold the 2S USB-C charger board.
-  Slide it in from inside until its USB-C port sits in the new slot in the back wall. A plug
-  recess on the outside lets a USB-C cable seat fully through the 3 mm wall.
-- **16 mm power-button hole** in the right wall, toward the front.
-- The front-right floor is left flat for the BMS, the Pololu regulator and the capacitor. Fix
-  them with VHB/foam tape.
+![Back](out/preview_plugin_back.png)
 
-| Back (USB-C) | Right (power button) | Top (layout) |
-|---|---|---|
-| ![](out/preview_back.png) | ![](out/preview_right.png) | ![](out/preview_top.png) |
+## Assembly order
 
-## Before you print: measure two things
+1. Press heat-set inserts into the 4 Pi standoffs, the 4 lid corners and the lid's display
+   posts.
+2. Mount the barrel jack in the back wall. Solder the jack, the Pololu regulator, the
+   capacitor and the printer power lead together, following the wiring diagram in
+   [docs/hardware.md](../docs/hardware.md).
+3. Plug in the adapter and check the Pololu output reads 5.0 V. Unplug it again.
+4. Mount the Pi Zero and wire 5 V/GND from the regulator to pins 2 and 6, then TXD (pin 8)
+   to the printer's RX.
+5. Mount the display and encoder in the lid and the printer in its cutout. Wire them to the
+   Pi, then close up with the four corner screws.
 
-All dimensions are parameters at the top of [`remix.py`](remix.py).
+## Rebuilding the STLs
 
-1. **Charger board.** Board length, width and thickness go in `CHARGER`. Set
-   `USBC_ABOVE_PCB_BOTTOM` to the height of the USB-C port's centre above the board's underside.
-   The default, 2.85 mm, suits a port soldered on top of a 1.2 mm board.
-2. **Printer depth** below the lid surface goes in `PRINTER_BOTTOM_Z`, which is 76 minus the
-   depth. The default assumes 44 mm. The clamp's top sits at z = 28, so the printer must be no
-   deeper than ~47 mm. The script warns if anything collides.
-
-Then rebuild:
+All dimensions are parameters at the top of [`remix.py`](remix.py). If your printer hangs
+deeper than about 47 mm below the lid surface, set `PRINTER_BOTTOM_Z`; the script warns if
+anything collides.
 
 ```bash
 .venv/bin/pip install -e '.[cad]'
@@ -55,25 +52,24 @@ Then rebuild:
 .venv/bin/python cad/preview.py    # re-renders the preview PNGs
 ```
 
-## Assembly order
+## Battery variant (possible upgrade)
 
-1. Press heat-set inserts into the Pi standoffs, the two clamp posts, the four lid corners and
-   the lid's display posts.
-2. Wire the battery side on the bench first (see the wiring diagram in
-   [docs/hardware.md](../docs/hardware.md)): cells → BMS (B−, BM, B+) → P+/P−, then the charger to
-   P+/P−. Charge the pack and check that it reads 8.4 V.
-3. Fit the holder into the pocket and screw the clamp down over it.
-4. Slide in the charger board. Fix the BMS, regulator and capacitor on the front-right floor
-   with tape.
-5. Mount the switch in the right wall. Run P+ → switch → fuse → printer and regulator.
-6. Mount the Pi Zero. Connect the regulator's 5 V to pin 2 and GND to pin 6. Connect TXD
-   (pin 8) to printer RX.
-7. Mount the display and encoder in the lid and the printer in its cutout. Wire them to the
-   Pi, then close up with the four corner screws.
+`out/body_battery.stl` and `out/battery_clamp.stl` make a battery version. It adds:
+
+- a 2 × 18650 pocket under the printer, with a clamp bar;
+- a slide-in cradle for a 2S USB-C charger board, lined up with a USB-C slot in the back wall;
+- a 16 mm power-button hole in the right wall.
+
+The parts it needs are listed at the end of [docs/hardware.md](../docs/hardware.md). Before
+printing it, measure the charger board and set `CHARGER` and `USBC_ABOVE_PCB_BOTTOM`.
+
+| Inside | Back | Right |
+|---|---|---|
+| ![](out/preview_battery_inside.png) | ![](out/preview_battery_back.png) | ![](out/preview_battery_right.png) |
 
 ## Not yet verified
 
-- The remix has not been printed. The clearances come from the original STL plus the part
+- Neither remix has been printed. The clearances come from the original STL plus the part
   dimensions in the parameters.
 - The original files were measured from the copy in
   [MoritzHayden/momir-basic-printer](https://github.com/MoritzHayden/momir-basic-printer/tree/main/stl),

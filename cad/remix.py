@@ -4,8 +4,11 @@ Original: https://www.printables.com/model/1735878-momir-basic-all-in-one-mtg-pr
 by streamie_weenie, CC BY-NC-SA 4.0. This remix and its STLs are released under
 the same license (non-commercial, share-alike, credit the original).
 
-What changes (the lid is used unmodified):
-  * body: Pi 4 bosses removed; old Pi 4 port cutouts in the back wall filled;
+Two body variants (the lid is used unmodified for both):
+  * body_plugin (the current build): runs from a 9 V wall adapter through the
+    designer's power-jack hole. Pi 4 bosses removed, Pi 4 port cutouts filled,
+    Pi Zero 2 W standoffs at the front.
+  * body_battery (possible later upgrade): Pi 4 bosses removed; old Pi 4 port cutouts in the back wall filled;
     battery pocket for a 2x18650 holder under the printer, with two posts for a
     clamp bar; Pi Zero 2 W standoffs at front-left; a slide-in cradle for a 2S
     USB-C charger board whose port lines up with a new slot in the back wall;
@@ -221,6 +224,20 @@ def build_body(body: m3.Manifold) -> m3.Manifold:
     return body
 
 
+JACK_HOLE_X = (40.5, 52.0)   # the designer's power-jack opening in the back wall (kept in the plugged-in body)
+
+
+def build_body_plugin(body: m3.Manifold) -> m3.Manifold:
+    """Plugged-in variant: the original body with a Pi Zero 2 W instead of a Pi 4.
+
+    Keeps the designer's power-jack hole; removes the Pi 4 bosses; fills the Pi 4
+    port cutouts (USB-C, 2x micro-HDMI, audio); adds Pi Zero standoffs at the front.
+    """
+    body -= box(-40, 30, FLOOR, 40, IN_Y1 - 0.5, FLOOR + 6)
+    body += box(-30, IN_Y1, FLOOR, JACK_HOLE_X[0] - 4.0, OUT_Y1, 18)
+    return body + pi_standoffs()
+
+
 def build_clamp() -> m3.Manifold:
     (ax, ay), (bx, by) = clamp_post_positions()
     span = by - ay
@@ -257,9 +274,12 @@ def check_fit() -> list:
 def main() -> int:
     fetch_originals()
     body = load_stl(VENDOR / "enclosure_body.stl")
-    out_body = build_body(body)
-    clamp = build_clamp()
-    for name, solid in (("body_battery.stl", out_body), ("battery_clamp.stl", clamp)):
+    parts = (
+        ("body_plugin.stl", build_body_plugin(body)),
+        ("body_battery.stl", build_body(body)),
+        ("battery_clamp.stl", build_clamp()),
+    )
+    for name, solid in parts:
         if solid.status() != m3.Error.NoError:
             print(f"{name}: {solid.status()}", file=sys.stderr)
             return 1

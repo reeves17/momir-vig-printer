@@ -108,20 +108,35 @@ def phantoms():
     ]
 
 
+def cutaway(body):
+    """Drop the front and right walls above the floor so the inside is visible."""
+    return (body - R.box(-80, -10, R.FLOOR + 0.01, 90, R.IN_Y0 + 0.01, 90)
+            - R.box(R.IN_X1 - 0.01, -10, R.FLOOR + 0.01, 90, 110, 90))
+
+
 def main():
+    grey = (205, 205, 210)
+    ph = [(tris_of(s), c) for s, c in phantoms()]
+    holder, pi, header, charger, printer, clamp = ph
+
+    # plugged-in variant (current build)
+    plug = R.load_stl(R.OUT / "body_plugin.stl")
+    reg = (tris_of(R.box(25, 10, R.FLOOR, 43, 30, R.FLOOR + 4)), (150, 60, 160))   # Pololu regulator (taped)
+    render([(tris_of(cutaway(plug)), grey), pi, header, printer, reg], 40, 28, OUT / "preview_plugin_inside.png",
+           title="plugged-in: Pi Zero (green), 5 V regulator (purple), printer (orange); jack hole in back wall")
+    render([(tris_of(plug), grey)], 180, 10, OUT / "preview_plugin_back.png",
+           title="plugged-in back: original 11.5 mm power-jack hole, Pi 4 port holes filled")
+
+    # battery variant (possible upgrade)
     body = R.load_stl(R.OUT / "body_battery.stl")
     body_t = tris_of(body)
-    ph = [(tris_of(s), c) for s, c in phantoms()]
-    grey = (205, 205, 210)
-    # cut-away: drop the front/right walls above the floor for the inside views
-    cut = body - R.box(-80, -10, R.FLOOR + 0.01, 90, R.IN_Y0 + 0.01, 90) - R.box(R.IN_X1 - 0.01, -10, R.FLOOR + 0.01, 90, 110, 90)
-    render([(body_t, grey)] + ph[:4] + ph[5:], 0, 89.9, OUT / "preview_top.png",
-           title="top (front at bottom): holder (blue), Pi Zero (green), charger (red), clamp (grey)")
-    render([(tris_of(cut), grey)] + ph, 40, 28, OUT / "preview_inside.png",
-           title="cut-away from front-right; printer (orange) hangs from the lid")
-    render([(body_t, grey)], 180, 10, OUT / "preview_back.png", title="back: USB-C charge port")
-    render([(body_t, grey)], 90, 10, OUT / "preview_right.png", title="right side: 16 mm power button")
-    render([(tris_of(R.build_clamp()), (120, 120, 130))], 30, 35, OUT / "preview_clamp.png", size=500,
+    render([(body_t, grey), holder, pi, header, charger, clamp], 0, 89.9, OUT / "preview_battery_top.png",
+           title="battery top (front at bottom): holder (blue), Pi Zero (green), charger (red), clamp (grey)")
+    render([(tris_of(cutaway(body)), grey)] + ph, 40, 28, OUT / "preview_battery_inside.png",
+           title="battery cut-away from front-right; printer (orange) hangs from the lid")
+    render([(body_t, grey)], 180, 10, OUT / "preview_battery_back.png", title="battery back: USB-C charge port")
+    render([(body_t, grey)], 90, 10, OUT / "preview_battery_right.png", title="battery right side: 16 mm power button")
+    render([(tris_of(R.build_clamp()), (120, 120, 130))], 30, 35, OUT / "preview_battery_clamp.png", size=500,
            title="battery clamp (print as shown)")
 
 
