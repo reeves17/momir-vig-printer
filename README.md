@@ -5,8 +5,8 @@ random creature card with that mana value on a 58 mm thermal printer, as the tok
 
 Background research and the build plan are in
 [reports/Momir Vig printer build guide.md](reports/Momir%20Vig%20printer%20build%20guide.md).
-The hardware plan (plugged into a 9 V adapter, all in one box), shopping list and wiring are in
-[docs/hardware.md](docs/hardware.md). The 3D-printable case remix is in [cad/](cad/README.md).
+The hardware plan (Pi 4 and printer in one box, two wall plugs) and the shopping list with
+links and wiring are in [docs/hardware.md](docs/hardware.md). Case notes and remixes are in [cad/](cad/README.md).
 
 ## Status
 
@@ -15,9 +15,9 @@ The hardware plan (plugged into a 9 V adapter, all in one box), shopping list an
 | 1. Data | Card index, art pre-dithering, slip renderer, per-MV count checks, PNG dry runs | **done** |
 | 2. Bench print | Pi + printer on a 9 V 2 A adapter; ESC/POS output; tune heat/gamma | next |
 | 3. Controls | KY-040 encoder (press to print), TM1637 six-digit display | |
-| 4. Power | 9 V adapter → panel jack → printer; Pololu 5 V regulator → Pi | |
+| 4. Power | 9 V adapter → panel jack → printer; official USB-C supply → Pi 4 | |
 | 5. Hardening | Read-only root, fast boot, sync job | |
-| 6. Enclosure | Print `cad/out/body_plugin.stl` + the original lid; assemble | designed |
+| 6. Enclosure | Print the designer's original body + lid (Printables 1735878); assemble | ready to print |
 
 ## Setup (PC)
 

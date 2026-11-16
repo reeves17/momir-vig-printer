@@ -4,11 +4,12 @@ Original: https://www.printables.com/model/1735878-momir-basic-all-in-one-mtg-pr
 by streamie_weenie, CC BY-NC-SA 4.0. This remix and its STLs are released under
 the same license (non-commercial, share-alike, credit the original).
 
-Two body variants (the lid is used unmodified for both):
-  * body_plugin (the current build): runs from a 9 V wall adapter through the
-    designer's power-jack hole. Pi 4 bosses removed, Pi 4 port cutouts filled,
-    Pi Zero 2 W standoffs at the front.
-  * body_battery (possible later upgrade): Pi 4 bosses removed; old Pi 4 port cutouts in the back wall filled;
+The current build (Pi 4, two wall plugs) prints the ORIGINAL body and lid unchanged.
+This script generates two alternative bodies (the lid is used unmodified for both):
+  * body_plugin: Pi Zero 2 W on one 9 V plug through the designer's power-jack
+    hole. Pi 4 bosses removed, Pi 4 port cutouts filled, Pi Zero standoffs at
+    the front.
+  * body_battery: Pi 4 bosses removed; old Pi 4 port cutouts in the back wall filled;
     battery pocket for a 2x18650 holder under the printer, with two posts for a
     clamp bar; Pi Zero 2 W standoffs at front-left; a slide-in cradle for a 2S
     USB-C charger board whose port lines up with a new slot in the back wall;

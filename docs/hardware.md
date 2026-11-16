@@ -1,103 +1,93 @@
 # Hardware: plugged-in all-in-one build
 
-One box holds the printer, the knob and display, and a Pi Zero 2 W. A single 9 V wall adapter
-plugs into the back. The case is the
+One box holds the printer, the knob and display, and a Raspberry Pi 4. This follows the case
+designer's own setup:
 [Momir Basic All-In-One MTG Printer](https://www.printables.com/model/1735878-momir-basic-all-in-one-mtg-printer)
-by streamie_weenie (CC BY-NC-SA 4.0), with a small remix of the body to suit a Pi Zero. For
-printing and assembly, see [cad/README.md](../cad/README.md).
+by streamie_weenie (CC BY-NC-SA 4.0). **Print their body and lid unchanged.** For assembly
+notes, see [cad/README.md](../cad/README.md).
+
+Prices, stock and links were checked on **2026-11-16**. Prices move, so recheck them when you
+order.
 
 ## Design decisions
 
-- **Mains power, one cable.** A 9 V adapter feeds the printer directly. A small 5 V regulator
-  inside powers the Pi from the same 9 V, so only one adapter is needed. This matches the case
-  designer's setup, which used a 9 V supply and a panel power jack. Going battery-free cuts
-  about 8 parts. The battery design is kept as a possible upgrade at the end of this doc.
-- **Printer: Maikrt micro panel printer, 5–9 V, TTL.** It fits the lid cutout, and the designer
-  runs it on 9 V. Maikrt also sells a 12–24 V version and RS232-only versions. Neither works
-  here, so check before buying.
-- **Display: TM1637 six-digit 7-segment**, in the lid as designed. It can show the mana value
-  and pool size, for example `3 4533`. **Input:** KY-040 rotary encoder; press the knob to
-  print.
-- **Controller: Raspberry Pi Zero 2 W.** It is cheaper and smaller than the designer's Pi 4B
-  and runs the same Pi OS and Python. The remixed body moves it to the front of the floor,
-  where there's headroom for the GPIO wires.
+- **Two wall plugs, no internal power electronics.** The original body's back wall has exactly
+  two openings that go all the way through:
+  - a round 11.5 mm hole for a panel barrel jack, which takes **9 V for the printer**;
+  - a 12 × 6.5 mm slot in line with the Pi 4's USB-C port, so the **official Pi power supply
+    plugs straight into the Pi from outside**.
+
+  So there is no regulator, capacitor or power splicing inside the box.
+- **Raspberry Pi 4 Model B 1GB.** It is the board the case was designed around: the standoffs
+  and power slot line up. The Pi Zero 2 W was the original plan, but it is sold out at every
+  US retailer checked (PiShop, Adafruit, CanaKit, Digi-Key). Digi-Key expects stock on
+  2027-03-22. A Pi Zero version of the body (`cad/out/body_plugin.stl`) is kept for if that
+  changes.
+- **Printer: Maikrt MC206H, 5–9 V.** It fits the lid cutout and is the designer's choice. It
+  ships in **RS232 mode**; the seller explains how to switch it to **TTL**, which the Pi needs.
+- **Display: TM1637 six-digit 7-segment.** It fits the lid window. **Input:** KY-040 rotary
+  encoder; press the knob to print.
 
 ## Shopping list
 
-Prices are rough 2026 US street prices; check them when you order. Links marked *designer* are
-the case designer's own picks from the Printables page.
+### Amazon (10 items, ≈ $155)
 
-### The printer and electronics
-
-| # | Part | Qty | Notes | ≈ Price |
+| # | Part | Link | Price | Notes |
 |---|---|---|---|---|
-| 1 | **Maikrt micro thermal printer, 58 mm, 5–9 V, TTL** ([designer](https://a.co/d/084x9ME8)) | 1 | Choose the **TTL** option. If the listing says 12–24 V or only RS232, ask the seller for the 5–9 V TTL version ([Maikrt sells both](https://www.desertcart.ae/products/477964540-maikrt-embedded-thermal-printer-1224v-micro-thermal-receipt-printer-serial.md)). Read the label when it arrives. | $25–35 |
-| 2 | 57 × 30 mm thermal paper rolls | 1 pack | BPA-free or phenol-free if you can get it | $8–12 |
-| 3 | [Raspberry Pi Zero 2 W](https://www.raspberrypi.com/products/raspberry-pi-zero-2-w/), **with soldered header** ("WH") | 1 | From an approved reseller | $15–21 |
-| 4 | microSD card, 32 GB, high-endurance (SanDisk High Endurance / Samsung PRO Endurance) | 1 | Copes better with being unplugged without a shutdown | $8–12 |
-| 5 | TM1637 six-digit 7-segment display ([designer](https://a.co/d/0i4ZHFOE)) | 1 | Fits the lid window | $5–8 |
-| 6 | KY-040 rotary encoder module and knob ([designer](https://a.co/d/0fwzslud)) | 1 | Multi-packs are fine | $5–8 |
+| 1 | Maikrt MC206H thermal printer, 5–9 V | [amazon.com/dp/B09YGVPPWV](https://www.amazon.com/dp/B09YGVPPWV) | $46.88 | **After ordering, message the seller for the RS232 → TTL switch.** Box includes power cable, serial cable, USB cable and 1 roll. |
+| 2 | 58 mm × 30 mm thermal paper, 10 rolls | [amazon.com/dp/B01FVPNHC6](https://www.amazon.com/dp/B01FVPNHC6) | $15.28 | 30 mm roll diameter fits the printer. 50 ft rolls are too fat. |
+| 3 | TM1637 six-digit 7-segment display | [a.co/d/0i4ZHFOE](https://a.co/d/0i4ZHFOE) | $9.41 | Designer's pick; only 5 were left on 2026-11-16 |
+| 4 | KY-040 rotary encoder with knob, 8-pack | [a.co/d/0fwzslud](https://a.co/d/0fwzslud) | $12.99 | Designer's pick |
+| 5 | DC5521 panel-mount barrel jack, 4-pack | [a.co/d/06h4u6wR](https://a.co/d/06h4u6wR) | $8.98 | Designer's pick; fits the 11.5 mm hole |
+| 6 | 9 V 3 A power adapter, 5.5 × 2.1 mm (BestCH) | [amazon.com/dp/B0C5TRR5H3](https://www.amazon.com/dp/B0C5TRR5H3) | $12.90 | The printer seller recommends 3 A. The designer's [9 V 2 A](https://a.co/d/09h011AU) ($9.99) is the minimum. Avoid guitar-pedal supplies, which are center-negative. |
+| 7 | SanDisk High Endurance 32 GB microSD | [amazon.com/dp/B07P14QHB7](https://www.amazon.com/dp/B07P14QHB7) | $22.99 | A cheaper option is SanDisk Ultra 32 GB [B00M55C0NS](https://www.amazon.com/dp/B00M55C0NS) ($19.65). |
+| 8 | ELEGOO 120 pcs jumper wires (M-F, M-M, F-F) | [amazon.com/dp/B01EV70C78](https://www.amazon.com/dp/B01EV70C78) | $6.98 | |
+| 9 | M2.5 heat-set inserts, 100 pcs (Ø3.5 × 4 mm) | [amazon.com/dp/B0CS6YVJYD](https://www.amazon.com/dp/B0CS6YVJYD) | $8.99 | Need 12: 4 Pi, 4 display, 4 case |
+| 10 | M2.5 button-head screw kit (4–20 mm) | [amazon.com/dp/B0H4YGZJ47](https://www.amazon.com/dp/B0H4YGZJ47) | $9.99 | |
+| — | *Optional:* WAGO 221 lever-nut assortment, 12 pcs | [amazon.com/dp/B0CJ5QF4Z2](https://www.amazon.com/dp/B0CJ5QF4Z2) | $12.45 | Joins the jack's wires to the printer's power cable without soldering, if their plugs don't mate |
 
-### Power
+### PiShop.us (2 items, ≈ $44 + shipping)
 
-| # | Part | Qty | Notes | ≈ Price |
+| # | Part | Link | Price | Notes |
 |---|---|---|---|---|
-| 7 | 9 V wall adapter, **at least 2 A (3 A is better)**, 5.5 × 2.1 mm plug ([designer](https://a.co/d/09h011AU)) | 1 | The printer draws up to about 2 A while printing, plus about 0.3 A for the Pi. Check the rating on the designer's link. | $9–14 |
-| 8 | Panel-mount barrel jack with leads ([designer's "JST to barrel power jack"](https://a.co/d/06h4u6wR)) | 1 | Goes in the round 11.5 mm hole in the back wall | $5–8 |
-| 9 | [Pololu D24V22F5](https://www.pololu.com/product/2858) 5 V 2.5 A step-down regulator | 1 | Turns 9 V into 5 V for the Pi | $10–13 |
-| 10 | 1000 µF 16 V electrolytic capacitor | 1 | Across the printer's power input to smooth print-head spikes. Cheap insurance. | $1–3 |
+| 11 | Raspberry Pi 4 Model B, 1 GB | [pishop.us/product/raspberry-pi-4-model-b-1gb](https://www.pishop.us/product/raspberry-pi-4-model-b-1gb/) | $35.00 | Amazon charges $78–100. Backup: [Pi 3 B+](https://www.pishop.us/product/raspberry-pi-3-model-b-plus/) ($40) fits the same case. |
+| 12 | Official Raspberry Pi 15 W USB-C power supply (US) | [pishop.us/product/raspberry-pi-15w-power-supply-us-white](https://www.pishop.us/product/raspberry-pi-15w-power-supply-us-white/) | $8.80 | Plugs into the Pi through the slot in the back wall. A Pi 3 B+ uses micro-USB instead. |
 
-### Build supplies
-
-| # | Part | Qty | Notes | ≈ Price |
-|---|---|---|---|---|
-| 11 | M2.5 heat-set insert and screw kit (inserts fit the case's 3.4 mm holes) | ~12 of each | 4 lid corners, 4 display, 4 Pi Zero | $10–15 |
-| 12 | Female-female jumper wires and a little 22 AWG wire | — | Jumpers for signals, 22 AWG for 9 V | $8–10 |
-| 13 | Filament, about 130 g (PLA is fine) | — | Body + lid | — |
+**Total ≈ $199**, plus PiShop shipping (shown at checkout) and filament (≈ 130 g; PLA is
+fine).
 
 ### Tools (if you don't have them)
 
-- **Soldering iron:** for the regulator's pins and the jack and printer power wires. It also
-  presses the heat-set inserts in.
-- **Multimeter:** check that the regulator outputs 5.0 V before connecting the Pi.
-
-The parts come to roughly **$105–140** plus filament.
+- **Soldering iron:** presses in the heat-set inserts, and solders wires if you skip the WAGOs.
+- **Multimeter:** confirms the barrel jack's polarity before you connect the printer.
 
 ## Wiring
 
 ```
-POWER
-  9 V adapter ── panel jack (+) ──┬── printer VH (+)      [1000 µF cap across VH and GND]
-                                  └── Pololu VIN ── Pololu 5V OUT ── Pi pin 2 (5V)
-  panel jack (−) ── common ground: printer GND, Pololu GND, Pi pin 6
+POWER (two separate supplies)
+  9 V adapter ── panel jack ── printer power cable (+ / −)
+  Pi USB-C supply ── Pi 4 USB-C port (through the back-wall slot)
 
-SIGNALS
-  Pi pin 8 (GPIO14 / TXD) ── printer RX (TTL)   printer TX: leave unconnected (idles at 5 V)
+SIGNALS (Pi 4 GPIO header)
+  pin 8  (GPIO14 / TXD) ── printer RX (TTL)     printer TX: leave unconnected (idles at 5 V)
+  pin 6  (GND)          ── printer GND (serial cable)   ← required: the two supplies need a shared ground
   TM1637: CLK ─ pin 16 (GPIO23), DIO ─ pin 18 (GPIO24), VCC ─ pin 1 (3.3 V), GND ─ pin 9
   KY-040: CLK ─ pin 11 (GPIO17), DT ─ pin 13 (GPIO27), SW ─ pin 15 (GPIO22), + ─ pin 17 (3.3 V), GND ─ pin 14
 ```
 
+- **Check the polarity first.** With the 9 V adapter plugged into the panel jack, use a
+  multimeter to find which jack wire is +. Then connect it to the printer's + wire. Do this
+  before the printer is ever connected.
 - Never power the printer from the Pi's 5 V pins; it draws far more than the Pi can supply.
-- Measure the Pololu output (5.0 V) before connecting the Pi. Check the printer label says 5–9 V
-  before connecting the 9 V adapter.
 - These GPIO pins are the defaults the software will use in stage 3.
-- There is no power switch: unplug the adapter to turn it off. Stage 5 makes the Pi's SD card
-  safe to unplug. Until then, use the shutdown action that stage 3 adds.
+- Turning off: unplug both adapters. Stage 3 adds a shutdown action, and stage 5 makes the SD
+  card safe to unplug without one.
 
-## Possible later upgrade: battery power
+## Other options (not the current plan)
 
-The case remix also includes `cad/out/body_battery.stl` and `battery_clamp.stl`. That version
-adds a 2 × 18650 pocket under the printer, a USB-C charge port and a power button. On top of
-this list it needs:
-
-- 2 button-top 18650 cells
-- a holder with a separate lead on each cell
-- a 2S BMS (HX-2S-D20 class)
-- a 1 A 2S USB-C charger board
-- a 16 mm latching button
-- an optional 3 A fuse
-
-The 9 V adapter and jack then aren't needed. A 2S pack runs the 5–9 V printer directly. A
-USB-C power bank was rejected: banks that fit are rare, and they shut off when idle behind a
-button you can't reach. The details are in this file's git history (commit `66a9405`) and in
-[cad/remix.py](../cad/remix.py).
+- **Pi Zero 2 W, single 9 V plug.** Use `cad/out/body_plugin.stl` plus a 5 V buck regulator
+  fed from the 9 V line into the Pi's GPIO 5 V pin. It is cheaper and smaller, but there is no
+  stock until about March 2027.
+- **Battery.** `cad/out/body_battery.stl` and `battery_clamp.stl` take a 2 × 18650 pack with a
+  2S BMS, a USB-C charger board and a 16 mm power button; see [cad/README.md](../cad/README.md).
+  It was set aside to keep the parts list short.

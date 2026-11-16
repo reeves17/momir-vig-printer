@@ -1,67 +1,86 @@
-# Case remix
+# Case
 
-A remix of the
+The case is the
 [Momir Basic All-In-One MTG Printer](https://www.printables.com/model/1735878-momir-basic-all-in-one-mtg-printer)
-by **streamie_weenie**, licensed **CC BY-NC-SA 4.0**. The remix files are under the same
-license: credit the original, don't sell it, share remixes alike.
+by **streamie_weenie**, licensed **CC BY-NC-SA 4.0**. The remixes in this folder are under the
+same license: credit the original, don't sell it, share remixes alike.
 
-## What to print (plugged-in build)
+## What to print (current build: Pi 4, two wall plugs)
 
-| Print | File | Notes |
-|---|---|---|
-| Lid | original `enclosure_lid.stl` (Printables, or `cad/vendor/` after running the script) | Unchanged. Printer cutout, TM1637 window and encoder hole. |
-| Body | [`out/body_plugin.stl`](out/body_plugin.stl) | Print in the original orientation, open side up; no supports. PLA is fine. |
+Print the **original body and lid, unchanged**. Download them from the Printables page, or run
+`.venv/bin/python cad/remix.py` once, which saves them in `cad/vendor/`. Both print as
+oriented without supports, and PLA is fine.
 
-![Plugged-in body, cut away](out/preview_plugin_inside.png)
+The original body already fits this build:
 
-Changes from the original body:
-
-- **Pi 4 bosses removed.** The floor under the printer is clear.
-- **Pi 4 port cutouts filled.** That covers the USB-C, two micro-HDMI and audio holes. The
-  **round 11.5 mm power-jack hole is kept** for the designer's panel barrel jack.
-- **Pi Zero 2 W standoffs** (M2.5 heat-set inserts) at the front left. Mount the board with
-  the **GPIO header toward the front**: there is about 45 mm of headroom there for the jumper
-  wires, versus about 6 mm under the printer.
-- The front-right floor is flat. Stick the Pololu regulator and the capacitor there with
-  foam or VHB tape.
-
-![Back](out/preview_plugin_back.png)
+- Four standoffs for a Pi 4 (58 × 49 mm hole pattern). The Pi sits under the printer, with
+  its GPIO header facing up.
+- A 12 × 6.5 mm slot in the back wall, in line with the Pi 4's USB-C port. The official
+  power supply plugs in from outside.
+- A round 11.5 mm hole in the back wall for the DC5521 panel barrel jack, which brings in
+  9 V for the printer.
+- Three blind pockets on the inside of the back wall, clearing the Pi 4's micro-HDMI and
+  audio ports. They don't go through, so they can't be seen from outside.
 
 ## Assembly order
 
-1. Press heat-set inserts into the 4 Pi standoffs, the 4 lid corners and the lid's display
-   posts.
-2. Mount the barrel jack in the back wall. Solder the jack, the Pololu regulator, the
-   capacitor and the printer power lead together, following the wiring diagram in
+1. Press M2.5 heat-set inserts into:
+   - the 4 Pi standoffs
+   - the 4 corner posts that take the lid screws
+   - the lid's 4 display posts
+2. Mount the panel jack in the round hole. Plug in the 9 V adapter and use a multimeter to
+   find the + wire. Unplug it, then connect the jack to the printer's power cable (+ to +).
+   Use the WAGOs, solder, or the plugs if they mate.
+3. Screw the Pi 4 onto the standoffs, with the USB-C port toward the back-wall slot.
+4. Wire the Pi to the printer:
+   - Pi pin 8 (TXD) → printer RX
+   - Pi pin 6 (GND) → printer GND
+
+   Then wire the TM1637 display and the KY-040 knob, as in the wiring section of
    [docs/hardware.md](../docs/hardware.md).
-3. Plug in the adapter and check the Pololu output reads 5.0 V. Unplug it again.
-4. Mount the Pi Zero and wire 5 V/GND from the regulator to pins 2 and 6, then TXD (pin 8)
-   to the printer's RX.
-5. Mount the display and encoder in the lid and the printer in its cutout. Wire them to the
-   Pi, then close up with the four corner screws.
+5. Mount the display and knob in the lid, and the printer in its cutout. Close up with the
+   four corner screws.
+6. Plug in both adapters: 9 V into the jack, and the Pi supply into the USB-C slot.
 
-## Rebuilding the STLs
+## Remixes kept for other builds
 
-All dimensions are parameters at the top of [`remix.py`](remix.py). If your printer hangs
-deeper than about 47 mm below the lid surface, set `PRINTER_BOTTOM_Z`; the script warns if
-anything collides.
+`remix.py` rebuilds these from the original body. All dimensions are parameters at the top of
+the file, and the script warns about collisions.
 
 ```bash
 .venv/bin/pip install -e '.[cad]'
-.venv/bin/python cad/remix.py      # writes cad/out/*.stl, prints any fit warnings
+.venv/bin/python cad/remix.py      # writes cad/out/*.stl and prints fit warnings
 .venv/bin/python cad/preview.py    # re-renders the preview PNGs
 ```
 
-## Battery variant (possible upgrade)
+### `out/body_plugin.stl`: Pi Zero 2 W, one 9 V plug
 
-`out/body_battery.stl` and `out/battery_clamp.stl` make a battery version. It adds:
+This version is for when the Pi Zero 2 W is back in stock (expected around March 2027).
 
-- a 2 × 18650 pocket under the printer, with a clamp bar;
-- a slide-in cradle for a 2S USB-C charger board, lined up with a USB-C slot in the back wall;
-- a 16 mm power-button hole in the right wall.
+- The Pi 4 bosses are removed, and the Pi 4 port openings are filled.
+- The 11.5 mm jack hole is kept.
+- Pi Zero standoffs are added at the front, where there's room for the jumper wires.
+- It needs a 5 V buck regulator fed from the 9 V line into the Pi's GPIO 5 V pin.
 
-The parts it needs are listed at the end of [docs/hardware.md](../docs/hardware.md). Before
-printing it, measure the charger board and set `CHARGER` and `USBC_ABOVE_PCB_BOTTOM`.
+![Pi Zero body](out/preview_plugin_inside.png)
+
+### `out/body_battery.stl` + `out/battery_clamp.stl`: battery power
+
+- A 2 × 18650 pocket under the printer, with a clamp bar.
+- A slide-in cradle for a 2S USB-C charger board, lined up with a new USB-C slot.
+- A 16 mm power-button hole in the right wall.
+
+The parts it needs are:
+
+- 2 button-top 18650 cells
+- a holder with a separate lead on each cell
+- a 2S BMS
+- a 1 A 2S USB-C charger
+- a 5 V regulator for the Pi
+- a 16 mm latching button
+
+Measure the charger board before printing, and set `CHARGER` and `USBC_ABOVE_PCB_BOTTOM`
+to match.
 
 | Inside | Back | Right |
 |---|---|---|
@@ -69,7 +88,7 @@ printing it, measure the charger board and set `CHARGER` and `USBC_ABOVE_PCB_BOT
 
 ## Not yet verified
 
-- Neither remix has been printed. The clearances come from the original STL plus the part
+- Neither remix has been printed. Their clearances come from the original STL plus the part
   dimensions in the parameters.
 - The original files were measured from the copy in
   [MoritzHayden/momir-basic-printer](https://github.com/MoritzHayden/momir-basic-printer/tree/main/stl),
