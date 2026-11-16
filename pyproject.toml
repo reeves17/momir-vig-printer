@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "momir"
+version = "0.1.0"
+description = "Momir Vig printer: card pool builder, slip renderer and (later) thermal printer driver"
+requires-python = ">=3.9"
+dependencies = ["Pillow>=10.1"]
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[project.scripts]
+momir = "momir.cli:main"
+
+[tool.setuptools]
+packages = ["momir"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
