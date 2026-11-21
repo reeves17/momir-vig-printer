@@ -13,9 +13,9 @@ links and wiring are in [docs/hardware.md](docs/hardware.md). Case notes and rem
 | Stage | What | State |
 |---|---|---|
 | 1. Data | Card index, art pre-dithering, slip renderer, per-MV count checks, PNG dry runs | **done** |
-| 2. Bench print | ESC/POS driver (`momir print`, `print-test`), MAX3232 to the RS232 printer; tune baud/heat | software written; needs hardware |
-| 3. Controls | KY-040 knob (turn / press / hold), TM1637 display (`momir run`, `--mock` without hardware) | software written; needs hardware |
-| 4. Power | 9 V adapter → panel jack → printer; official USB-C supply → Pi 4 | |
+| 2. Bench print | ESC/POS driver (`momir print`, `print-test`); printer wired TTL direct to the Pi at 9600 baud | **done** (2026-11-21) |
+| 3. Controls | KY-040 knob (turn / press / hold), TM1637 display (`momir run`, `--mock` without hardware); starts at boot via systemd | **done** (2026-11-21) |
+| 4. Power | 9 V adapter → panel jack → printer; official USB-C supply → Pi 4 | **done** (bench) |
 | 5. Hardening | Read-only root, fast boot, sync job | |
 | 6. Enclosure | Print the designer's original body + lid (Printables 1735878); assemble | ready to print |
 

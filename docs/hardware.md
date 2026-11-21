@@ -24,10 +24,10 @@ order.
   2027-03-22. A Pi Zero version of the body (`cad/out/body_plugin.stl`) is kept for if that
   changes.
 - **Printer: Maikrt MC206H, 5–9 V.** It fits the lid cutout and is the designer's choice. It
-  ships in **RS232 mode**, and the seller can't be reached to switch it to TTL, so a **MAX3232
-  RS232↔TTL converter board** goes between the Pi and the printer. It turns the Pi's 3.3 V
-  serial into the printer's RS232 levels. No software change is needed. If your printer turns
-  out to already be in TTL mode, skip the converter and wire Pi TX straight to printer RX.
+  The listing says it ships in RS232 mode, but **the unit received on 2026-11-21 is TTL at
+  9600 baud**, per its label and manual. So Pi TX wires straight to printer RX, with no
+  converter. If a printer does turn out to be RS232, a **MAX3232 RS232↔TTL converter board**
+  (item 11) goes in between, and the software doesn't change.
 - **Display: TM1637 six-digit 7-segment.** It fits the lid window. **Input:** KY-040 rotary
   encoder; press the knob to print.
 
@@ -37,7 +37,7 @@ order.
 
 | # | Part | Link | Price | Notes |
 |---|---|---|---|---|
-| 1 | Maikrt MC206H thermal printer, 5–9 V | [amazon.com/dp/B09YGVPPWV](https://www.amazon.com/dp/B09YGVPPWV) | $46.88 | Ships in RS232 mode, so it needs the converter (item 11). Box includes power cable, serial cable, USB cable and 1 roll. |
+| 1 | Maikrt MC206H thermal printer, 5–9 V | [amazon.com/dp/B09YGVPPWV](https://www.amazon.com/dp/B09YGVPPWV) | $46.88 | Check the label or manual for TTL vs RS232 (ours was TTL, 9600 baud). Box includes power cable, serial cable, USB cable and 1 roll. |
 | 2 | 58 mm × 30 mm thermal paper, 10 rolls | [amazon.com/dp/B01FVPNHC6](https://www.amazon.com/dp/B01FVPNHC6) | $15.28 | 30 mm roll diameter fits the printer. 50 ft rolls are too fat. |
 | 3 | TM1637 six-digit 7-segment display | [a.co/d/0i4ZHFOE](https://a.co/d/0i4ZHFOE) | $9.41 | Designer's pick; only 5 were left on 2026-11-16 |
 | 4 | KY-040 rotary encoder with knob, 8-pack | [a.co/d/0fwzslud](https://a.co/d/0fwzslud) | $12.99 | Designer's pick |
@@ -47,7 +47,7 @@ order.
 | 8 | ELEGOO 120 pcs jumper wires (M-F, M-M, F-F) | [amazon.com/dp/B01EV70C78](https://www.amazon.com/dp/B01EV70C78) | $6.98 | |
 | 9 | M2.5 heat-set inserts, 100 pcs (Ø3.5 × 4 mm) | [amazon.com/dp/B0CS6YVJYD](https://www.amazon.com/dp/B0CS6YVJYD) | $8.99 | Need 12: 4 Pi, 4 display, 4 case |
 | 10 | M2.5 button-head screw kit (4–20 mm) | [amazon.com/dp/B0H4YGZJ47](https://www.amazon.com/dp/B0H4YGZJ47) | $9.99 | |
-| 11 | HiLetgo MAX3232 RS232 ↔ TTL converter, 5-pack | [amazon.com/dp/B00LPK0Z9A](https://www.amazon.com/dp/B00LPK0Z9A) | $7.89 | Lets the Pi drive the printer in RS232 mode. Each board has a DB9 socket on the RS232 side; jumper pins push into it. |
+| 11 | HiLetgo MAX3232 RS232 ↔ TTL converter, 5-pack | [amazon.com/dp/B00LPK0Z9A](https://www.amazon.com/dp/B00LPK0Z9A) | $7.89 | **Only needed for an RS232-mode printer** (ours turned out TTL). Each board has a DB9 socket on the RS232 side; jumper pins push into it. |
 | — | *Optional:* WAGO 221 lever-nut assortment, 12 pcs | [amazon.com/dp/B0CJ5QF4Z2](https://www.amazon.com/dp/B0CJ5QF4Z2) | $12.45 | Joins the jack's wires to the printer's power cable without soldering, if their plugs don't mate |
 
 ### PiShop.us (2 items, ≈ $44 + shipping)
@@ -73,14 +73,14 @@ POWER (two separate supplies)
   Pi USB-C supply ── Pi 4 USB-C port (through the back-wall slot)
 
 SIGNALS (Pi 4 GPIO header)
-  Printer through the MAX3232 converter (printer in RS232 mode):
-    pin 4  (5 V)          ── converter VCC
-    pin 6  (GND)          ── converter GND
-    pin 8  (GPIO14 / TXD) ── converter TTL "TXD"   (if nothing prints, try its "RXD" pin instead)
-    converter DB9 pin that idles at about −5 V (usually 2 or 3) ── printer RX
-    converter DB9 pin 5 (GND)                                    ── printer GND
-  Printer already in TTL mode: pin 8 ── printer RX, pin 6 ── printer GND (no converter).
-  Either way, printer TX stays unconnected, and the printer and Pi must share ground.
+  Printer in TTL mode (ours):
+    pin 8  (GPIO14 / TXD) ── printer RX
+    pin 6  (GND)          ── printer GND      ← required: the two supplies need a shared ground
+    printer TX: leave unconnected (it idles at 5 V, which can damage a 3.3 V Pi pin)
+  Printer in RS232 mode instead: put the MAX3232 converter in between —
+    pin 4 (5 V) → converter VCC, pin 6 → converter GND, pin 8 → converter TTL "TXD";
+    the converter DB9 pin that idles at about −5 V (usually 2 or 3) → printer RX,
+    DB9 pin 5 → printer GND.
   TM1637: CLK ─ pin 16 (GPIO23), DIO ─ pin 18 (GPIO24), VCC ─ pin 1 (3.3 V), GND ─ pin 9
   KY-040: CLK ─ pin 11 (GPIO17), DT ─ pin 13 (GPIO27), SW ─ pin 15 (GPIO22), + ─ pin 17 (3.3 V), GND ─ pin 14
 ```

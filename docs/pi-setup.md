@@ -37,47 +37,39 @@ your card. Under *Edit settings*, set:
 Then write the card, put it in the Pi, and power the Pi from its USB-C supply. No printer is
 needed yet.
 
-## 2. Turn on the serial port for the printer (Pi)
+## 2. Copy the project over (Mac)
+
+Copy your SSH key so you can log in without typing the password each time:
 
 ```bash
-ssh pi@momir.local
+ssh-copy-id pi@momir.local
 ```
 
-Free the UART from the login console, enable it on GPIO14/15, and give it the full PL011
-UART. Without that last step, the Pi 4's default "mini UART" drifts with the CPU clock and
-garbles prints.
+Copy the code, the card database and the art. The cache and the venv stay behind.
 
 ```bash
-sudo raspi-config nonint do_serial_cons 1 && sudo raspi-config nonint do_serial_hw 0
+rsync -av --exclude .venv --exclude data/cache --exclude '*.egg-info' --exclude cad/vendor ./ pi@momir.local:~/momir-vig-printer/
 ```
 
+## 3. Root setup and environment (Pi)
+
+`deploy/pi-root-setup.sh` does the steps that need `sudo` (which asks for your password),
+then reboots. It:
+
+- frees the UART from the login console and enables it on GPIO14/15;
+- adds `dtoverlay=disable-bt`, so GPIO14/15 get the full PL011 UART. Without it, the Pi 4's
+  "mini UART" drifts with the CPU clock and garbles prints;
+- installs gpiozero, lgpio and the DejaVu font used on the slips;
+- lets your user run `systemctl poweroff` without a password, for the knob's shutdown hold.
+
 ```bash
-echo 'dtoverlay=disable-bt' | sudo tee -a /boot/firmware/config.txt && sudo systemctl disable hciuart && sudo reboot
+ssh -t pi@momir.local 'sudo bash ~/momir-vig-printer/deploy/pi-root-setup.sh'
 ```
 
-If `raspi-config nonint` complains, use the menus instead: `sudo raspi-config` →
-*Interface Options* → *Serial Port* → login shell **No**, hardware **Yes**.
-
-## 3. Install packages and copy the project (Pi, then Mac)
-
-On the Pi:
+Create the environment. `--system-site-packages` lets it use the apt-installed gpiozero.
 
 ```bash
-sudo apt update && sudo apt install -y python3-venv python3-gpiozero python3-lgpio fonts-dejavu-core
-```
-
-On the Mac, copy the code, the card database and the art over. The cache and the venv stay
-behind.
-
-```bash
-rsync -av --exclude .venv --exclude data/cache --exclude '*.egg-info' ./ pi@momir.local:~/momir-vig-printer/
-```
-
-On the Pi, create the environment. `--system-site-packages` lets it use the apt-installed
-gpiozero.
-
-```bash
-cd ~/momir-vig-printer && python3 -m venv --system-site-packages .venv && .venv/bin/pip install -e '.[pi]'
+ssh pi@momir.local 'cd ~/momir-vig-printer && python3 -m venv --system-site-packages .venv && .venv/bin/pip install -e ".[pi]" && cp -n deploy/momir.ini.example momir.ini'
 ```
 
 ## 4. Bench test (Pi)
@@ -85,21 +77,20 @@ cd ~/momir-vig-printer && python3 -m venv --system-site-packages .venv && .venv/
 Wire the printer as in [hardware.md](hardware.md):
 
 - 9 V into the printer through the panel jack. **Check the polarity with a multimeter first.**
-- Serial through the MAX3232 converter, because the printer ships in RS232 mode:
-  - Pi pin 4 (5 V) → converter VCC
-  - Pi pin 6 (GND) → converter GND
-  - Pi pin 8 (TXD) → converter TTL **TXD**
-  - converter DB9 → printer: GND on DB9 pin 5, and the converter's RS232 output to printer RX.
+- Serial, for a **TTL-mode** printer (check its label or manual):
+  - Pi pin 8 (TXD) → printer **RX**
+  - Pi pin 6 (GND) → printer **GND**
+  - Leave the printer's **TX** unconnected.
 
-  **Find the RS232 output pin with a multimeter.** Power the Pi and converter. With black on
-  DB9 pin 5, check pins 2 and 3: the output idles at about **−5 to −6 V**. Male jumper pins
-  push into the DB9 socket; a dab of tape keeps them there.
+  For an RS232-mode printer, put the MAX3232 converter in between instead; the wiring is in
+  [hardware.md](hardware.md#wiring).
 
-1. **Find the printer's baud rate.** Hold the printer's FEED button while plugging in its
-   9 V; it prints a self-test page listing the baud. Put that number in `momir.ini`:
+1. **Find the printer's baud rate.** It's on the printer's label or in its manual, or on the
+   self-test page: hold FEED while plugging in the 9 V. Ours is 9600, which is the default.
+   For anything else, change `baud` in `momir.ini`:
 
    ```bash
-   cp deploy/momir.ini.example momir.ini && nano momir.ini
+   nano momir.ini
    ```
 
 2. **Print the test pattern**: a grey ramp, checkerboards and text.
@@ -109,10 +100,10 @@ Wire the printer as in [hardware.md](hardware.md):
    ```
 
    If it's faint, try `heat = 11, 120, 40` in `momir.ini` (higher middle number = darker).
-   - **Nothing prints:** move the Pi's pin 8 wire from the converter's TXD to its RXD pin (the
-     labels vary by board), and recheck which DB9 pin idles negative.
-   - **Garbage prints:** the baud is wrong, or the converter is in the path while the printer
-     is already in TTL mode. Wire Pi pin 8 straight to printer RX to compare.
+   - **Nothing prints:** check that pin 8 goes to the printer's **RX** (not TX), that GND is
+     shared, and that the serial port setup in step 2 took effect (`ls -l /dev/serial0` should
+     point at `ttyAMA0`).
+   - **Garbage prints:** the baud is wrong, or the printer is actually in RS232 mode.
 
 3. **Print a real card:**
 
@@ -136,9 +127,16 @@ Wire the printer as in [hardware.md](hardware.md):
 
    If clockwise turns go down, set `encoder_reverse = yes`.
 
+### Power troubleshooting
+
+If the printer stays completely dead (no self-test, no paper feed), check the 9 V path with a
+multimeter before anything else. With the adapter plugged in, the panel jack's wires should
+read about +9 V, and the + wire must go to the printer's +. Then check that the printer's
+2-pin power plug is fully seated in its power socket.
+
 ### Speed
 
-At 9600 baud a slip with art takes about **25 seconds** to send. The software already skips
+At 9600 baud a slip takes about **19–26 seconds with art, or 5–12 seconds without** (`art = no`). The software already skips
 blank space, saving about 30%. If the self-test page's settings mode lets you raise the
 printer to **115200 baud**, do it and set `baud = 115200`: slips then take about 2–3 seconds.
 If prints come out with missing chunks at high baud, set `max_rows_per_sec = 400`.
