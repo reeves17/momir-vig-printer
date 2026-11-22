@@ -16,7 +16,10 @@ what was fixed, and how to repeat it after a new joke set comes out.
 
    This writes `data/funny-review/chunk1-4.jsonl` and `slips/NNN.png`.
 
-2. **Review.** Four Claude Haiku subagents ran in parallel, one per chunk. Each read every card,
+2. **Review.** Four Claude Haiku subagents ran in parallel, one per chunk. In Claude Code, ask
+   for it like this: "run the funny card review in docs/funny-review.md with four haiku
+   subagents, one per chunk". Each subagent is a `general-purpose` agent with `model: haiku`,
+   running in the background, given the instructions below with its chunk number filled in. Each read every card,
    looked at the slip image of anything suspicious, and wrote a findings file. The instructions
    are under [Reviewer instructions](#reviewer-instructions) below. On 2026-11-22 they reviewed
    897 cards and flagged 256, 26 of them "broken". All findings are in
@@ -30,7 +33,12 @@ what was fixed, and how to repeat it after a new joke set comes out.
      a frame baked into the art.
    - **Leave it** when the card is merely weak or inert as a token, because regular Momir works
      the same way: 0/0 X creatures die, "when you cast" never triggers, commander-only text does
-     nothing. That covers Hydradoodle, Sawtooth Avenger, The Spike Cactus, Trapeze Artist,
+     nothing.
+   - **But a card whose cost or stats don't exist in Momir is never "just a dud".** Examples are
+     stats that come from a commander or are chosen during deckbuilding. These always need a
+     fix. Enolc, Perfect Clone was wrongly filed as a dud in the first triage, and the user
+     caught it. `scripts/funny_review_export.py` now lists every such card that has no fix
+     ("undefined cost or stats with no fix"), and that list must be empty. That covers Hydradoodle, Sawtooth Avenger, The Spike Cactus, Trapeze Artist,
      sticker, ticket, Attraction and Contraption cards, conjure, and Rulebreaker text.
 
 ## What was fixed
@@ -42,7 +50,7 @@ General fixes, for every card in both pools:
 | Stats in parentheses deleted along with reminder text | Loopy Lobster's "Stage 1 — (1/4)" printed as "Stage 1 —" | Parentheses with no letters in them aren't reminder text and are kept | `render.REMINDER_RE` |
 | Text refers to flavor text the slip didn't print | Carnivorous Death-Parrot: "sacrifice unless you say its flavor text" | The flavor text is printed when the rules mention it (8 cards) | `pool._flavor` |
 | Text refers to a watermark, collector number or border | Knight of the Widget counts Order of the Widget watermarks | These are printed when the rules mention them | `pool.card_details` |
-| Playtest "art" is the whole playtest card: name band, drawing, type bar | Kozilek, Compleated; Wowzer; Bolshack Dragon | The crop is trimmed to the drawing (`PLAYTEST_ART_TRIM`, ~470 cards) | `pool.to_record`, `art.trim_image` |
+| Playtest "art" is the whole playtest card: name band, drawing, type bar | Kozilek, Compleated; Wowzer; Bolshack Dragon | The crop is trimmed to the drawing (`PLAYTEST_ART_TRIM`, ~470 cards; see below) | `pool.to_record`, `art.trim_image` |
 | Phyrexian mana printed as "CP" | That Which Was Compleated | {C/P} prints as "CΦ", {G/P} as "GΦ" | `render._draw_symbol` |
 
 Card fixes, in `momir/fixes.py`:
@@ -54,20 +62,37 @@ Card fixes, in `momir/fixes.py`:
 | Awoken Nephilim | Copies a Guildpact Nephilim named during deckbuilding; was MV 0 `*/*` | Moved to MV 5 (every Guildpact Nephilim is MV 5), with a note to name one |
 | Inspirational Antelope, Built Bear, Your Favorite Missing Character, The Strixhaven-Lorwyn Rover, Convention Maro | Choices made before the game (Maro's text has literal `[CHOICE A]`) | A "Momir:" note: make the choice when the token is created |
 | The Faction Dragon | Cost comes from a commander faction; the slip had no cost | A note: no commander, so no faction and no cost |
+| Enolc, Perfect Clone | A copy of your partner commander, so with no commander it had no cost and undefined `*/*`. Missed in the first triage. | A note: as the token is created, it becomes a copy of another creature you control but keeps its name; with none, it's a 0/0 |
 
-`momir verify` checks that the B.F.M., Common Curve Filler and Awoken Nephilim fixes are still
-applied after every rebuild, and `tests/test_fixes.py` covers each fix.
+`momir verify` checks that the B.F.M., Common Curve Filler, Awoken Nephilim and Enolc fixes are
+still applied after every rebuild, and `tests/test_fixes.py` covers each fix.
+
+**How the playtest trim was measured.** Playtest cards are marked `promo_types: ["playtest"]`
+in Scryfall. All of their art crops are 626 × 457 pixels, with the drawing's box at the same
+place in each. The box's border lines sit at about 7 % and 82 % of the height and 9 % and 91 %
+of the width, so `PLAYTEST_ART_TRIM = "0.09,0.075,0.91,0.815"` keeps just the drawing. Checked
+by eye on Experiment Five, Dairy Cow, Bolshack Dragon, Kozilek and Wowzer. Most Unknown Event
+playtest cards have no artist and print without art anyway.
+
+**B.F.M.'s art** is its two halves' crops joined side by side (`art.combine_side_by_side`).
+`build-art` downloads both halves and rejoins them whenever the joined file is missing or older
+than the halves, so installs from before the merge fix themselves.
 
 ## Repeating it
 
 After a new set with funny cards:
 
-1. Rebuild the data and art, then export (step 1 above).
+1. Rebuild the data and art, then export (step 1 above). The export ends with "undefined cost
+   or stats with no fix". Every card it lists needs a fix, whatever the reviewers say.
 2. Run the review. Give each subagent one chunk and the instructions below, with that chunk's
    file and output paths.
 3. Triage with the rule above, then add any card fixes to `momir/fixes.py`, with a test.
-4. Rebuild: `momir build-data`, `momir build-art`. If `PLAYTEST_ART_TRIM` changed, also run
-   `momir build-art --trimmed --redither`. Then deploy with `deploy/update-pi.sh`.
+4. Rebuild: `momir build-data`, then `momir verify`. If a fix deliberately moves or merges
+   cards, check the per-MV diff and accept it with `momir verify --update-snapshot`. Then run
+   `momir build-art`, plus `momir build-art --trimmed --redither` if `PLAYTEST_ART_TRIM`
+   changed.
+5. Render the fixed cards (`momir render "Name"`) and look at them, run `pytest`, commit,
+   push, and deploy with `deploy/update-pi.sh`. Finally, print one fixed card on the box.
 
 ## Reviewer instructions
 

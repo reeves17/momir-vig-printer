@@ -1,7 +1,7 @@
 # Troubleshooting
 
 Problems hit while building the box, how each was diagnosed, and the exact fix, so they can be
-repeated. Newest first.
+repeated. Newest first. The timeline of all changes is in [build-log.md](build-log.md).
 
 **Start with a status slip.** Turn the knob below 0 to the pool screen and hold it about 2
 seconds. The slip shows, without opening the case or connecting anything:

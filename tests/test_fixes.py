@@ -37,11 +37,13 @@ def test_curve_filler_at_every_mv_1_to_9():
 
 
 def test_notes_and_mv_moves():
-    out = fixes.apply([rec("Awoken Nephilim", 0), rec("Inspirational Antelope", 2), rec("Mesa Chicken", 2)])
+    out = fixes.apply([rec("Awoken Nephilim", 0), rec("Inspirational Antelope", 2), rec("Mesa Chicken", 2),
+                       rec("Enolc, Perfect Clone", 0)])
     by = {r["name"]: r for r in out}
     assert by["Awoken Nephilim"]["mv"] == 5 and "Guildpact" in by["Awoken Nephilim"]["note"]
     assert by["Inspirational Antelope"]["note"].startswith("choose the keyword")
     assert by["Mesa Chicken"]["note"] is None
+    assert by["Enolc, Perfect Clone"]["mv"] == 0 and "copy of that creature" in by["Enolc, Perfect Clone"]["note"]
 
 
 def test_flavor_and_details_only_when_rules_refer_to_them():
@@ -87,3 +89,22 @@ def test_note_flavor_and_details_make_the_slip_taller():
 def test_phyrexian_mana_symbol_renders():
     img = render.render_card(rec("Kozilek", mana_cost="{8}{C/P}{C/P}"), fixed_length=False)
     assert img.width == 384
+
+
+def test_build_art_recombines_over_an_old_single_half(tmp_path, monkeypatch):
+    # An install from before the B.F.M. merge has one half cached under the merged card's name.
+    src, out = tmp_path / "src", tmp_path / "art"
+    src.mkdir()
+    Image.new("RGB", (100, 80), "white").save(src / "bfm.jpg")
+    colors = {"https://img/l.jpg": "black", "https://img/r.jpg": "white"}
+
+    def fake_download(url, dest):
+        Image.new("RGB", (100, 80), colors[url]).save(dest)
+        return dest
+    monkeypatch.setattr(art, "_download", fake_download)
+    card = {"oracle_id": "bfm", "name": "B.F.M.", "art_url": "https://img/l.jpg https://img/r.jpg"}
+    res = art.build_art([card], src, out, dither_workers=1)
+    assert res["failed"] == [] and res["dithered"] == 1
+    assert Image.open(src / "bfm.jpg").size == (200, 80)      # both halves now
+    again = art.build_art([card], src, out, dither_workers=1)
+    assert again["dithered"] == 0                             # nothing to redo the second time

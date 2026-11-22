@@ -175,18 +175,24 @@ def build_art(
                 failed.append((futs[f]["name"], repr(e)))
             progress("download", n, len(jobs))
     download_failures = len(failed)
+    recombined = set()
     for c in cards:
         urls = c["art_url"].split()
         key = art_key(c)
         parts = [src_dir / f"{key}.{i}.jpg" for i in range(len(urls))]
-        if len(urls) > 1 and all(p.exists() for p in parts) and not (src_dir / f"{key}.jpg").exists():
-            combine_side_by_side(parts, src_dir / f"{key}.jpg")
+        whole = src_dir / f"{key}.jpg"
+        # (Re)combine when the joined file is missing or older than its parts, e.g. an
+        # install from before B.F.M. was merged has only one half cached under this name.
+        if len(urls) > 1 and all(p.exists() for p in parts) and (
+                not whole.exists() or whole.stat().st_mtime < max(p.stat().st_mtime for p in parts)):
+            combine_side_by_side(parts, whole)
+            recombined.add(key)
 
     todo = []
     for c in cards:
         src = src_dir / f"{art_key(c)}.jpg"
         dest = art_dir / f"{art_key(c)}.png"
-        if src.exists() and (redither or not dest.exists()):
+        if src.exists() and (redither or not dest.exists() or art_key(c) in recombined):
             todo.append((str(src), str(dest), c.get("art_trim")))
     sdict = asdict(settings)
     with ProcessPoolExecutor(max_workers=dither_workers) as pool:

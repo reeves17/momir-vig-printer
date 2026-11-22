@@ -246,5 +246,16 @@ the Pi (`momir-rw off`); the display is back in about a minute. Without read-onl
 straight to `~/momir-vig-printer` and restarts the app. It never copies `momir.ini`, the venv
 or the download cache.
 
-The same script deploys code changes. A change to Python dependencies (`pyproject.toml`) also
-needs `pip install -e '.[pi]'` on the Pi with read-only mode off.
+The same script deploys code changes. Commit before deploying: the status slip's "Code" line
+reads the commit from the Pi's copy of `.git`. A change to Python dependencies
+(`pyproject.toml`) also needs `pip install -e '.[pi]'` on the Pi with read-only mode off.
+
+If a change to `PLAYTEST_ART_TRIM` in `momir/pool.py` is part of the update, re-dither that art
+before deploying:
+
+```bash
+.venv/bin/momir build-art --trimmed --redither
+```
+
+The whole history of changes, with commits and the exact commands, is in
+[build-log.md](build-log.md).

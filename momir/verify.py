@@ -110,6 +110,9 @@ def check_invariants(db: CardDB) -> List[str]:
     curve = sorted(r[0] for r in db.con.execute("SELECT mv FROM cards WHERE name = 'Common Curve Filler'"))
     if curve and curve != list(range(1, 10)):
         errors.append(f"Common Curve Filler should be at MV 1-9, got {curve}")
+    enolc = db.find("Enolc, Perfect Clone")
+    if enolc is not None and not enolc.get("note"):
+        errors.append("Enolc, Perfect Clone should have its Momir note")
     nephilim = db.find("Awoken Nephilim")
     if nephilim is not None and (nephilim["mv"], bool(nephilim.get("note"))) != (5, True):
         errors.append("Awoken Nephilim should be at MV 5 with a Momir note")

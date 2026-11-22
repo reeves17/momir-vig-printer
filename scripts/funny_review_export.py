@@ -10,6 +10,7 @@ Defaults: data/funny-review, 4 chunks.
 from __future__ import annotations
 
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -18,6 +19,27 @@ sys.path.insert(0, str(ROOT))
 
 from momir import art, paths, render, scryfall  # noqa: E402
 from momir.db import CardDB  # noqa: E402
+
+# Text that defines '*' or '?' stats itself (dice, "equal to", modes, "as it enters").
+DEFINES_STATS = re.compile(r"(power|toughness)[^.]{0,80}(equal|is the|are each|is twice|is half|number of|becomes)"
+                           r"|enters with|as a copy|copy of|is \d+/\d+|\(\d+/\d+\)|base power and toughness \d"
+                           r"|size\s*→", re.I)
+
+
+def undefined(card: dict) -> list:
+    """Why a funny card's cost or stats are undefined in Momir, if they are and no fix covers it."""
+    f = card["faces"][0]
+    text = f.get("oracle_text", "")
+    stats = f.get("power", "") + f.get("toughness", "")
+    why = []
+    if ("*" in stats or "?" in stats) and not DEFINES_STATS.search(text):
+        why.append("*/? stats not defined by its text")
+    if not f.get("mana_cost") and card["mv"] > 0:
+        why.append("no mana cost but MV > 0")
+    if re.search(r"\bcommander", text, re.I) and ("*" in stats or not f.get("mana_cost")):
+        why.append("cost or stats come from a commander")
+    return [] if card.get("note") else why
+
 
 FIELDS = ("layout", "mana_cost", "cmc", "type_line", "oracle_text", "power", "toughness", "loyalty",
           "flavor_text", "keywords", "frame_effects", "security_stamp", "attraction_lights",
@@ -57,6 +79,12 @@ def main(out: Path, chunks: int) -> None:
         (out / f"chunk{k + 1}.jsonl").write_text("".join(json.dumps(e, ensure_ascii=False) + "\n" for e in part))
         print(f"chunk{k + 1}.jsonl: {len(part)} cards")
     print(f"{len(entries)} funny cards -> {out}")
+    # Cards whose cost or stats don't exist in Momir are never just weak duds: each needs a fix
+    # in momir/fixes.py. (Enolc, Perfect Clone was missed in the first triage for this reason.)
+    flagged = [(c["name"], why) for c in cards if (why := undefined(c))]
+    print(f"\nundefined cost or stats with no fix: {len(flagged)}")
+    for name, why in flagged:
+        print(f"  {name}: {'; '.join(why)}")
 
 
 if __name__ == "__main__":
