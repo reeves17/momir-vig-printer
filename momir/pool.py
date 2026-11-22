@@ -116,6 +116,43 @@ def _face_record(face: dict) -> dict:
     return {k: face[k] for k in FACE_FIELDS if face.get(k) not in (None, "")}
 
 
+# Playtest cards' "art crop" is the whole playtest card: a cut-off name band, the
+# drawing in its box, then the card's own type bar. Keep just the drawing.
+PLAYTEST_ART_TRIM = "0.09,0.075,0.91,0.815"
+
+WATERMARK_NAMES = {
+    "agentsofsneak": "Agents of S.N.E.A.K.", "crossbreedlabs": "Crossbreed Labs",
+    "goblinexplosioneers": "Goblin Explosioneers", "leagueofdastardlydoom": "League of Dastardly Doom",
+    "orderofthewidget": "Order of the Widget",
+}
+
+
+def card_details(card: dict) -> Optional[str]:
+    """Printed attributes the rules text refers to but a slip wouldn't otherwise show."""
+    text = " ".join([card.get("oracle_text") or ""] +
+                    [f.get("oracle_text") or "" for f in card.get("card_faces") or []]).lower()
+    parts = []
+    if "watermark" in text and card.get("watermark"):
+        wm = card["watermark"]
+        parts.append(f"Watermark: {WATERMARK_NAMES.get(wm, wm.title())}")
+    if "collector number" in text and card.get("collector_number"):
+        parts.append(f"Collector number: {card['collector_number']}")
+    if "border" in text and card.get("border_color"):
+        parts.append(f"Border: {card['border_color']}")
+    return " · ".join(parts) or None
+
+
+def _flavor(card: dict) -> Optional[str]:
+    """The flavor text, only for cards whose rules refer to it (say it aloud, count it...)."""
+    text = " ".join([card.get("oracle_text") or ""] +
+                    [f.get("oracle_text") or "" for f in card.get("card_faces") or []])
+    if "flavor text" not in text.lower():
+        return None
+    flavor = card.get("flavor_text") or next(
+        (f.get("flavor_text") for f in card.get("card_faces") or [] if f.get("flavor_text")), None)
+    return flavor
+
+
 def _art_url(card: dict) -> Optional[str]:
     uris = card.get("image_uris")
     if not uris and card.get("card_faces"):
@@ -237,6 +274,11 @@ def to_record(card: dict, first: Optional[dict] = None) -> dict:
         if k not in faces[0] and card.get(k) not in (None, "") and layout != "split":
             faces[0][k] = card[k]
     face0 = faces_src[0] if faces_src else card
+    flavor, details = _flavor(card), card_details(card)
+    if flavor:
+        faces[0]["flavor"] = flavor
+    if details:
+        faces[0]["details"] = details
     return {
         "oracle_id": card["oracle_id"],
         "name": card["name"],
@@ -254,4 +296,7 @@ def to_record(card: dict, first: Optional[dict] = None) -> dict:
                            or first.get("first_set_type") == "funny") else 0,
         "vintage_banned": 1 if card.get("legalities", {}).get("vintage") == "banned" else 0,
         **{k: first.get(k) for k in NO_PRINTING},
+        "art_id": None,
+        "art_trim": PLAYTEST_ART_TRIM if "playtest" in (card.get("promo_types") or []) else None,
+        "note": None,
     }

@@ -8,7 +8,7 @@ import sqlite3
 from pathlib import Path
 from typing import Iterable, Optional
 
-SCHEMA_VERSION = 2
+SCHEMA_VERSION = 3
 MAX_MV = 16  # Draco. Nothing above it exists, but the device still accepts higher X.
 
 # Which cards a roll draws from: everything, no funny cards, or only funny cards
@@ -45,7 +45,10 @@ CREATE TABLE cards (
     first_set_code TEXT,               -- original printing (see pool.original_printings)
     first_set_name TEXT,
     first_year     INTEGER,
-    first_rarity   TEXT
+    first_rarity   TEXT,
+    art_id         TEXT,               -- art file name if not oracle_id (card variants share art)
+    art_trim       TEXT,               -- "l,t,r,b" fractions of the art crop to keep (playtest frames)
+    note           TEXT                -- "Momir:" note printed on the slip (see fixes.py)
 );
 CREATE INDEX cards_mv ON cards (mv);
 CREATE INDEX cards_name ON cards (name COLLATE NOCASE);
@@ -53,7 +56,8 @@ CREATE INDEX cards_name ON cards (name COLLATE NOCASE);
 
 COLUMNS = ("oracle_id", "name", "mv", "layout", "faces", "art_url", "artist",
            "set_code", "set_type", "scryfall_uri", "funny_set", "vintage_banned",
-           "first_set_code", "first_set_name", "first_year", "first_rarity")
+           "first_set_code", "first_set_name", "first_year", "first_rarity",
+           "art_id", "art_trim", "note")
 
 
 def write_db(path: Path, records: Iterable[dict], meta: dict) -> None:

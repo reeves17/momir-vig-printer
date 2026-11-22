@@ -60,7 +60,9 @@ def font(size: int, bold: bool = False) -> ImageFont.FreeTypeFont:
 # --------------------------------------------------------------------------- rich text
 
 SYMBOL_RE = re.compile(r"\{([^}]+)\}")
-REMINDER_RE = re.compile(r"\s*\([^()]*\)")
+# Reminder text is parenthesised words. Parentheses with no letters in them are
+# real content, e.g. Loopy Lobster's "Stage 1 — (1/4)" stats, and are kept.
+REMINDER_RE = re.compile(r"\s*\((?=[^()]*[A-Za-z])[^()]*\)")
 
 
 def _pieces(chunk: str) -> List[Tuple[str, str]]:
@@ -91,6 +93,8 @@ def _draw_symbol(draw: ImageDraw.ImageDraw, x: int, y: int, label: str, f) -> No
     ascent, _ = f.getmetrics()
     top = y + max(0, ascent - d) + round(d * 0.08)
     draw.ellipse((x, top, x + d - 1, top + d - 1), fill=INK)
+    if label.endswith("/P"):                       # Phyrexian mana: {G/P} -> GΦ, {C/P} -> CΦ
+        label = label[:-2].replace("/", "") + "Φ"
     label = label.replace("/", "")[:3] if len(label) > 2 else label
     size = round(d * (0.72 if len(label) == 1 else 0.5 if len(label) == 2 else 0.38))
     sf = font(max(6, size), True)
@@ -292,6 +296,10 @@ def _face_blocks(face: dict, lay: Layout, back: bool = False) -> List[Block]:
         text = _strip_reminder(text)
     if text:
         blocks += [spacer(GAP), text_block(text, lay.body)]
+    if face.get("flavor"):                          # only for cards whose rules refer to it
+        blocks += [spacer(GAP), text_block(f"Flavor text: “{face['flavor']}”", lay.body - 3)]
+    if face.get("details"):                         # watermark / collector number / border
+        blocks += [spacer(GAP), text_block(face["details"], lay.body - 3, True)]
     pt = pt_block(face, lay.body + 4)
     if pt:
         blocks += [spacer(GAP), pt]
@@ -349,6 +357,9 @@ def render_card(card: dict, art: Optional[Image.Image] = None, pool_size: Option
                 blocks += _face_blocks(face, lay)
             else:
                 blocks += _face_blocks(face, lay, back=i > 0)
+        if card.get("note"):                        # fixes.py: how this card works as a Momir token
+            blocks += [spacer(GAP), rule_block(1, dashed=True), spacer(4),
+                       text_block(f"Momir: {card['note']}", lay.body - 3, True)]
         h = sum(b[0] for b in blocks) + sum(b[0] for b in footer)
         best = blocks
         if h <= SLIP_ROWS:

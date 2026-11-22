@@ -16,7 +16,7 @@ import time
 from concurrent.futures import ProcessPoolExecutor, ThreadPoolExecutor, as_completed
 from dataclasses import asdict, dataclass
 from pathlib import Path
-from typing import Callable, Iterable, Optional
+from typing import Callable, Iterable, List, Optional
 
 from PIL import Image, ImageOps
 
@@ -83,13 +83,52 @@ def dither(img: Image.Image, s: DitherSettings = DitherSettings()) -> Image.Imag
     return atkinson(g)
 
 
-def _dither_file(src: str, dest: str, settings: dict) -> str:
+def parse_trim(trim: Optional[str]) -> Optional[tuple]:
+    """'0.09,0.075,0.91,0.815' -> fractions (left, top, right, bottom) of the crop to keep."""
+    if not trim:
+        return None
+    vals = tuple(float(v) for v in trim.split(","))
+    if len(vals) != 4 or not (0 <= vals[0] < vals[2] <= 1 and 0 <= vals[1] < vals[3] <= 1):
+        raise ValueError(f"bad art trim {trim!r}")
+    return vals
+
+
+def trim_image(im: Image.Image, trim: Optional[str]) -> Image.Image:
+    box = parse_trim(trim)
+    if not box:
+        return im
+    w, h = im.size
+    return im.crop((round(box[0] * w), round(box[1] * h), round(box[2] * w), round(box[3] * h)))
+
+
+def combine_side_by_side(srcs: List[Path], dest: Path) -> Path:
+    """Join several art crops left to right at a common height (B.F.M.'s two halves)."""
+    ims = [Image.open(p).convert("RGB") for p in srcs]
+    h = min(im.height for im in ims)
+    ims = [im.resize((round(im.width * h / im.height), h)) for im in ims]
+    out = Image.new("RGB", (sum(im.width for im in ims), h))
+    x = 0
+    for im in ims:
+        out.paste(im, (x, 0))
+        x += im.width
+    tmp = dest.with_suffix(".tmp")
+    out.save(tmp, format="JPEG", quality=92)
+    tmp.replace(dest)
+    return dest
+
+
+def _dither_file(src: str, dest: str, settings: dict, trim: Optional[str] = None) -> str:
     with Image.open(src) as im:
-        out = dither(im, DitherSettings(**settings))
+        out = dither(trim_image(im, trim), DitherSettings(**settings))
     tmp = dest + ".tmp"
     out.save(tmp, format="PNG", optimize=True)
     os.replace(tmp, dest)
     return dest
+
+
+def art_key(card: dict) -> str:
+    """Art file name: card variants (Common Curve Filler at each MV) share their card's art."""
+    return card.get("art_id") or card["oracle_id"]
 
 
 def _download(url: str, dest: Path) -> Path:
@@ -114,28 +153,44 @@ def build_art(
 ) -> dict:
     src_dir.mkdir(parents=True, exist_ok=True)
     art_dir.mkdir(parents=True, exist_ok=True)
-    cards = [c for c in cards if c.get("art_url")]
+    by_key = {}
+    for c in cards:
+        if c.get("art_url"):
+            by_key.setdefault(art_key(c), c)
+    cards = list(by_key.values())
 
-    need_src = [c for c in cards if not (src_dir / f"{c['oracle_id']}.jpg").exists()]
+    # Most cards have one art URL; a few (B.F.M.) list several, joined side by side.
+    jobs = []   # (url, destination file, card)
+    for c in cards:
+        key, urls = art_key(c), c["art_url"].split()
+        names = [f"{key}.jpg"] if len(urls) == 1 else [f"{key}.{i}.jpg" for i in range(len(urls))]
+        jobs += [(u, src_dir / n, c) for u, n in zip(urls, names) if not (src_dir / n).exists()]
     failed = []
     with ThreadPoolExecutor(max_workers=download_workers) as pool:
-        futs = {pool.submit(_download, c["art_url"], src_dir / f"{c['oracle_id']}.jpg"): c for c in need_src}
+        futs = {pool.submit(_download, url, dest): c for url, dest, c in jobs}
         for n, f in enumerate(as_completed(futs), 1):
             try:
                 f.result()
             except Exception as e:  # keep going; report at the end
                 failed.append((futs[f]["name"], repr(e)))
-            progress("download", n, len(need_src))
+            progress("download", n, len(jobs))
+    download_failures = len(failed)
+    for c in cards:
+        urls = c["art_url"].split()
+        key = art_key(c)
+        parts = [src_dir / f"{key}.{i}.jpg" for i in range(len(urls))]
+        if len(urls) > 1 and all(p.exists() for p in parts) and not (src_dir / f"{key}.jpg").exists():
+            combine_side_by_side(parts, src_dir / f"{key}.jpg")
 
     todo = []
     for c in cards:
-        src = src_dir / f"{c['oracle_id']}.jpg"
-        dest = art_dir / f"{c['oracle_id']}.png"
+        src = src_dir / f"{art_key(c)}.jpg"
+        dest = art_dir / f"{art_key(c)}.png"
         if src.exists() and (redither or not dest.exists()):
-            todo.append((str(src), str(dest)))
+            todo.append((str(src), str(dest), c.get("art_trim")))
     sdict = asdict(settings)
     with ProcessPoolExecutor(max_workers=dither_workers) as pool:
-        futs = [pool.submit(_dither_file, s, d, sdict) for s, d in todo]
+        futs = [pool.submit(_dither_file, s, d, sdict, t) for s, d, t in todo]
         for n, f in enumerate(as_completed(futs), 1):
             try:
                 f.result()
@@ -143,4 +198,4 @@ def build_art(
                 failed.append(("dither", repr(e)))
             progress("dither", n, len(todo))
 
-    return {"cards": len(cards), "downloaded": len(need_src) - len(failed), "dithered": len(todo), "failed": failed}
+    return {"cards": len(cards), "downloaded": len(jobs) - download_failures, "dithered": len(todo), "failed": failed}

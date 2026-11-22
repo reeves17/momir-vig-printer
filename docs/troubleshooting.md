@@ -16,6 +16,21 @@ seconds. The slip shows, without opening the case or connecting anything:
 "NO NETWORK CONFIGURED" on it means the Wi-Fi settings are gone; see the first Wi-Fi entry
 below.
 
+## Funny cards that printed wrong or made no sense
+
+**Seen 2026-11-22.** Two cards first:
+
+- B.F.M. (Big Furry Monster) printed as two half-cards with text cut mid-sentence, one of them
+  with no cost or P/T.
+- Common Curve Filler printed as a MV 0 `*/*` whose number is "chosen during deckbuilding".
+
+A full review of all 897 funny cards by four Haiku subagents found the rest: Loopy Lobster's
+stats deleted, flavor-text and watermark cards missing that information, playtest art with the
+card frame baked in, and Phyrexian mana printed as "CP".
+
+**Fix:** general renderer and data fixes plus card fixes in `momir/fixes.py`. The method, the
+findings, every fix, and how to repeat the review are in [funny-review.md](funny-review.md).
+
 ## A print right after boot reports a very long time
 
 **Seen 2026-11-22**, the first print after the first read-only boot: `momir print` reported
@@ -26,8 +41,10 @@ mode was switched on, and `systemd-timesyncd` jumped it forward about 2 minutes 
 that print (`journalctl -u systemd-timesyncd` shows "Initial clock synchronization"). The
 "sent in" time is measured with the wall clock, so it included the jump.
 
-**Fix:** none needed. Only log times and that one measurement are affected; the knob's lockout
-uses a timer that ignores clock changes.
+**Fix:** nothing was actually slow. It happened again on 2026-11-22 ("sent in 4201.7s" for
+B.F.M., about 70 minutes after read-only mode went on), so the `momir` command's timings now use
+a clock that corrections don't affect (`time.monotonic`), like the knob's lockout already did.
+Log times are still off until the clock syncs.
 
 ## An update stops at "mount point is busy"
 
@@ -49,6 +66,9 @@ command, which also rebooted the Pi:
 ```bash
 ssh -t pi@momir.local 'sudo install -m 755 /media/root-ro/home/pi/momir-vig-printer/deploy/momir-rw /media/root-ro/usr/local/sbin/momir-rw && sync && sudo reboot'
 ```
+
+**Verified** with the next update (commit `2b612b4`): the remount was still busy, the helper
+said so and rebooted, and the Pi came back read-only and running the new code.
 
 To reinstall the helper at any other time, with the card read-only, make it writable first:
 

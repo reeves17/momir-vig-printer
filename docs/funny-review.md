@@ -1,0 +1,113 @@
+# Funny card review
+
+The funny pool (Un-sets, playtest cards, joke promos) has cards that are printed across two
+cards, refer to their own flavor text, or make choices during deckbuilding. Their slips need
+checking, card by card. This page records how that was done on 2026-11-22, what was found,
+what was fixed, and how to repeat it after a new joke set comes out.
+
+## How it was done
+
+1. **Export.** For each funny card, record what its slip prints, the full Scryfall data (flavor
+   text, linked cards, watermark…) and a rendered slip:
+
+   ```bash
+   .venv/bin/python scripts/funny_review_export.py data/funny-review 4
+   ```
+
+   This writes `data/funny-review/chunk1-4.jsonl` and `slips/NNN.png`.
+
+2. **Review.** Four Claude Haiku subagents ran in parallel, one per chunk. Each read every card,
+   looked at the slip image of anything suspicious, and wrote a findings file. The instructions
+   are under [Reviewer instructions](#reviewer-instructions) below. On 2026-11-22 they reviewed
+   897 cards and flagged 256, 26 of them "broken". All findings are in
+   [funny-review/findings-2026-11-22.json](funny-review/findings-2026-11-22.json).
+
+3. **Triage.** Every "broken" flag and every print problem was checked against the real
+   Scryfall data before anything changed. The rule used:
+
+   - **Fix it** when the *slip* is wrong or leaves out something the card needs: text cut
+     mid-sentence, missing stats, unresolved placeholders, flavor text the card makes you say,
+     a frame baked into the art.
+   - **Leave it** when the card is merely weak or inert as a token, because regular Momir works
+     the same way: 0/0 X creatures die, "when you cast" never triggers, commander-only text does
+     nothing. That covers Hydradoodle, Sawtooth Avenger, The Spike Cactus, Trapeze Artist,
+     sticker, ticket, Attraction and Contraption cards, conjure, and Rulebreaker text.
+
+## What was fixed
+
+General fixes, for every card in both pools:
+
+| Problem | Example | Fix | Where |
+|---|---|---|---|
+| Stats in parentheses deleted along with reminder text | Loopy Lobster's "Stage 1 — (1/4)" printed as "Stage 1 —" | Parentheses with no letters in them aren't reminder text and are kept | `render.REMINDER_RE` |
+| Text refers to flavor text the slip didn't print | Carnivorous Death-Parrot: "sacrifice unless you say its flavor text" | The flavor text is printed when the rules mention it (8 cards) | `pool._flavor` |
+| Text refers to a watermark, collector number or border | Knight of the Widget counts Order of the Widget watermarks | These are printed when the rules mention them | `pool.card_details` |
+| Playtest "art" is the whole playtest card: name band, drawing, type bar | Kozilek, Compleated; Wowzer; Bolshack Dragon | The crop is trimmed to the drawing (`PLAYTEST_ART_TRIM`, ~470 cards) | `pool.to_record`, `art.trim_image` |
+| Phyrexian mana printed as "CP" | That Which Was Compleated | {C/P} prints as "CΦ", {G/P} as "GΦ" | `render._draw_symbol` |
+
+Card fixes, in `momir/fixes.py`:
+
+| Card | Problem | Fix |
+|---|---|---|
+| B.F.M. (Big Furry Monster) | One creature printed across two cards. Each half's text stops mid-sentence; the left half has no cost or P/T. | One slip: the full text, 15 black mana, 99/99, both halves of the painting side by side |
+| Common Curve Filler | Its number is chosen during deckbuilding, so the slip was a MV 0 `*/*` | One card at each MV 1–9 with that number as cost and P/T |
+| Awoken Nephilim | Copies a Guildpact Nephilim named during deckbuilding; was MV 0 `*/*` | Moved to MV 5 (every Guildpact Nephilim is MV 5), with a note to name one |
+| Inspirational Antelope, Built Bear, Your Favorite Missing Character, The Strixhaven-Lorwyn Rover, Convention Maro | Choices made before the game (Maro's text has literal `[CHOICE A]`) | A "Momir:" note: make the choice when the token is created |
+| The Faction Dragon | Cost comes from a commander faction; the slip had no cost | A note: no commander, so no faction and no cost |
+
+`momir verify` checks that the B.F.M., Common Curve Filler and Awoken Nephilim fixes are still
+applied after every rebuild, and `tests/test_fixes.py` covers each fix.
+
+## Repeating it
+
+After a new set with funny cards:
+
+1. Rebuild the data and art, then export (step 1 above).
+2. Run the review. Give each subagent one chunk and the instructions below, with that chunk's
+   file and output paths.
+3. Triage with the rule above, then add any card fixes to `momir/fixes.py`, with a test.
+4. Rebuild: `momir build-data`, `momir build-art`. If `PLAYTEST_ART_TRIM` changed, also run
+   `momir build-art --trimmed --redither`. Then deploy with `deploy/update-pi.sh`.
+
+## Reviewer instructions
+
+Given to each subagent, with its chunk number filled in:
+
+> You are reviewing "funny" Magic: The Gathering creature cards for a Momir printer. In Momir
+> Basic a player pays X and gets a token copy of a random creature card with mana value X; the
+> token is never cast and has no deckbuilding. The device prints the token as a 48 mm thermal
+> slip showing only:
+> - name, mana cost (symbols as letters in circles);
+> - art, if the card has an artist;
+> - type line, rules text, P/T; the back face for transform/flip cards;
+> - a footer: first printing, artist credit, "MOMIR TOKEN · MV n · 1 of N".
+>
+> It doesn't show flavor text (unless the rules refer to it), the collector number, set symbol,
+> watermark, border, frame or foil.
+>
+> Read every line of `chunkK.jsonl` in pieces. Each line has: `n`, `name`, `oracle_id`, `mv`,
+> `first_printed`, `slip_prints` (what the slip prints), `scryfall` (full source data), and
+> `slip_image`.
+>
+> Flag cards in these categories:
+> - SPLIT_ACROSS_CARDS (combo pieces, text stopping mid-sentence);
+> - OUT_OF_GAME_SETUP (deckbuilding or before-game choices, writing on the card, stickers put on
+>   before play);
+> - DEPENDS_ON_PHYSICAL_CARD (refers to art, flavor text, frame, border, collector number,
+>   flipping or touching the card);
+> - MISSING_INFO (missing cost or P/T, truncated text);
+> - RENDER_PROBLEM (seen in the image: overlapping or cut text, wrong symbols, art showing card
+>   text or frame);
+> - OTHER.
+>
+> Don't flag cards that are silly but work as a token, '*' P/T defined by the text, X costs, or
+> things that happen during play.
+>
+> Look at slip images only for suspected print problems (about 20 at most).
+>
+> Calibration: B.F.M. → SPLIT_ACROSS_CARDS, broken; Common Curve Filler → OUT_OF_GAME_SETUP,
+> broken; Mesa Chicken → fine.
+>
+> Write a JSON array to `findingsK.json` of
+> `{"n", "name", "oracle_id", "category", "severity": "broken"|"minor", "problem", "suggested_fix"}`,
+> then report the count reviewed, flags by category, and the top 5.

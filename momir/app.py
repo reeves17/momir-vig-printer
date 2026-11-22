@@ -28,6 +28,7 @@ from typing import Callable, List, Optional
 from PIL import Image
 
 from . import render, status
+from .art import art_key
 from .controls import Event
 from .db import MAX_MV, POOL_MODES, CardDB, pool_mode
 from .display import mv_text
@@ -137,7 +138,7 @@ class MomirApp:
         if card is None:
             slip, name = render.render_no_creature(self.mv, self.fixed_length), f"(no creature at MV {self.mv})"
         else:
-            art = render.load_art(card["oracle_id"]) if self.art else None
+            art = render.load_art(art_key(card)) if self.art else None
             pool = self.counts.get(self.mv, 0)
             slip, name = render.render_card(card, art, pool, self.fixed_length), card["name"]
         log.info("MV %d -> %s", self.mv, name)

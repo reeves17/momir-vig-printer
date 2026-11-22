@@ -53,12 +53,15 @@ a released paper printing:
 They're flagged `funny_set`. Black-border Unfinity cards count as funny too; regular cards a
 joke set reprinted, like Steamflogger Boss, don't. Digital-only cards and previews of unreleased
 sets stay out, as do Unstable's augments (they can't exist alone) and Little Girl (mana value ½,
-which no X matches). Text-only playtest cards with no illustration print without art.
+which no X matches). Text-only playtest cards with no illustration print without art. Funny cards
+that printed wrong or made no sense were reviewed and fixed card by card; see
+[docs/funny-review.md](docs/funny-review.md).
 
 `pool` in `momir.ini` picks what the box draws from: `both` (default), `serious` (no funny cards)
 or `funny` (only funny cards). You can also switch while playing by turning the knob below 0.
 
-As of 2026-11-22 the pool is **18,973** creatures: 18,076 serious and 897 funny. In the serious
+As of 2026-11-22 the pool is **18,980** entries: 18,076 serious and 904 funny (B.F.M. counts once,
+Common Curve Filler once at each MV 1–9). In the serious
 pool, MV 14 and anything above 16 are empty.
 
 The original printing is the earliest paper printing, with one exception for promos. A promo from

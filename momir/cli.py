@@ -27,7 +27,7 @@ import time
 from datetime import datetime, timezone
 from pathlib import Path
 
-from . import art, paths, pool, render, scryfall, verify
+from . import art, fixes, paths, pool, render, scryfall, verify
 from . import config as configmod
 from .db import POOL_MODES, CardDB, write_db
 
@@ -52,7 +52,7 @@ def _bulk(kind: str, offline: bool, force: bool):
 def cmd_build_data(a) -> int:
     src, updated = _bulk("oracle_cards", a.offline, a.force_download)
     prints_src, _ = _bulk("default_cards", a.offline, a.force_download)
-    t0 = time.time()
+    t0 = time.monotonic()
     print(f"reading {prints_src.name} for original printings and paper releases", flush=True)
     paper_ids: set = set()
 
@@ -71,13 +71,14 @@ def cmd_build_data(a) -> int:
         if r is None:
             oid = card["oracle_id"]
             records.append(pool.to_record(card, originals.get(oid)))
+    records = fixes.apply(records)
     write_db(paths.DB_PATH, records, {
         "source": src.name,
         "printings_source": prints_src.name,
         "bulk_updated_at": updated,
         "built_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
     })
-    print(f"wrote {paths.DB_PATH} with {len(records):,} creatures in {time.time() - t0:.1f}s")
+    print(f"wrote {paths.DB_PATH} with {len(records):,} creatures in {time.monotonic() - t0:.1f}s")
     no_first = [r["name"] for r in records if not r["first_set_code"]]
     if no_first:
         print(f"  no original printing found for {len(no_first)}: {no_first[:5]}")
@@ -134,6 +135,8 @@ def cmd_build_art(a) -> int:
         if missing:
             print(f"not in pool: {missing}", file=sys.stderr)
         cards = [c for c in found if c is not None]
+    if a.trimmed:
+        cards = [c for c in cards if c.get("art_trim")]
     if a.limit:
         cards = cards[: a.limit]
     print(f"art for {len(cards):,} cards -> {paths.ART_DIR}")
@@ -153,7 +156,7 @@ def _save(img, out: Path, scale: int) -> None:
 
 
 def _slip(db: CardDB, card: dict, no_art: bool):
-    art_img = None if no_art else render.load_art(card["oracle_id"])
+    art_img = None if no_art else render.load_art(art.art_key(card))
     return render.render_card(card, art_img, pool_size=len(db.ids_for_mv(card["mv"])))
 
 
@@ -271,9 +274,9 @@ def cmd_print(a) -> int:
     app = MomirApp(CardDB(paths.DB_PATH), printer, ConsoleDisplay(), start_mv=a.mv,
                    pool=a.pool or cfg.pool, art=cfg.art and not a.no_art,
                    fixed_length=cfg.fixed_length, threaded=False)
-    t0 = time.time()
+    t0 = time.monotonic()
     app.print_random()
-    print(f"{app.last_name}: sent in {time.time() - t0:.1f}s")
+    print(f"{app.last_name}: sent in {time.monotonic() - t0:.1f}s")
     if a.mock:
         print(f"saved {printer.printed[-1]}")
     printer.close()
@@ -284,9 +287,9 @@ def cmd_print_test(a) -> int:
     from .printer import test_pattern
     cfg = configmod.load(a.config)
     printer = _printer(cfg, a.mock)
-    t0 = time.time()
+    t0 = time.monotonic()
     printer.print_image(test_pattern())
-    print(f"test pattern sent in {time.time() - t0:.1f}s (baud {cfg.baud})")
+    print(f"test pattern sent in {time.monotonic() - t0:.1f}s (baud {cfg.baud})")
     if a.mock:
         print(f"saved {printer.printed[-1]}")
     printer.close()
@@ -348,6 +351,8 @@ def main(argv=None) -> int:
     s.add_argument("--limit", type=int)
     s.add_argument("--workers", type=int, default=4, help="parallel downloads (default 4)")
     s.add_argument("--redither", action="store_true", help="re-dither existing source art")
+    s.add_argument("--trimmed", action="store_true",
+                   help="only cards whose art is trimmed (playtest frames); use with --redither after changing the trim")
     s.add_argument("--gamma", type=float, default=art.DitherSettings.gamma)
     s.add_argument("--algorithm", choices=["atkinson", "floyd-steinberg"], default="atkinson")
     s.set_defaults(fn=cmd_build_art)

@@ -1,0 +1,2306 @@
+[
+ {
+  "n": 1,
+  "name": "\"Lifetime\" Pass Holder",
+  "oracle_id": "7bf6f13a-3c90-4bda-bc84-e026828bf4d1",
+  "category": "OUT_OF_GAME_SETUP",
+  "severity": "minor",
+  "problem": "Open an Attraction and roll-to-visit need an Attraction deck the token never has, so the ETB and graveyard return do nothing; the 2/1 body still works.",
+  "suggested_fix": "Drop the Attraction lines or note that they are skipped."
+ },
+ {
+  "n": 4,
+  "name": "A Real Handful",
+  "oracle_id": "94e675d9-f426-4c36-aade-698967e1ed78",
+  "category": "DEPENDS_ON_PHYSICAL_CARD",
+  "severity": "minor",
+  "problem": "Its bonuses depend on hands touching the card, a physical action the slip cannot show, so as printed it is a 1/1 that the player must decide to touch.",
+  "suggested_fix": "Print it as a fixed 1/1 or keep it as a joke with the hand-touch condition noted."
+ },
+ {
+  "n": 5,
+  "name": "Abbot of the Sacred Meeple",
+  "oracle_id": "9f318608-da70-438c-823a-a03b89d8c4ac",
+  "category": "OTHER",
+  "severity": "minor",
+  "problem": "Its ability refers to a Monk Track, production phases, sheep and buildings, none of which exist in this game; the 2/2 body works but the ability does nothing.",
+  "suggested_fix": "Drop the undefined ability, leaving the 2/2 for 2."
+ },
+ {
+  "n": 7,
+  "name": "Acornelia, Fashionable Filcher",
+  "oracle_id": "c4edcdc0-91de-410c-95dd-219efcef692a",
+  "category": "SPLIT_ACROSS_CARDS",
+  "severity": "minor",
+  "problem": "Acorn counters are tracked on the separate Acorn Stash card, and the 'squirrel in its art' trigger depends on art the slip shows only dithered.",
+  "suggested_fix": "Print the acorn count as a tally the player keeps, or drop the acorn triggers."
+ },
+ {
+  "n": 10,
+  "name": "Aerial Toastmaster",
+  "oracle_id": "0812efc4-ae7b-474c-b385-55b5b73a811e",
+  "category": "OUT_OF_GAME_SETUP",
+  "severity": "minor",
+  "problem": "Assemble puts the top card of a Contraption deck the token does not have, so the sacrifice ability does nothing.",
+  "suggested_fix": "Drop the Contraption line, keeping the 3/2 flier."
+ },
+ {
+  "n": 11,
+  "name": "Aerialephant",
+  "oracle_id": "20046568-b067-49fb-93b4-2ee86421f14b",
+  "category": "DEPENDS_ON_PHYSICAL_CARD",
+  "severity": "minor",
+  "problem": "Its ETB gives tickets and places a sticker, neither of which the slip can represent, so the ETB does nothing meaningful.",
+  "suggested_fix": "Note that tickets and stickers are skipped or drop the line."
+ },
+ {
+  "n": 12,
+  "name": "Aggressive Detective",
+  "oracle_id": "4e12f860-0fa2-464e-bb51-b4c9c52cad6b",
+  "category": "OUT_OF_GAME_SETUP",
+  "severity": "minor",
+  "problem": "The attack trigger checks whether all your commanders have been revealed, a state a token game never sets; with no commanders the check is vacuously true, so it always deals 2.",
+  "suggested_fix": "Make the trigger unconditional, or state that the check is always met."
+ },
+ {
+  "n": 13,
+  "name": "Agoraphobic Phyrexian",
+  "oracle_id": "63a04009-21ae-4523-817b-57c14065d3b3",
+  "category": "OTHER",
+  "severity": "minor",
+  "problem": "Its ETB refers to the plane effects of the Unknown event, which are not defined in this game; the 4/4 flier still works.",
+  "suggested_fix": "Drop the ETB or replace it with a plain effect."
+ },
+ {
+  "n": 14,
+  "name": "Alena, Frontline Rush",
+  "oracle_id": "40b90402-676c-4b03-b50e-006e49ada1ec",
+  "category": "OUT_OF_GAME_SETUP",
+  "severity": "minor",
+  "problem": "Partner with Halana is a deck-building keyword, and its ETB search for Halana finds nothing in a token game.",
+  "suggested_fix": "Remove the Partner with line and keep the 1/1 first strike body."
+ },
+ {
+  "n": 15,
+  "name": "Alesha, Who Makes History",
+  "oracle_id": "b4f289d7-ab14-4e57-9eb1-e65c34aa4216",
+  "category": "OUT_OF_GAME_SETUP",
+  "severity": "minor",
+  "problem": "Rulebreaker applies only to commander deck construction, so the first line does nothing in play; the attack trigger still works.",
+  "suggested_fix": "Remove the Rulebreaker line from the printed text."
+ },
+ {
+  "n": 20,
+  "name": "Ambassador Blorpityblorpboop",
+  "oracle_id": "183a9488-e21f-448b-8b69-e53b56fa0a56",
+  "category": "DEPENDS_ON_PHYSICAL_CARD",
+  "severity": "minor",
+  "problem": "The ETB gives tickets and a sticker that the slip cannot show, and the optional each-combat option sets base P/T from stickers, which with none makes it 0/0 and it dies.",
+  "suggested_fix": "Note that the sticker options are skipped, or restrict the P/T option to when stickers exist."
+ },
+ {
+  "n": 23,
+  "name": "Angelic Harold",
+  "oracle_id": "4fed8066-4597-4ebb-ac88-6622cf007d81",
+  "category": "DEPENDS_ON_PHYSICAL_CARD",
+  "severity": "minor",
+  "problem": "The ETB name-sticker is optional and cannot be done with a slip; the flying and the +1/+1 for three-word creatures still work.",
+  "suggested_fix": "Keep the card and note that the sticker is skipped."
+ },
+ {
+  "n": 26,
+  "name": "Applejack",
+  "oracle_id": "c81f22a3-b93a-4ea4-b2ae-557c12e07288",
+  "category": "OUT_OF_GAME_SETUP",
+  "severity": "minor",
+  "problem": "Family Gathering needs toys the player owns, which a token game does not have, so the end-step trigger does nothing.",
+  "suggested_fix": "Drop the Family Gathering trigger, keeping the 4/4 body."
+ },
+ {
+  "n": 30,
+  "name": "Arvad of the Weatherlight",
+  "oracle_id": "a98df6bd-e806-4ee1-a418-ad318d5d0425",
+  "category": "OUT_OF_GAME_SETUP",
+  "severity": "minor",
+  "problem": "Rulebreaker is a commander deck-building rule with no effect in play; the combat-damage trigger still works.",
+  "suggested_fix": "Remove the Rulebreaker line from the printed text."
+ },
+ {
+  "n": 35,
+  "name": "Auntie Flint",
+  "oracle_id": "4a4d667e-13c8-4d00-b552-611e8cfdd400",
+  "category": "OUT_OF_GAME_SETUP",
+  "severity": "minor",
+  "problem": "Mono Eminence depends on the deck's color identity and Partner needs a second commander, neither of which exists in a token game.",
+  "suggested_fix": "Remove the Mono Eminence and Partner lines and keep the attack trigger."
+ },
+ {
+  "n": 39,
+  "name": "Avatar of Me",
+  "oracle_id": "23f3e8ef-28c0-4a7f-adb1-af07bd0e1a05",
+  "category": "OTHER",
+  "severity": "minor",
+  "problem": "The token's colour is 'the color of your eyes', which the slip cannot define, and its P/T depends on the player's height and shoe size rather than anything printed.",
+  "suggested_fix": "Print a fixed colour and P/T, or state that the player fills in these values."
+ },
+ {
+  "n": 40,
+  "name": "Awoken Nephilim",
+  "oracle_id": "b890b2d4-4baa-4be6-996f-5333a4a767c8",
+  "category": "OUT_OF_GAME_SETUP",
+  "severity": "broken",
+  "problem": "Awoken Nephilim names a card during deck construction to copy, and the slip has no mana cost and undefined */* P/T, so as a token it copies nothing and dies as a 0/0.",
+  "suggested_fix": "Print a fixed Nephilim copy target with its cost and P/T written in, one per MV it can be rolled at."
+ },
+ {
+  "n": 44,
+  "name": "B.F.M. (Big Furry Monster)",
+  "oracle_id": "8fd7503b-e722-49a7-a8ac-786e7354bc95",
+  "category": "SPLIT_ACROSS_CARDS",
+  "severity": "broken",
+  "problem": "Left half of B.F.M. (Big Furry Monster). It has no mana cost or P/T, and its rules text ('You must cast both B.F.M. cards to put / leaves the battlefield...') only reads correctly interleaved line by line with the right half, which the slip does not show.",
+  "suggested_fix": "Print one combined slip with the full text, the 15-black mana cost and 99/99."
+ },
+ {
+  "n": 45,
+  "name": "B.F.M. (Big Furry Monster)",
+  "oracle_id": "d0bd00f2-91bb-4c9c-a8e7-f8aeadc0bbb9",
+  "category": "SPLIT_ACROSS_CARDS",
+  "severity": "broken",
+  "problem": "Right half of B.F.M. (Big Furry Monster). Its text is cut mid-sentence ('B.F.M. onto the battlefield. If one B.F.M. card / more creatures.') and only makes sense with the left half, so the slip does not show a complete ability.",
+  "suggested_fix": "Replace both halves with one combined MV 15 slip showing the full text, 15 black mana and 99/99."
+ },
+ {
+  "n": 46,
+  "name": "Baaallerina",
+  "oracle_id": "3bf3e503-0628-4550-84a9-7c1dd0a97457",
+  "category": "DEPENDS_ON_PHYSICAL_CARD",
+  "severity": "minor",
+  "problem": "Its ability gives flying to creatures with a name sticker, which the slip cannot represent, so the ability never has a target.",
+  "suggested_fix": "Keep the 3/3 flier and drop the sticker ability."
+ },
+ {
+  "n": 48,
+  "name": "Bad Knight",
+  "oracle_id": "95abf085-3276-4209-b9ec-1d7ef1698dc8",
+  "category": "OTHER",
+  "severity": "minor",
+  "problem": "The Mirran team restriction and the end-of-game score point are not game concepts in a token game; the 2/2 first strike body still works.",
+  "suggested_fix": "Drop the team and score lines."
+ },
+ {
+  "n": 53,
+  "name": "Barce, Friend Finder",
+  "oracle_id": "2991efc4-1ee5-4b9d-a006-e8ebb3d6768a",
+  "category": "OUT_OF_GAME_SETUP",
+  "severity": "minor",
+  "problem": "Both abilities work only in commander play (command zone and partner pairing), so nothing happens in a token game.",
+  "suggested_fix": "Remove the commander text and keep the 2/3 body."
+ },
+ {
+  "n": 61,
+  "name": "Big Winner",
+  "oracle_id": "b181f5f7-d857-4ed0-996c-bb65b37bfb1b",
+  "category": "DEPENDS_ON_PHYSICAL_CARD",
+  "severity": "minor",
+  "problem": "Trample applies only while you control a stickered permanent, which the slip cannot show, so as printed it is a 5/2 without trample.",
+  "suggested_fix": "Keep the card and note the sticker condition, or replace it with a condition the slip shows."
+ },
+ {
+  "n": 63,
+  "name": "Bioluminary",
+  "oracle_id": "fb8b8c58-7bdc-4daa-b48b-728a26e174dd",
+  "category": "DEPENDS_ON_PHYSICAL_CARD",
+  "severity": "minor",
+  "problem": "Combat damage gives tickets and a sticker, neither of which the slip can represent.",
+  "suggested_fix": "Note that tickets and stickers are skipped."
+ },
+ {
+  "n": 66,
+  "name": "Blood Poet",
+  "oracle_id": "c74655d1-25a2-4208-8507-95fccff2a694",
+  "category": "OTHER",
+  "severity": "minor",
+  "problem": "Spark counters are never given to the token, so both spark abilities (+1 lifelink, -3 discard) can never be activated.",
+  "suggested_fix": "Drop the spark abilities or give the token a way to get spark counters."
+ },
+ {
+  "n": 70,
+  "name": "Blorbian Buddy",
+  "oracle_id": "ebd06311-4aa6-4db9-a90a-666cc4e744d1",
+  "category": "DEPENDS_ON_PHYSICAL_CARD",
+  "severity": "minor",
+  "problem": "Its {G},{T} ability makes ticket counters, which a token cannot hold, so the ability does nothing.",
+  "suggested_fix": "Drop the ticket ability, keeping the 1/1 trample."
+ },
+ {
+  "n": 71,
+  "name": "Blu, Mansion Prince",
+  "oracle_id": "5d179680-96b8-42f7-97bb-ba9121f2c19d",
+  "category": "OUT_OF_GAME_SETUP",
+  "severity": "minor",
+  "problem": "The Clue trigger chooses a random Room card, which a Momir token game does not contain, so that ability does nothing.",
+  "suggested_fix": "Drop the Room clause and keep the investigate trigger."
+ },
+ {
+  "n": 74,
+  "name": "Blurry Visionary",
+  "oracle_id": "37c09de4-7cc3-457e-9471-e9a9fc73339d",
+  "category": "DEPENDS_ON_PHYSICAL_CARD",
+  "severity": "minor",
+  "problem": "The ETB physically sleeves two cards back-to-back to make a modal double-faced card, which a slip cannot do.",
+  "suggested_fix": "Note that the ETB is skipped, or drop the sleeve text."
+ },
+ {
+  "n": 77,
+  "name": "Bolshack Dragon",
+  "oracle_id": "c8714939-aaf9-4ede-a04f-61f0df5ea4d4",
+  "category": "RENDER_PROBLEM",
+  "severity": "minor",
+  "problem": "The strikethrough on '+1000' and 'fire' leaves the attacking power bonus ambiguous, and the art box shows the source card's type bar 'Creature — Armored Dragon' with a cut-off name band.",
+  "suggested_fix": "Print the corrected text without strikethrough and re-crop the art to remove the source card's bars."
+ },
+ {
+  "n": 80,
+  "name": "Border Guardian",
+  "oracle_id": "3d19561e-521f-417e-bd6b-963fc261f6d1",
+  "category": "DEPENDS_ON_PHYSICAL_CARD",
+  "severity": "minor",
+  "problem": "All three triggers depend on the border colour of spells cast, which the slip does not show, so the player must check cards by hand.",
+  "suggested_fix": "Replace the border triggers with conditions the slip shows, such as mana value or card type."
+ },
+ {
+  "n": 83,
+  "name": "Boulder Jockey",
+  "oracle_id": "e8b11347-69ea-4703-9625-c998b45a198a",
+  "category": "RENDER_PROBLEM",
+  "severity": "minor",
+  "problem": "The art box shows the source card's type bar 'Creature — Goblin' inside the picture, and the name band is cut off at the top.",
+  "suggested_fix": "Re-crop the art to remove the source card's name and type bars."
+ },
+ {
+  "n": 89,
+  "name": "Built Bear",
+  "oracle_id": "9a422c31-817d-4a86-b54b-720de3a4c50d",
+  "category": "OUT_OF_GAME_SETUP",
+  "severity": "minor",
+  "problem": "Legacy is a deck-building point-buy, so the token has no abilities and is a vanilla 2/2 for 2.",
+  "suggested_fix": "Print it as a vanilla 2/2 and drop the Legacy text."
+ },
+ {
+  "n": 96,
+  "name": "Carnival Carnivore",
+  "oracle_id": "ba5bc14b-db2c-4561-a6a4-a02443791260",
+  "category": "DEPENDS_ON_PHYSICAL_CARD",
+  "severity": "minor",
+  "problem": "The ETB gives tickets and a sticker that the slip cannot show, so the ETB does nothing.",
+  "suggested_fix": "Note that the ETB is skipped or drop it, keeping the 4/6 deathtouch body."
+ },
+ {
+  "n": 97,
+  "name": "Carnivorous Death-Parrot",
+  "oracle_id": "f82c32d2-1ef0-4de2-a863-960447227c14",
+  "category": "DEPENDS_ON_PHYSICAL_CARD",
+  "severity": "broken",
+  "problem": "Carnivorous Death-Parrot is sacrificed each upkeep unless the player says its flavor text, but the slip does not print flavor text, so the player has no way to know what to say.",
+  "suggested_fix": "Print the flavor text on the slip, or replace the upkeep condition with a line the slip shows."
+ },
+ {
+  "n": 104,
+  "name": "Champions of Archery // Join the Group",
+  "oracle_id": "4e658c56-ebf7-449c-909c-86053f8eaba6",
+  "category": "OUT_OF_GAME_SETUP",
+  "severity": "minor",
+  "problem": "The +X/+0 applies to commanders, which a token game does not have, so the ability does nothing; the slip also omits the Join the Group adventure face.",
+  "suggested_fix": "Drop the commander ability and keep the 1/4 reach body."
+ },
+ {
+  "n": 105,
+  "name": "Chancellor of the Mulligan",
+  "oracle_id": "1260e17d-0a78-47e3-b1a6-5c1abe2a456a",
+  "category": "OUT_OF_GAME_SETUP",
+  "severity": "minor",
+  "problem": "The first ability works only from the opening hand before the game starts, which a token never is; the ETB mulligan is an odd mid-game effect.",
+  "suggested_fix": "Drop the opening-hand clause and keep the 7/7 menace body."
+ },
+ {
+  "n": 106,
+  "name": "Chandra's Dragonmech",
+  "oracle_id": "18eb57af-e207-4543-8af1-0c648f2ad7e7",
+  "category": "OUT_OF_GAME_SETUP",
+  "severity": "minor",
+  "problem": "The first line is a deck-building restriction for Team Speed Demons that does nothing in play; the flier and copy trigger still work.",
+  "suggested_fix": "Remove the deck-building line."
+ },
+ {
+  "n": 110,
+  "name": "Cheap Ass",
+  "oracle_id": "b559f26b-35a8-4cfe-a303-7f358905d301",
+  "category": "OTHER",
+  "severity": "minor",
+  "problem": "Spells cost {1/2} less, and half mana cannot be paid, so the static ability does nothing even though the slip shows the half symbol.",
+  "suggested_fix": "Replace it with a whole-mana cost reduction such as {1} less."
+ },
+ {
+  "n": 111,
+  "name": "Cheatyface",
+  "oracle_id": "d6202ce1-8dbc-4aa5-8d62-5fe4005fa3d9",
+  "category": "OUT_OF_GAME_SETUP",
+  "severity": "minor",
+  "problem": "Its sneak ability works only from hand, and a token never sits in a hand, so the 2/2 flier has dead text.",
+  "suggested_fix": "Drop the sneak line and keep the 2/2 flier."
+ },
+ {
+  "n": 114,
+  "name": "Chicken Troupe",
+  "oracle_id": "68982532-c0c8-477b-9dd4-180c6d22731e",
+  "category": "DEPENDS_ON_PHYSICAL_CARD",
+  "severity": "minor",
+  "problem": "The ETB gives tickets and a sticker that the slip cannot represent, so the ETB does nothing.",
+  "suggested_fix": "Note that the ETB is skipped, or drop it, keeping the ward 2/2."
+ },
+ {
+  "n": 118,
+  "name": "Chipper Chopper",
+  "oracle_id": "71c01e90-eaf8-462e-abf9-a378dfae6a84",
+  "category": "OUT_OF_GAME_SETUP",
+  "severity": "minor",
+  "problem": "The ETB sacrifice option assembles a Contraption from a deck the token does not have, so the counter and assemble clause do nothing.",
+  "suggested_fix": "Drop the assemble clause and keep the 1/1 flier."
+ },
+ {
+  "n": 127,
+  "name": "Clandestine Chameleon",
+  "oracle_id": "886e00ab-c694-4839-b3fb-7a72048db4b2",
+  "category": "DEPENDS_ON_PHYSICAL_CARD",
+  "severity": "minor",
+  "problem": "The ETB gives tickets and a sticker, and it gains abilities from stickers, none of which the slip can show.",
+  "suggested_fix": "Keep the 4/3 body and note that the sticker abilities are skipped."
+ },
+ {
+  "n": 128,
+  "name": "Clay Pigeon",
+  "oracle_id": "f6c81c1f-b07e-4be0-ac3c-100ce6cabe28",
+  "category": "DEPENDS_ON_PHYSICAL_CARD",
+  "severity": "minor",
+  "problem": "The ability requires physically throwing the card into the air and catching it (sacrificed if missed), an action the slip cannot represent.",
+  "suggested_fix": "Keep the 1/1 flier and drop the throw ability."
+ },
+ {
+  "n": 130,
+  "name": "Cogmentor",
+  "oracle_id": "5e2ad0e1-d422-4603-9d43-627ed8a34a0f",
+  "category": "OUT_OF_GAME_SETUP",
+  "severity": "minor",
+  "problem": "Reassemble targets only Contraptions, which a token does not have, so the {4} ability does nothing.",
+  "suggested_fix": "Drop the Contraption ability and keep the 1/1 flier."
+ },
+ {
+  "n": 131,
+  "name": "Collectigull // Only the Best",
+  "oracle_id": "23146975-7ba4-4c64-96a5-1cd54090f367",
+  "category": "OTHER",
+  "severity": "minor",
+  "problem": "Protection from 'common' and the Booster Fun card trigger refer to a card category this game does not define, and the slip cannot show it.",
+  "suggested_fix": "Drop the protection and Booster Fun clauses, or define them as a rarity check."
+ },
+ {
+  "n": 132,
+  "name": "Collector Protector",
+  "oracle_id": "cdba6a13-cae9-44ba-a722-be060e59517d",
+  "category": "OUT_OF_GAME_SETUP",
+  "severity": "minor",
+  "problem": "Its ability gives an opponent a card from outside the game, which a token game does not have, so the ability does nothing.",
+  "suggested_fix": "Replace the outside-the-game cost with a mana or tap cost."
+ },
+ {
+  "n": 134,
+  "name": "Common Curve Filler",
+  "oracle_id": "acd0151b-bbf4-4f40-82d1-2fcdb0c09749",
+  "category": "OUT_OF_GAME_SETUP",
+  "severity": "broken",
+  "problem": "Common Curve Filler's number is chosen during deckbuilding, so as a token it has no mana cost and its */* is undefined; it is effectively a 0/0 that dies immediately.",
+  "suggested_fix": "Make it available at every MV 1-9 with that number filled in as the cost and P/T."
+ },
+ {
+  "n": 136,
+  "name": "Complaints Clerk",
+  "oracle_id": "018627e1-ba32-4452-b3d1-6c2a39759aff",
+  "category": "OUT_OF_GAME_SETUP",
+  "severity": "minor",
+  "problem": "The ETB opens an Attraction from a separate deck the token does not have, so only the 3/3 body and the roll trigger work.",
+  "suggested_fix": "Drop the Attraction clause."
+ },
+ {
+  "n": 137,
+  "name": "Compleated Clone Shell",
+  "oracle_id": "d7125892-71f2-4baa-ba2f-065b2595eb8f",
+  "category": "OUT_OF_GAME_SETUP",
+  "severity": "minor",
+  "problem": "Imprint looks at four cards in the sideboard, which a token game does not have, so the ETB and death trigger do nothing.",
+  "suggested_fix": "Replace imprint with a plain effect or drop it, keeping the 3/3 body."
+ },
+ {
+  "n": 139,
+  "name": "Convention Maro",
+  "oracle_id": "4f3fbf2b-006e-4b3f-8a58-e9dc155f56d8",
+  "category": "OUT_OF_GAME_SETUP",
+  "severity": "broken",
+  "problem": "Convention Maro's trigger text still contains unresolved placeholders '[CHOICE A]' and '[CHOICE B]' and an 'as you create your deck, choose' instruction, so its ability cannot be used as printed.",
+  "suggested_fix": "Pick one A/B pairing (for example A1 and B1) and print that as the fixed trigger text, keeping the hybrid cost."
+ },
+ {
+  "n": 140,
+  "name": "Crafty Octopus",
+  "oracle_id": "4c8a729a-d30a-43f5-bb60-1cb5588760b1",
+  "category": "OUT_OF_GAME_SETUP",
+  "severity": "minor",
+  "problem": "Assemble takes the top card of a Contraption deck the token does not have, so the ETB does nothing.",
+  "suggested_fix": "Drop the Contraption line and keep the 1/3 flier."
+ },
+ {
+  "n": 143,
+  "name": "Critter, Behind the Camera",
+  "oracle_id": "65a5c950-5e53-4560-882a-e574155223f7",
+  "category": "OTHER",
+  "severity": "minor",
+  "problem": "The printed text has a typo ('ereate') and the recording counters its combat trigger exiles cards with are never placed by any printed ability, so those abilities do nothing.",
+  "suggested_fix": "Correct 'ereate' to 'create' and add the recording counter placement to the Camera or ETB."
+ },
+ {
+  "n": 144,
+  "name": "Croakid Amphibonaut",
+  "oracle_id": "8b1796d2-5b19-48ab-8699-01f45d427498",
+  "category": "DEPENDS_ON_PHYSICAL_CARD",
+  "severity": "minor",
+  "problem": "Flying applies only while the player controls a stickered permanent, which the slip cannot show, so the flying is never on.",
+  "suggested_fix": "Keep the 4/3 body and note the sticker condition, or replace it with a condition the slip shows."
+ },
+ {
+  "n": 148,
+  "name": "D00-DL, Caricaturist",
+  "oracle_id": "6f6c049b-ffd9-4c18-8279-0aaac87e3d18",
+  "category": "DEPENDS_ON_PHYSICAL_CARD",
+  "severity": "minor",
+  "problem": "The Sketch token gets keywords from what the player draws in its art, a physical drawing the slip does not represent.",
+  "suggested_fix": "Print fixed keywords on the token or drop the art-based clause."
+ },
+ {
+  "n": 152,
+  "name": "Daxiver, Izzet Electromancer",
+  "oracle_id": "1a77d08b-c876-468f-84e4-1669bec2676a",
+  "category": "OUT_OF_GAME_SETUP",
+  "severity": "minor",
+  "problem": "Rulebreaker applies only to commander deck construction and does nothing in play; the mana ability still works.",
+  "suggested_fix": "Remove the Rulebreaker line from the printed text."
+ },
+ {
+  "n": 153,
+  "name": "Deadbeat Attendant",
+  "oracle_id": "ae4b00ab-25ad-4177-8b86-af8b84d67ef3",
+  "category": "OUT_OF_GAME_SETUP",
+  "severity": "minor",
+  "problem": "The ETB opens an Attraction from a separate deck the token does not have, so only the 1/1 body works.",
+  "suggested_fix": "Drop the Attraction ETB."
+ },
+ {
+  "n": 154,
+  "name": "Deadhead",
+  "oracle_id": "d824ed83-af76-4e67-8e9d-0969e5534072",
+  "category": "OUT_OF_GAME_SETUP",
+  "severity": "minor",
+  "problem": "Its ability returns the card from the graveyard, but a token ceases to exist there, and its condition is about physically touching the hand; the ability cannot work.",
+  "suggested_fix": "Drop the graveyard-return ability and keep the 3/3 body."
+ },
+ {
+  "n": 155,
+  "name": "Decorated Knight // Present Arms",
+  "oracle_id": "d61cd9f1-a0ea-42d0-8afa-2cf62c80ec4d",
+  "category": "OUT_OF_GAME_SETUP",
+  "severity": "minor",
+  "problem": "The attack trigger draws from the original deck outside the game, and the adventure face swaps libraries with another deck; neither exists in a token game.",
+  "suggested_fix": "Drop the outside-the-game draw clause and keep the 3/3 body."
+ },
+ {
+  "n": 156,
+  "name": "Dee Kay, Finder of the Lost",
+  "oracle_id": "e4a338d5-8cd5-4583-893b-ebbede2280c6",
+  "category": "OUT_OF_GAME_SETUP",
+  "severity": "minor",
+  "problem": "The ETB opens an Attraction from a separate deck the token does not have; the roll triggers still work.",
+  "suggested_fix": "Drop the Attraction ETB."
+ },
+ {
+  "n": 160,
+  "name": "Delphia, Undecided",
+  "oracle_id": "9a4243b5-6924-4e41-a119-3c9e6df34198",
+  "category": "OTHER",
+  "severity": "minor",
+  "problem": "The cost reduction depends on which side won a real-world Unknown event on Feb 18, 2023, which neither the card nor the slip states.",
+  "suggested_fix": "Print a fixed expansion list for the reduction and drop the event clause."
+ },
+ {
+  "n": 163,
+  "name": "Devil K. Nevil",
+  "oracle_id": "74858500-8943-4ea7-894f-0cd022510bbe",
+  "category": "DEPENDS_ON_PHYSICAL_CARD",
+  "severity": "minor",
+  "problem": "The ETB has the player physically jump the card over creatures and points to an outside website; the counters cannot be placed from the slip.",
+  "suggested_fix": "Replace the jump with a dice roll or a fixed counter effect."
+ },
+ {
+  "n": 166,
+  "name": "Devoted Mardu",
+  "oracle_id": "ef064b4d-25c0-4901-9005-f9d5c451768b",
+  "category": "OTHER",
+  "severity": "minor",
+  "problem": "The reminder text includes a designer note ('I'm out of room. You remember what devotion does, right?') that prints on the slip as rules text.",
+  "suggested_fix": "Remove the designer note from the printed reminder text."
+ },
+ {
+  "n": 167,
+  "name": "Devoted Sultai",
+  "oracle_id": "5bfef37f-a565-4cd7-ac69-abe9c387baba",
+  "category": "OTHER",
+  "severity": "minor",
+  "problem": "The reminder text is missing a word ('counts towards your devotion those colors'), so it reads as a typo.",
+  "suggested_fix": "Insert 'to' so it reads 'devotion to those colors'."
+ },
+ {
+  "n": 171,
+  "name": "Discourtesy Clerk",
+  "oracle_id": "0aafaef7-4827-4c80-87db-060f5be803f9",
+  "category": "OUT_OF_GAME_SETUP",
+  "severity": "minor",
+  "problem": "The ETB opens an Attraction and the end-step draw needs three Attractions, neither of which a token has; only the 3/2 body works.",
+  "suggested_fix": "Drop the Attraction clauses and keep the 3/2 body."
+ },
+ {
+  "n": 172,
+  "name": "Disguise Agent",
+  "oracle_id": "56ea497a-8b8e-49b3-af3e-ac4c99a9e7c1",
+  "category": "OUT_OF_GAME_SETUP",
+  "severity": "minor",
+  "problem": "Commanders' disguise is a commander-only effect that does nothing in a token game.",
+  "suggested_fix": "Remove the commander line and keep the 1/3 body."
+ },
+ {
+  "n": 180,
+  "name": "Draconian Gate-Bot",
+  "oracle_id": "f73ba6ae-87c1-4e5d-ae52-59d11d7d6ba6",
+  "category": "OUT_OF_GAME_SETUP",
+  "severity": "minor",
+  "problem": "Both ETB modes need an Attraction (open one from a separate deck, or destroy one), so the ETB does nothing.",
+  "suggested_fix": "Drop the ETB and keep the 4/2 artifact body."
+ },
+ {
+  "n": 183,
+  "name": "Druid of the Sacred Beaker",
+  "oracle_id": "d5f24480-9a73-4d08-bef7-a7c398a7c5e6",
+  "category": "DEPENDS_ON_PHYSICAL_CARD",
+  "severity": "minor",
+  "problem": "The mana ability counts a 'Crossbreed Labs' watermark, which the slip does not show, so it produces nothing unless the player checks cards by eye.",
+  "suggested_fix": "Replace the watermark condition with one the slip shows, or drop the mana ability."
+ },
+ {
+  "n": 188,
+  "name": "Educated Detective",
+  "oracle_id": "b91d4d0d-52f7-47f3-bfc9-b38263b9cf11",
+  "category": "OUT_OF_GAME_SETUP",
+  "severity": "minor",
+  "problem": "The draw clause depends on commanders being revealed, a state a token game never sets, so the ability's effect is undefined.",
+  "suggested_fix": "Replace the condition with a fixed draw or surveil."
+ },
+ {
+  "n": 197,
+  "name": "Emerald Collector",
+  "oracle_id": "d12534c8-6be7-41b0-852b-4461e7f962a1",
+  "category": "OTHER",
+  "severity": "minor",
+  "problem": "Conjure (an Alchemy action) brings in a Mox Emerald card that a paper token game cannot supply, so the trigger does nothing.",
+  "suggested_fix": "Drop the conjure trigger and keep the 1/2 body."
+ },
+ {
+  "n": 199,
+  "name": "Emrakul and Chatterfang",
+  "oracle_id": "3c51bc3d-9f98-4d91-bb7b-a44d48ea06f9",
+  "category": "OTHER",
+  "severity": "minor",
+  "problem": "Its cast trigger (15 Scion tokens) can never happen because a Momir token is never cast; the 15/15 body still works.",
+  "suggested_fix": "Note the cast trigger as skipped or print the Scion tokens as an ETB."
+ },
+ {
+  "n": 200,
+  "name": "Enolc, Perfect Clone",
+  "oracle_id": "d4b9e533-a46a-4d07-acf0-b018153e2d12",
+  "category": "OUT_OF_GAME_SETUP",
+  "severity": "broken",
+  "problem": "Enolc, Perfect Clone has no mana cost (MV 0) and P/T defined only by a commander it copies; with no commander the token is a 0/0 and dies.",
+  "suggested_fix": "Remove it from the pool or give it a fixed cost and P/T."
+ },
+ {
+  "n": 203,
+  "name": "Euru, Acorn Scrounger",
+  "oracle_id": "b01657ad-120f-4d00-a367-fd112d403700",
+  "category": "OTHER",
+  "severity": "minor",
+  "problem": "Euru's conjure of Chitterspitter needs an outside card a token game cannot supply, and its acorn counters are tracked on a card the slip does not show.",
+  "suggested_fix": "Drop the conjure and acorn lines and keep the 3/3 body."
+ },
+ {
+  "n": 205,
+  "name": "Evy, Fang Keeper",
+  "oracle_id": "df09d0f9-80bd-4bd0-9c54-07cb324cc1e2",
+  "category": "DEPENDS_ON_PHYSICAL_CARD",
+  "severity": "minor",
+  "problem": "Each creature-spell trigger has the player draw on the spell itself, a physical doodle the slip cannot show, and a token is never cast.",
+  "suggested_fix": "Replace the drawing with a dice roll or drop the trigger."
+ },
+ {
+  "n": 206,
+  "name": "Experiment Five",
+  "oracle_id": "b917712a-7a4e-444a-b156-724bdb4e4490",
+  "category": "RENDER_PROBLEM",
+  "severity": "minor",
+  "problem": "The art box shows the source card's type bar 'Creature — Bear Snake Mutant' inside the picture, and the name band is cut off at the top.",
+  "suggested_fix": "Re-crop the art to remove the source card's name and type bars."
+ },
+ {
+  "n": 214,
+  "name": "Fear of Going 0-2 Drop",
+  "oracle_id": "8d3428b8-90f7-48a0-b3e2-ab82faabb358",
+  "category": "OTHER",
+  "severity": "minor",
+  "problem": "The +2/+0 depends on the player's real-world event record, which the card and slip cannot show.",
+  "suggested_fix": "Replace the record condition with a fixed value."
+ },
+ {
+  "n": 216,
+  "name": "Fear of the Unknown",
+  "oracle_id": "de31dc5e-e8ec-40ff-bcd2-9c9a5f000144",
+  "category": "OUT_OF_GAME_SETUP",
+  "severity": "minor",
+  "problem": "Its cast trigger exiles a playtest card from outside the game, which a token never has; the 6/6 trample body still works.",
+  "suggested_fix": "Drop the cast trigger and keep the 6/6 trample body."
+ },
+ {
+  "n": 224,
+  "name": "Fludge, Gunk Guardian",
+  "oracle_id": "f281fb62-83d8-4721-b1d1-20aab3e008cf",
+  "category": "OUT_OF_GAME_SETUP",
+  "severity": "minor",
+  "problem": "Its trigger makes each opponent shuffle three Gunk cards, which exist only outside the game, so the trigger does nothing.",
+  "suggested_fix": "Drop the Gunk shuffle and keep the 5/5 body."
+ },
+ {
+  "n": 227,
+  "name": "Focused Funambulist",
+  "oracle_id": "4ca776dc-b71f-4fef-b77b-36186bd6cc3d",
+  "category": "DEPENDS_ON_PHYSICAL_CARD",
+  "severity": "minor",
+  "problem": "The ETB needs an art sticker put on the balancing pole and a question asked to a person outside the game; a slip cannot take a sticker, so the tap/untap effect never happens. The 2/1 flash body still works.",
+  "suggested_fix": "Drop the sticker clause, or state on the slip that the ETB is inert."
+ },
+ {
+  "n": 236,
+  "name": "Frontier Explorer",
+  "oracle_id": "2224de7b-6717-41fc-b360-00af879075a1",
+  "category": "OUT_OF_GAME_SETUP",
+  "severity": "minor",
+  "problem": "Its only ability lets you play a basic Plains from outside the game (a sideboard), which a Momir token game does not have, so the ability is dead.",
+  "suggested_fix": "Replace with an in-game effect, such as searching your library for a basic Plains."
+ },
+ {
+  "n": 242,
+  "name": "Garbage Elemental",
+  "oracle_id": "bce2c828-ab6a-4508-8454-295b1478d87f",
+  "category": "OUT_OF_GAME_SETUP",
+  "severity": "minor",
+  "problem": "The ETB 'assembles a Contraption' from a separate Contraption deck, which a token does not have, so the ETB does nothing. Undying and the 3/1 body still work.",
+  "suggested_fix": "Note that the ETB is inert, or replace it with a plain in-game effect."
+ },
+ {
+  "n": 249,
+  "name": "Ghazbán Ogress",
+  "oracle_id": "6eb03f6c-9293-4403-8bd1-5e32629fc791",
+  "category": "OUT_OF_GAME_SETUP",
+  "severity": "minor",
+  "problem": "The only ability depends on which player has won the most real Magic games that day, which no one can check from the slip, so it is undefined in play.",
+  "suggested_fix": "Replace the condition with something decided in the game, or drop the ability."
+ },
+ {
+  "n": 250,
+  "name": "Gigi Wellplayed",
+  "oracle_id": "f572db2d-f429-4a62-b8fb-ba9ca07ffd8d",
+  "category": "OTHER",
+  "severity": "minor",
+  "problem": "The printed text says 'At the beginning of combat on your tumn' (typo for 'turn'); the rainbow mana symbol and footer render correctly.",
+  "suggested_fix": "Correct 'tumn' to 'turn' in the oracle text."
+ },
+ {
+  "n": 254,
+  "name": "Glitterflitter",
+  "oracle_id": "3786047e-f136-49f8-81d6-08beb3f9bcfd",
+  "category": "DEPENDS_ON_PHYSICAL_CARD",
+  "severity": "minor",
+  "problem": "The ETB 'may put a sticker on a nonland permanent you own' cannot happen with a paper slip; the ticket gain works and the 2/2 flyer is fine.",
+  "suggested_fix": "Drop the sticker clause or note it as inert on the slip."
+ },
+ {
+  "n": 256,
+  "name": "Gluetius Maximus",
+  "oracle_id": "22dcba0a-4ab5-48db-b246-6f0b206e0d15",
+  "category": "DEPENDS_ON_PHYSICAL_CARD",
+  "severity": "minor",
+  "problem": "The sacrifice trigger depends on whether a chosen finger is touching the physical card, which is not a game state a slip can show, so the condition is unclear for a 5/5.",
+  "suggested_fix": "Replace with a checkable condition, or add a rule for how the touch is judged."
+ },
+ {
+  "n": 259,
+  "name": "Goblin Airbrusher",
+  "oracle_id": "906881da-6bb3-4a0e-9bd1-d1a5bc484144",
+  "category": "DEPENDS_ON_PHYSICAL_CARD",
+  "severity": "minor",
+  "problem": "The Treasure trigger is tied to placing stickers, which a paper slip cannot receive, so the ability never fires; the 2/1 body is fine.",
+  "suggested_fix": "Note the ability as inert or replace the trigger with an in-game event."
+ },
+ {
+  "n": 260,
+  "name": "Goblin Blastronauts",
+  "oracle_id": "d6581fa6-d2a2-4a19-8a7a-1de7e236e3bf",
+  "category": "DEPENDS_ON_PHYSICAL_CARD",
+  "severity": "minor",
+  "problem": "The ETB 'open an Attraction' needs the physical Attraction deck, which a token does not have, so the ETB does nothing; the copy-on-roll-of-6 ability still works.",
+  "suggested_fix": "Note the ETB as inert or replace it with a fixed in-game effect."
+ },
+ {
+  "n": 271,
+  "name": "Gomif, Fast Racer",
+  "oracle_id": "865a9402-b175-425d-9761-3964d1eb4bea",
+  "category": "SPLIT_ACROSS_CARDS",
+  "severity": "broken",
+  "problem": "Power is '*' equal to your speed, but speed only exists through the separate Start Your Engines! // Max Speed card (a combo_piece), so the printed power has no defined value.",
+  "suggested_fix": "Print a fixed power (for example 2) in place of the '*'."
+ },
+ {
+  "n": 273,
+  "name": "Grabby Tabby",
+  "oracle_id": "67ee367c-e346-48b6-8694-01c8d5f020cb",
+  "category": "DEPENDS_ON_PHYSICAL_CARD",
+  "severity": "minor",
+  "problem": "Vigilance depends on controlling a stickered permanent, which cannot happen with a slip, so the vigilance never applies; the 4/3 body works.",
+  "suggested_fix": "Note the vigilance as inert, or grant it unconditionally."
+ },
+ {
+  "n": 277,
+  "name": "Graveyard Busybody",
+  "oracle_id": "f3db778f-4405-4b5b-94f2-25d0c7b8828b",
+  "category": "DEPENDS_ON_PHYSICAL_CARD",
+  "severity": "broken",
+  "problem": "Power and toughness equal the number of cards with flavor text in your graveyards, but flavor text is never printed on the slip, so the P/T cannot be determined.",
+  "suggested_fix": "Replace the '*' with a count the slip shows, or a fixed P/T."
+ },
+ {
+  "n": 279,
+  "name": "Greater Morphling",
+  "oracle_id": "772bcee1-ab91-4fd6-afb1-1125620c74a8",
+  "category": "DEPENDS_ON_PHYSICAL_CARD",
+  "severity": "minor",
+  "problem": "Several activated abilities change the expansion symbol and art of the creature, which the slip cannot show; these are cosmetic and do not affect play, so the 5/5 still works.",
+  "suggested_fix": "Mark the expansion-symbol and art abilities as cosmetic or remove them."
+ },
+ {
+  "n": 281,
+  "name": "Grimlock, Dinobot Leader // Grimlock, Ferocious King",
+  "oracle_id": "41221db7-6161-449d-bac0-2f785d6020c2",
+  "category": "DEPENDS_ON_PHYSICAL_CARD",
+  "severity": "minor",
+  "problem": "Both faces print, but the transform requires converting a Transformers toy you own, which is a physical object a token does not have, so the flip can never happen.",
+  "suggested_fix": "Replace the toy cost with a payable in-game cost, or note the flip as inert."
+ },
+ {
+  "n": 285,
+  "name": "Growing Detective",
+  "oracle_id": "0b03c468-aaa6-4056-a16f-ade967a6884b",
+  "category": "OUT_OF_GAME_SETUP",
+  "severity": "minor",
+  "problem": "Its only ability grows it if all your commanders have been revealed; Momir has no commanders, so it never grows and is just a 3/3.",
+  "suggested_fix": "Replace the condition with an in-game upkeep condition, or drop the ability."
+ },
+ {
+  "n": 288,
+  "name": "Gus",
+  "oracle_id": "e5629564-fc52-4723-bf65-262f30354288",
+  "category": "OUT_OF_GAME_SETUP",
+  "severity": "minor",
+  "problem": "It enters with a +1/+1 counter for each real Magic game lost to an opponent since your last win against them, a record a token game cannot have, so it is always an unmodified 2/2.",
+  "suggested_fix": "Print the card as a fixed 2/2 with the ETB marked inert, or replace the counter count with a dice roll."
+ },
+ {
+  "n": 290,
+  "name": "Haberthrasher",
+  "oracle_id": "84a2f2df-fcfd-4c50-8e54-283c03e0357d",
+  "category": "DEPENDS_ON_PHYSICAL_CARD",
+  "severity": "minor",
+  "problem": "Half of its trigger fires when a hat sticker is put on a creature you control; a slip cannot take stickers, so only the creature-enters half can ever happen. The deathtouch 2/2 works.",
+  "suggested_fix": "Drop the sticker half of the trigger or note it as inert."
+ },
+ {
+  "n": 295,
+  "name": "Hangman",
+  "oracle_id": "8e8479e2-c073-46bd-ad58-f19f7cfa1f49",
+  "category": "OUT_OF_GAME_SETUP",
+  "severity": "minor",
+  "problem": "On entry it requires secretly noting a word, which means writing on something hidden; a token slip has no way to hold that word, so the guessing mechanic has no defined answer.",
+  "suggested_fix": "Have the controller pick the word from a printed list, or define the word on the slip itself."
+ },
+ {
+  "n": 296,
+  "name": "Hardy of Myra's Marvels",
+  "oracle_id": "dc7dea29-4dc3-4f48-b7e5-1f7f30a259f2",
+  "category": "DEPENDS_ON_PHYSICAL_CARD",
+  "severity": "minor",
+  "problem": "The trigger counts lines of flavor text on the spell cast, and the flavor text is printed on physical spell cards, not on the slip; the 4/4 body still works.",
+  "suggested_fix": "Clarify on the slip that the count is checked on the physical spell, or replace with a checkable property."
+ },
+ {
+  "n": 301,
+  "name": "Hoisted Hireling",
+  "oracle_id": "d6f22188-e9de-47d1-ba02-03e1f783204b",
+  "category": "DEPENDS_ON_PHYSICAL_CARD",
+  "severity": "minor",
+  "problem": "It has flying only while the physical card is held above the battlefield, which is handling of the card rather than a game state, so the flying condition is undefined for a slip.",
+  "suggested_fix": "Replace the condition with a game-state condition, or define the holding rule explicitly."
+ },
+ {
+  "n": 307,
+  "name": "Hydradoodle",
+  "oracle_id": "49b567ed-591e-4a57-9573-7a04b1510623",
+  "category": "OTHER",
+  "severity": "broken",
+  "problem": "A token is always X=0, so it rolls zero dice, gets no counters, and enters as a 0/0 that dies immediately.",
+  "suggested_fix": "Print the token at a fixed effective X (for example X=2, rolling two dice) or give it a printed P/T that does not die at X=0."
+ },
+ {
+  "n": 310,
+  "name": "Illuminating Detective",
+  "oracle_id": "b01aadb8-695a-47fb-b62f-efba70a17c08",
+  "category": "OUT_OF_GAME_SETUP",
+  "severity": "minor",
+  "problem": "Its only ability asks opponents to reveal their commanders, which do not exist in a Momir game, so the ability does nothing; the 2/2 body is fine.",
+  "suggested_fix": "Replace the ETB with an in-game effect, or note it as inert."
+ },
+ {
+  "n": 321,
+  "name": "Innocuous Insect",
+  "oracle_id": "78b676ce-4d6e-41eb-acb1-f1f8e9aad85b",
+  "category": "OTHER",
+  "severity": "minor",
+  "problem": "Its draw trigger is 'when you cast this spell' and Buyback only matters when cast, but a Momir token is never cast, so the draw never happens; the 2/1 flash flyer still works.",
+  "suggested_fix": "Turn the draw into an ETB trigger, or note the cast trigger as inert."
+ },
+ {
+  "n": 322,
+  "name": "Inspirational Antelope",
+  "oracle_id": "494e6cf9-6824-462e-a737-a320503595ed",
+  "category": "OUT_OF_GAME_SETUP",
+  "severity": "broken",
+  "problem": "Its Legacy ability says to choose a keyword before the game starts and write it down, and its cost-reduction text is a blank line. A slip cannot be filled in before play, so the ability is undefined.",
+  "suggested_fix": "Print a fixed keyword (for example Flying) in place of the blank and drop the pre-game setup."
+ },
+ {
+  "n": 323,
+  "name": "Interplanar Brushwagg",
+  "oracle_id": "9be5ca70-6fc2-4a7a-853e-cf5c810846aa",
+  "category": "OTHER",
+  "severity": "broken",
+  "problem": "It enters onto the interplanar battlefield, where players cannot control creatures, so the token would be uncontrollable in a normal game.",
+  "suggested_fix": "Drop the Interplanar clause so the token enters the normal battlefield under your control."
+ },
+ {
+  "n": 328,
+  "name": "It Came from Planet Glurg",
+  "oracle_id": "d9aecc0c-1383-431e-b235-67039ac2d5b3",
+  "category": "OTHER",
+  "severity": "broken",
+  "problem": "A token is X=0, so it copies zero creatures and stays a 0/0 that dies immediately.",
+  "suggested_fix": "Print it at a fixed effective X (for example copying two creatures) or give it a P/T that survives at X=0."
+ },
+ {
+  "n": 338,
+  "name": "Jeskai Baller",
+  "oracle_id": "e789e7bf-d2f9-41e8-976f-24321e8da928",
+  "category": "OTHER",
+  "severity": "minor",
+  "problem": "Its token-creating trigger is 'when you cast this spell' and Rebound only works from hand, and a Momir token is never cast, so neither happens; the 2/3 body works.",
+  "suggested_fix": "Make the Athlete token an ETB trigger and drop Rebound or note it as inert."
+ },
+ {
+  "n": 345,
+  "name": "Joyride Rigger",
+  "oracle_id": "c3ed29c2-2d39-4397-855f-e9a3a40b3e07",
+  "category": "OUT_OF_GAME_SETUP",
+  "severity": "minor",
+  "problem": "Its only ability assembles a Contraption from a separate Contraption deck, which a token does not have, so it is effectively a vanilla 3/3.",
+  "suggested_fix": "Note the ETB as inert, or replace it with a plain in-game effect."
+ },
+ {
+  "n": 346,
+  "name": "Juggletron",
+  "oracle_id": "d1f06087-d9b9-4d07-bbc5-8ad4a262bb84",
+  "category": "DEPENDS_ON_PHYSICAL_CARD",
+  "severity": "minor",
+  "problem": "The attack trigger puts an art sticker on it, which a slip cannot receive; the +3/+0 per art item relies on checking the physical art, so the 0/4 base is the only reliable value.",
+  "suggested_fix": "Drop the sticker clause and state how the art-item bonus is judged."
+ },
+ {
+  "n": 348,
+  "name": "Kallist Rhoka",
+  "oracle_id": "ff7f4b1c-792f-483d-881c-eabc2cba9408",
+  "category": "OTHER",
+  "severity": "minor",
+  "problem": "Its only trigger is 'when you cast Kallist Rhoka', and a Momir token is never cast, so the copy effect never happens; the 2/2 prowess deathtouch body still works.",
+  "suggested_fix": "Make the copy effect an ETB trigger, or note the cast trigger as inert."
+ },
+ {
+  "n": 350,
+  "name": "Keeper of the Crown // Coronation of the Wilds",
+  "oracle_id": "8ba8b599-f724-4845-9169-81adf2aa6142",
+  "category": "RENDER_PROBLEM",
+  "severity": "minor",
+  "problem": "The art box includes the card frame: the '(adventurer)' label and the 'Creature - Human Noble' type bar are drawn inside the picture area. The adventure half is not printed, which is acceptable.",
+  "suggested_fix": "Crop the art to the picture area so the frame labels and type bar are excluded."
+ },
+ {
+  "n": 359,
+  "name": "Knight in _____ Armor",
+  "oracle_id": "3fb59fc3-080b-4511-8a47-f7b21dc1532e",
+  "category": "DEPENDS_ON_PHYSICAL_CARD",
+  "severity": "minor",
+  "problem": "Its protection depends on a name sticker put on it on entry, which a slip cannot receive, so the protection never applies; the 2/1 first striker works.",
+  "suggested_fix": "Let the controller write or choose the name on entry, or note the protection as inert."
+ },
+ {
+  "n": 364,
+  "name": "Knight of the Kitchen Sink",
+  "oracle_id": "849dd2f2-c89a-46fb-bb89-7c506e9f7e82",
+  "category": "DEPENDS_ON_PHYSICAL_CARD",
+  "severity": "broken",
+  "problem": "Protection from black borders depends on a border colour the slip never prints, so no player can tell whether a source qualifies.",
+  "suggested_fix": "Print the border colour on the slip, or replace the protection with one based on printed information."
+ },
+ {
+  "n": 365,
+  "name": "Knight of the Kitchen Sink",
+  "oracle_id": "d6f8aac5-2c38-4a3b-af84-0d3d26704a98",
+  "category": "DEPENDS_ON_PHYSICAL_CARD",
+  "severity": "broken",
+  "problem": "Protection from watermarks depends on a watermark the slip never prints, so the protection cannot be applied.",
+  "suggested_fix": "Replace with protection from a property the slip prints, such as color or name."
+ },
+ {
+  "n": 366,
+  "name": "Knight of the Kitchen Sink",
+  "oracle_id": "ea7aaf0f-0bb3-453f-9a7a-803bad0e77cd",
+  "category": "DEPENDS_ON_PHYSICAL_CARD",
+  "severity": "broken",
+  "problem": "Protection from even collector numbers depends on the collector number, which the slip does not print, so no player can check it.",
+  "suggested_fix": "Print the collector number on the slip, or replace with protection from a printed property."
+ },
+ {
+  "n": 367,
+  "name": "Knight of the Kitchen Sink",
+  "oracle_id": "f3819ef2-8ed5-431e-8eff-2477bc496dac",
+  "category": "DEPENDS_ON_PHYSICAL_CARD",
+  "severity": "broken",
+  "problem": "Protection from odd collector numbers depends on the collector number, which the slip does not print, so no player can check it.",
+  "suggested_fix": "Print the collector number on the slip, or replace with protection from a printed property."
+ },
+ {
+  "n": 368,
+  "name": "Knight of the Widget",
+  "oracle_id": "2bd08110-ece1-4d64-a8bf-ce0d3332290e",
+  "category": "DEPENDS_ON_PHYSICAL_CARD",
+  "severity": "broken",
+  "problem": "Power and toughness equal the number of Order of the Widget watermarks among your permanents; watermarks are not printed on the slip, so the '*' values are undefined.",
+  "suggested_fix": "Replace the '*' with a fixed P/T, such as 2/2."
+ },
+ {
+  "n": 370,
+  "name": "Kozilek, Compleated",
+  "oracle_id": "fd0592e0-021a-450f-b0fb-e4a242dc16bf",
+  "category": "RENDER_PROBLEM",
+  "severity": "minor",
+  "problem": "The art crop shows the cut-off name bar at the top and the 'Legendary Creature - Phyrexian Eldrazi' type bar inside the picture. Separately, its only trigger is 'when you cast this spell', which a token never triggers.",
+  "suggested_fix": "Crop the art to the picture area; make the poison-counter trigger an ETB trigger."
+ },
+ {
+  "n": 376,
+  "name": "Lander Rizzi",
+  "oracle_id": "a8786e37-8985-4406-b39f-af7017f11e10",
+  "category": "OTHER",
+  "severity": "minor",
+  "problem": "The printed text says 'Search you library' in the Lander and Landerfall abilities (typo for 'your').",
+  "suggested_fix": "Correct 'you library' to 'your library'."
+ },
+ {
+  "n": 385,
+  "name": "Line Cutter",
+  "oracle_id": "a43d9793-b2ee-427c-95ca-285611aa1a4d",
+  "category": "DEPENDS_ON_PHYSICAL_CARD",
+  "severity": "minor",
+  "problem": "Its ETB 'roll to visit your Attractions' uses the physical Attraction deck, which a token does not have, so the ETB does nothing; the 3/4 body works.",
+  "suggested_fix": "Note the ETB as inert or replace it with an in-game effect."
+ },
+ {
+  "n": 386,
+  "name": "Lineprancers",
+  "oracle_id": "71433aef-5a06-449e-93b1-9565cb0afd93",
+  "category": "DEPENDS_ON_PHYSICAL_CARD",
+  "severity": "minor",
+  "problem": "It puts a power-and-toughness sticker on a creature, which a slip cannot receive, so the second ability has no sticker to target. The ticket gain and 2/2 body work.",
+  "suggested_fix": "Drop the sticker clauses or note them as inert."
+ },
+ {
+  "n": 389,
+  "name": "Lona, Tracker of the Known",
+  "oracle_id": "405a055a-2b16-42aa-be34-4299a80d7ec5",
+  "category": "DEPENDS_ON_PHYSICAL_CARD",
+  "severity": "minor",
+  "problem": "Both abilities depend on how many different English Magic releases a card has been printed in; the slip prints only the first printing, so the count cannot be checked and the 1/1 body is the only reliable value.",
+  "suggested_fix": "Replace the print-count condition with an in-game condition, or print the release count on the slip."
+ },
+ {
+  "n": 390,
+  "name": "Loopy Lobster",
+  "oracle_id": "a9745ef6-b961-4fb4-9dde-4097c09bd92d",
+  "category": "MISSING_INFO",
+  "severity": "broken",
+  "problem": "The P/T box reads '?/?' and the stage lines print as 'Stage 1 -', 'Stage 2 - Evolve', and so on, with the stage P/T values (1/4, 4/1, 2/4, 4/4) dropped from the text. The art crop also shows the type bar and cut-off name at the top.",
+  "suggested_fix": "Print the stage P/T values in the stage lines (Stage 1 (1/4), Stage 2 (4/1), Stage 3 (2/4), Stage 4 (4/4)) and set the box to Stage 1, 1/4."
+ },
+ {
+  "n": 415,
+  "name": "Meet and Greet \"Sisay\"",
+  "oracle_id": "8b10de03-d7ae-49da-8562-2a51347c2da7",
+  "category": "DEPENDS_ON_PHYSICAL_CARD",
+  "severity": "minor",
+  "problem": "Its modes count flavor-text lines or compare expansion symbols on the cast spell, and neither is printed on the slip, so the trigger can only be resolved by checking the physical spell.",
+  "suggested_fix": "State that these checks are made on the physical spell, or make each mode use printed slip information."
+ },
+ {
+  "n": 420,
+  "name": "Metagamer",
+  "oracle_id": "50d20679-ffad-4b1d-b491-26ddfb5a2249",
+  "category": "OUT_OF_GAME_SETUP",
+  "severity": "minor",
+  "problem": "Its only ability taxes cards from the winning decks of the latest Mythic Championship, which is real-world tournament information a token game cannot use; the 2/2 is vanilla in practice.",
+  "suggested_fix": "Replace the ability with an in-game effect, or mark it as inert."
+ },
+ {
+  "n": 423,
+  "name": "Minotaur de Force",
+  "oracle_id": "67151297-3d25-4882-b562-56025ee81f48",
+  "category": "DEPENDS_ON_PHYSICAL_CARD",
+  "severity": "minor",
+  "problem": "The ETB gives tickets (fine) but then asks you to put a sticker on a nonland permanent, which a slip cannot receive; the 2/1 haste body works.",
+  "suggested_fix": "Drop the sticker clause or note it as inert."
+ },
+ {
+  "n": 427,
+  "name": "Modular Monstrosity",
+  "oracle_id": "c5d69038-d6c6-4c80-af86-a5df237d280f",
+  "category": "OUT_OF_GAME_SETUP",
+  "severity": "minor",
+  "problem": "Its only ability depends on a keyword chosen for other cards named Modular Monstrosity 'today' within five seconds of an opponent casting a spell, which requires a record of previous games and real-time play that a token game cannot have.",
+  "suggested_fix": "Let the controller choose any printed keyword when an opponent casts a spell, or drop the ability."
+ },
+ {
+  "n": 430,
+  "name": "Monitor Monitor",
+  "oracle_id": "f59fe075-f507-4a2c-a65c-725ff3084bd0",
+  "category": "DEPENDS_ON_PHYSICAL_CARD",
+  "severity": "minor",
+  "problem": "Its ETB 'open an Attraction' uses the physical Attraction deck, which a token does not have, so the ETB does nothing; the dice reroll and 2/5 body work.",
+  "suggested_fix": "Note the ETB as inert or replace it with an in-game effect."
+ },
+ {
+  "n": 441,
+  "name": "Myntasha, Honored One",
+  "oracle_id": "6fc7ecff-749b-48a5-8ed4-8154d2570738",
+  "category": "OUT_OF_GAME_SETUP",
+  "severity": "minor",
+  "problem": "Its additional cost is opening a sealed booster pack and its cascade works from the booster pile, neither of which exists in a token game; the 3/3 body is vanilla in practice.",
+  "suggested_fix": "Make cascade work from the library and drop the sealed-booster cost."
+ },
+ {
+  "n": 442,
+  "name": "Myojin of Night's Reach and Grim Betrayal",
+  "oracle_id": "46376bc5-a18c-4986-99d7-b3707c516c23",
+  "category": "OTHER",
+  "severity": "broken",
+  "problem": "The indestructible counter is only placed when the card is cast from hand, and a Momir token is never cast, so the counter never exists and its only activated ability can never be used.",
+  "suggested_fix": "Give the token the indestructible counter on entry, or make the activated ability work without the counter."
+ },
+ {
+  "n": 443,
+  "name": "Myra the Magnificent",
+  "oracle_id": "4f0c3154-1917-4bb5-9ba2-446943a88808",
+  "category": "DEPENDS_ON_PHYSICAL_CARD",
+  "severity": "minor",
+  "problem": "Both abilities require opening and visiting Attractions from the physical Attraction deck, which a token does not have; the 2/4 body is the only working part.",
+  "suggested_fix": "Note the Attraction abilities as inert or replace them with in-game effects."
+ },
+ {
+  "n": 444,
+  "name": "Mysterious Hero",
+  "oracle_id": "94ca324e-fa68-490b-8dbe-543e3584f1b4",
+  "category": "OUT_OF_GAME_SETUP",
+  "severity": "minor",
+  "problem": "Super Secret Identity happens before the game in a sleeve, which a token does not have; the hexproof and card-draw parts work.",
+  "suggested_fix": "Drop the Super Secret Identity line or mark it as inert."
+ },
+ {
+  "n": 449,
+  "name": "Nightmare Moon // Princess Luna",
+  "oracle_id": "e724bddb-6195-4943-b9c6-decc96717998",
+  "category": "OUT_OF_GAME_SETUP",
+  "severity": "minor",
+  "problem": "Princess Luna's transform trigger chooses up to six cards you own from outside the game with a moon in their art, which a token game cannot do; the transform itself and both faces print correctly.",
+  "suggested_fix": "Remove the outside-the-game exile from the back face, or mark it as inert."
+ },
+ {
+  "n": 463,
+  "name": "Oilskelion",
+  "oracle_id": "61654a2b-bd08-424b-bc67-7220524470f8",
+  "category": "OUT_OF_GAME_SETUP",
+  "severity": "minor",
+  "problem": "Oil Sunburst gives oil counters for each color of mana spent to cast it. A token is never cast, so it enters with zero oil counters and the ping ability can never be used.",
+  "suggested_fix": "Print it as a fixed 4/4 with two oil counters so the ping ability works."
+ },
+ {
+  "n": 468,
+  "name": "Old-Fashioned Vampire",
+  "oracle_id": "1f187c40-9262-4fca-a696-7c09441b2594",
+  "category": "OTHER",
+  "severity": "minor",
+  "problem": "The +2/+2 and deathtouch depend on whether it is dark outdoors, a real-world condition the slip cannot show or check.",
+  "suggested_fix": "Replace the condition with an in-game one or make the ability unconditional."
+ },
+ {
+  "n": 475,
+  "name": "Oracle of the Alpha",
+  "oracle_id": "b77dcee1-f42e-4c9d-b6b7-6d5885826060",
+  "category": "OTHER",
+  "severity": "minor",
+  "problem": "Conjure is a digital-only (Alchemy) mechanic; the Power Nine cards it conjures into the library have no paper equivalent on the slip.",
+  "suggested_fix": "Replace the conjure clause with a fixed effect such as drawing a card or creating a Treasure."
+ },
+ {
+  "n": 476,
+  "name": "Orcish Paratroopers",
+  "oracle_id": "38211d9d-bf49-4612-a55f-8ce18711c7c8",
+  "category": "DEPENDS_ON_PHYSICAL_CARD",
+  "severity": "minor",
+  "problem": "The ETB requires physically flipping the card from a height and checking whether it lands face up, which the printed slip cannot represent.",
+  "suggested_fix": "Replace the flip test with a die roll or a plain sacrifice condition that the slip can express."
+ },
+ {
+  "n": 478,
+  "name": "Ormacar, Relic Wraith",
+  "oracle_id": "db957d57-d36d-4d7b-92ae-5a1385a1be97",
+  "category": "OUT_OF_GAME_SETUP",
+  "severity": "minor",
+  "problem": "The +X/+X depends on controlling a Precious (a second commander), which a token cannot have, and the P/T box prints an odd '001/001'.",
+  "suggested_fix": "Print a plain 1/1 with the Precious bonus removed."
+ },
+ {
+  "n": 479,
+  "name": "Our Market Research Shows That Players Like Really Long Card Names So We Made this Card to Have the Absolute Longest Card Name Ever Elemental",
+  "oracle_id": "94a3b2af-0741-48c5-b827-6ff529bafae3",
+  "category": "DEPENDS_ON_PHYSICAL_CARD",
+  "severity": "minor",
+  "problem": "Art rampage counts creatures in the blocker's art, which is dithered on the slip and hard to count reliably.",
+  "suggested_fix": "Replace the art count with a text-based count, such as the number of other creatures the blocker controls."
+ },
+ {
+  "n": 480,
+  "name": "Overt Operative",
+  "oracle_id": "391df15f-e346-46aa-8987-56dfb18c1844",
+  "category": "OUT_OF_GAME_SETUP",
+  "severity": "minor",
+  "problem": "Assemble needs a separate Contraption deck, which a Momir token does not have, so the combat-damage trigger does nothing.",
+  "suggested_fix": "Replace the assemble clause with a fixed effect such as creating a 1/1 token."
+ },
+ {
+  "n": 482,
+  "name": "Panglacial Shinobi",
+  "oracle_id": "0b60ea9f-a9d5-45cd-ac10-dfc443944ffe",
+  "category": "OUT_OF_GAME_SETUP",
+  "severity": "minor",
+  "problem": "Library ninjutsu only works while searching a library, so the token's ability can never be activated.",
+  "suggested_fix": "Drop the library ninjutsu line and keep the 1/3 body and draw trigger."
+ },
+ {
+  "n": 484,
+  "name": "Park Bleater",
+  "oracle_id": "02f31e00-646d-4971-8704-1583bbfcddd6",
+  "category": "DEPENDS_ON_PHYSICAL_CARD",
+  "severity": "minor",
+  "problem": "Relies on Unfinity tickets ({TK}) and stickers, which are physical components the slip does not provide.",
+  "suggested_fix": "Replace the ticket and sticker clauses with counters or a fixed effect the slip can express."
+ },
+ {
+  "n": 487,
+  "name": "Pearl Collector",
+  "oracle_id": "a5ce937f-425f-4c24-a9d3-1bf8a244632b",
+  "category": "OTHER",
+  "severity": "minor",
+  "problem": "Conjure is a digital-only mechanic; the Mox Pearl it conjures into hand has no physical source for a paper token.",
+  "suggested_fix": "Replace the conjure clause with a fixed effect such as creating a Treasure."
+ },
+ {
+  "n": 488,
+  "name": "Petting Zookeeper",
+  "oracle_id": "ad6dd363-e1b7-4df4-b9b6-4f5c1fae3bc6",
+  "category": "OUT_OF_GAME_SETUP",
+  "severity": "minor",
+  "problem": "Open an Attraction draws from an Attraction deck that a Momir token does not have, so the ETB does nothing.",
+  "suggested_fix": "Replace the attraction clause with a fixed effect such as creating a 1/1 token."
+ },
+ {
+  "n": 489,
+  "name": "Phila, Unsealed",
+  "oracle_id": "42bcf7b9-d83f-42ff-a400-2717cefbd383",
+  "category": "OTHER",
+  "severity": "minor",
+  "problem": "Both text clauses depend on the result of a 2023 Unknown event, which never applies to a token, so the slip's extra text is inert.",
+  "suggested_fix": "Drop the event clauses and keep the 4/4 artifact Golem."
+ },
+ {
+  "n": 490,
+  "name": "Phoebe, Head of S.N.E.A.K.",
+  "oracle_id": "19a94c0a-df0c-437b-96ce-a219a10ceaa0",
+  "category": "DEPENDS_ON_PHYSICAL_CARD",
+  "severity": "minor",
+  "problem": "Restriction and steal ability refer to flavor text and watermarks, which the slip does not print, so a player cannot check them.",
+  "suggested_fix": "Replace the flavor-text restriction with a printed-value restriction, such as creatures with power 4 or more."
+ },
+ {
+  "n": 496,
+  "name": "Phyrexian Librarian",
+  "oracle_id": "d3f2cd46-e4e4-4020-88c2-001085fad6b1",
+  "category": "DEPENDS_ON_PHYSICAL_CARD",
+  "severity": "minor",
+  "problem": "Upkeep balances the top library card on its body and sacrifices it if balanced cards touch, which cannot happen with a paper token and has no library.",
+  "suggested_fix": "Replace the balance-and-fall trigger with a plain upkeep effect the slip can express."
+ },
+ {
+  "n": 500,
+  "name": "Pinchy McStingbutt",
+  "oracle_id": "4ad0664d-fede-4b75-bb3f-53d5060ca01d",
+  "category": "OTHER",
+  "severity": "minor",
+  "problem": "Conjure is a digital-only mechanic; the random Death of a Thousand Stings-type cards it conjures have no physical source.",
+  "suggested_fix": "Replace the conjure clause with a fixed effect such as drawing a card."
+ },
+ {
+  "n": 501,
+  "name": "Pinkie Pie",
+  "oracle_id": "818f7024-bdce-4cf2-af64-00ae7864defb",
+  "category": "DEPENDS_ON_PHYSICAL_CARD",
+  "severity": "minor",
+  "problem": "The Treasure trigger checks whether another spell has a smile in its art, which a player cannot verify from the slip.",
+  "suggested_fix": "Replace the art condition with a text-based condition, such as spells with a given name or type."
+ },
+ {
+  "n": 503,
+  "name": "Pirk, Heroic Captain",
+  "oracle_id": "e8e2cd4d-c0b0-4a4f-bbc9-2d51c99ed5b7",
+  "category": "OUT_OF_GAME_SETUP",
+  "severity": "minor",
+  "problem": "The Spacecraft token needs a physical station card and a written name, and the station draw cannot happen with a paper token.",
+  "suggested_fix": "Drop the station and naming text and keep the 2/2 body with a plain effect."
+ },
+ {
+  "n": 508,
+  "name": "Polis the Planeshifter",
+  "oracle_id": "0392f4ee-0614-4330-96ba-36d310c818e4",
+  "category": "OUT_OF_GAME_SETUP",
+  "severity": "minor",
+  "problem": "Choosing a random plane needs a Planechase plane deck, which a token does not have, so its main ability is undefined.",
+  "suggested_fix": "Replace the random plane with a fixed ability or delete the plane clauses."
+ },
+ {
+  "n": 515,
+  "name": "Prize Wall",
+  "oracle_id": "41b05346-8531-4086-96a5-e973aff150cb",
+  "category": "DEPENDS_ON_PHYSICAL_CARD",
+  "severity": "minor",
+  "problem": "Gains Unfinity tickets ({TK}) and places stickers, which are physical components the slip does not provide.",
+  "suggested_fix": "Replace the ticket and sticker abilities with counters or a fixed effect the slip can express."
+ },
+ {
+  "n": 516,
+  "name": "Proficient Pyrodancer",
+  "oracle_id": "ddd3f530-1ea4-4b1e-9f9b-5d34fa626529",
+  "category": "DEPENDS_ON_PHYSICAL_CARD",
+  "severity": "minor",
+  "problem": "Its ETB and pump both depend on placing and tracking art stickers, which the slip cannot represent.",
+  "suggested_fix": "Replace the art sticker mechanic with a counter-based version or a fixed effect."
+ },
+ {
+  "n": 518,
+  "name": "Pygmy Giant",
+  "oracle_id": "e00ef3d4-bee7-4bdb-9e25-f0068bbe142d",
+  "category": "DEPENDS_ON_PHYSICAL_CARD",
+  "severity": "minor",
+  "problem": "Damage uses a number in the sacrificed creature's text box, but the text box includes flavor text, which the slip omits.",
+  "suggested_fix": "Change the damage to use a printed value such as the sacrificed creature's power."
+ },
+ {
+  "n": 523,
+  "name": "Quick Fixer",
+  "oracle_id": "a4f50771-4a10-4d5d-a7c4-0e24c873a0ae",
+  "category": "OUT_OF_GAME_SETUP",
+  "severity": "minor",
+  "problem": "Combat damage opens an Attraction from an Attraction deck that a token does not have, so the trigger does nothing.",
+  "suggested_fix": "Replace the attraction clause with a fixed effect such as creating a 1/1 token."
+ },
+ {
+  "n": 525,
+  "name": "Rad Rascal",
+  "oracle_id": "66d4a218-5404-4389-b495-eaeda9a34401",
+  "category": "OUT_OF_GAME_SETUP",
+  "severity": "minor",
+  "problem": "The ETB opens an Attraction from an Attraction deck that a token does not have, so the clause does nothing.",
+  "suggested_fix": "Replace the attraction clause with a fixed effect such as creating a 1/1 token."
+ },
+ {
+  "n": 529,
+  "name": "Rarity",
+  "oracle_id": "d7d46d09-eadf-4e82-8a4e-86ce981a7b0f",
+  "category": "DEPENDS_ON_PHYSICAL_CARD",
+  "severity": "minor",
+  "problem": "The protection ability requires revealing a My Little Pony toy the player owns, a physical object the slip cannot provide.",
+  "suggested_fix": "Replace the toy reveal with a generic cost and a chosen color."
+ },
+ {
+  "n": 530,
+  "name": "Rat in the Hat",
+  "oracle_id": "b18489a8-d5c1-4ae4-a419-ba0868cf2653",
+  "category": "DEPENDS_ON_PHYSICAL_CARD",
+  "severity": "minor",
+  "problem": "Targets a creature card that has a hat, which is a judgment about card art rather than a rules property.",
+  "suggested_fix": "Replace 'has a hat' with a creature type or a named list of cards."
+ },
+ {
+  "n": 534,
+  "name": "Red Herring",
+  "oracle_id": "0e99efaf-6402-44c5-ae8b-1f5bb1b68333",
+  "category": "OUT_OF_GAME_SETUP",
+  "severity": "minor",
+  "problem": "The exchange ability works only from the player's hand, and a token is never in hand, so the ability cannot be used.",
+  "suggested_fix": "Make the exchange work from the battlefield, such as swapping with a permanent you control."
+ },
+ {
+  "n": 536,
+  "name": "Red and Black Legac",
+  "oracle_id": "47fb3947-92e7-40d9-9874-03b4b9c50500",
+  "category": "OUT_OF_GAME_SETUP",
+  "severity": "minor",
+  "problem": "Its counter depends on the mana spent to cast it, which a token never has, so it enters with neither counter.",
+  "suggested_fix": "Print a fixed deathtouch or first strike keyword and drop the mana-spent clause."
+ },
+ {
+  "n": 539,
+  "name": "Retto, Family Racer",
+  "oracle_id": "2bdf4c31-fbcc-4523-8ae3-b17cf6b64ce3",
+  "category": "OUT_OF_GAME_SETUP",
+  "severity": "minor",
+  "problem": "Requires writing down five family creatures before the game, which never happens for a token, so the family ability does nothing.",
+  "suggested_fix": "Replace the secret list with a fixed two +1/+1 counters effect or drop the clause."
+ },
+ {
+  "n": 540,
+  "name": "Reverse Ninja",
+  "oracle_id": "ef59c3c6-4e99-4d84-9a94-878cc02326b9",
+  "category": "OUT_OF_GAME_SETUP",
+  "severity": "minor",
+  "problem": "Ustujnin works only from hand by putting the card onto the battlefield, which a token cannot do, so only the 1/1 deathtouch body is usable.",
+  "suggested_fix": "Replace Ustujnin with a battlefield-usable ability or drop it."
+ },
+ {
+  "n": 542,
+  "name": "Ride Guide",
+  "oracle_id": "8772e5cc-d3f3-4d68-86e7-6c105f39930a",
+  "category": "OUT_OF_GAME_SETUP",
+  "severity": "minor",
+  "problem": "The ETB opens an Attraction from an Attraction deck that a token does not have, so the clause does nothing.",
+  "suggested_fix": "Replace the attraction clause with a fixed effect such as creating a 1/1 token."
+ },
+ {
+  "n": 549,
+  "name": "Riveting Rigger",
+  "oracle_id": "a6d33c18-c217-4b35-b12d-0f8be1a04e9a",
+  "category": "OUT_OF_GAME_SETUP",
+  "severity": "minor",
+  "problem": "Assembling a Contraption needs a Contraption deck that a token does not have, so the sacrifice-for-counters clause has no payoff.",
+  "suggested_fix": "Replace the assemble clause with a fixed effect or drop it."
+ },
+ {
+  "n": 551,
+  "name": "Robo-Piñata",
+  "oracle_id": "9ce17fde-71ec-482a-b9f9-78681bc894d8",
+  "category": "DEPENDS_ON_PHYSICAL_CARD",
+  "severity": "minor",
+  "problem": "The death trigger gives Unfinity tickets or places a sticker, which are physical components the slip does not provide.",
+  "suggested_fix": "Replace the ticket and sticker options with a fixed effect or counters."
+ },
+ {
+  "n": 558,
+  "name": "Roxi, Publicist to the Stars",
+  "oracle_id": "5e24a352-7c90-458b-9bb2-bd4bc22bc748",
+  "category": "DEPENDS_ON_PHYSICAL_CARD",
+  "severity": "minor",
+  "problem": "Power counts art stickers on permanents and the ETB distributes art stickers, which the slip cannot track.",
+  "suggested_fix": "Replace the art sticker count with a counter-based power or a fixed value."
+ },
+ {
+  "n": 559,
+  "name": "Ruby Collector",
+  "oracle_id": "ca927d6b-77f7-49fa-a686-12fa981a8bd4",
+  "category": "OTHER",
+  "severity": "minor",
+  "problem": "Conjure is a digital-only mechanic; the Mox Ruby it conjures into hand has no physical source for a paper token.",
+  "suggested_fix": "Replace the conjure clause with a fixed effect such as creating a Treasure."
+ },
+ {
+  "n": 563,
+  "name": "Rusko, Clockmaker",
+  "oracle_id": "ccb456a0-3abd-4bde-a453-20d2da210e05",
+  "category": "OTHER",
+  "severity": "minor",
+  "problem": "Conjure is a digital-only mechanic; Midnight Clock is conjured onto the battlefield with no physical equivalent.",
+  "suggested_fix": "Replace the conjure clause with a fixed effect or a printed token."
+ },
+ {
+  "n": 564,
+  "name": "S.N.E.A.K. Dispatcher",
+  "oracle_id": "4f2155dd-f694-45a0-9a68-6c5998a556d8",
+  "category": "DEPENDS_ON_PHYSICAL_CARD",
+  "severity": "minor",
+  "problem": "Checks for an Agents of S.N.E.A.K. watermark on the top library card, which the slip does not show.",
+  "suggested_fix": "Replace the watermark check with a condition on a printed property, such as the top card being a creature."
+ },
+ {
+  "n": 566,
+  "name": "Sagrada Familiar",
+  "oracle_id": "ba621907-7aaa-448a-8acc-5d28521eb581",
+  "category": "OUT_OF_GAME_SETUP",
+  "severity": "minor",
+  "problem": "Its triggers refer to commander spells, and a Momir token has no commander, so the cost reduction and Stained Glass tokens never happen.",
+  "suggested_fix": "Replace the commander trigger with a fixed effect or drop it and keep the 0/5 reach defender."
+ },
+ {
+  "n": 568,
+  "name": "Sanguine Sipper",
+  "oracle_id": "ea787e29-5e24-4136-bdf6-bee338899e34",
+  "category": "DEPENDS_ON_PHYSICAL_CARD",
+  "severity": "minor",
+  "problem": "Gains lifelink while the controller has a stickered permanent, a physical Unfinity sticker the slip cannot represent.",
+  "suggested_fix": "Replace the sticker condition with an unconditional lifelink or a counter-based condition."
+ },
+ {
+  "n": 569,
+  "name": "Sapphire Collector",
+  "oracle_id": "7de34763-6d81-4bec-92cf-61a0d15ad45f",
+  "category": "OTHER",
+  "severity": "minor",
+  "problem": "Conjure is a digital-only mechanic; the Mox Sapphire it conjures into hand has no physical source for a paper token.",
+  "suggested_fix": "Replace the conjure clause with a fixed effect such as creating a Treasure."
+ },
+ {
+  "n": 571,
+  "name": "Sawtooth Avenger",
+  "oracle_id": "2a8b56cb-b972-4d88-b417-3984891b6253",
+  "category": "OUT_OF_GAME_SETUP",
+  "severity": "broken",
+  "problem": "Its P/T is 0/0 and it only gets +1/+1 counters from the mana spent to cast it, which a token never has, so the token dies on entering.",
+  "suggested_fix": "Print a fixed P/T such as 3/3 and keep the three-counter deathtouch, lifelink or menace ability."
+ },
+ {
+  "n": 572,
+  "name": "Scampire",
+  "oracle_id": "64dbed80-b3a2-4a0f-afe4-c3d968173e50",
+  "category": "DEPENDS_ON_PHYSICAL_CARD",
+  "severity": "minor",
+  "problem": "Gains Unfinity tickets and places a sticker on a graveyard creature, both physical components the slip does not provide.",
+  "suggested_fix": "Replace the ticket and sticker clauses with counters or a fixed effect."
+ },
+ {
+  "n": 573,
+  "name": "Scared Stiff",
+  "oracle_id": "4a5d8acd-a460-43b2-816a-70f61d7831af",
+  "category": "DEPENDS_ON_PHYSICAL_CARD",
+  "severity": "minor",
+  "problem": "Gains menace only while the controller has a stickered permanent, a physical Unfinity sticker the slip cannot represent.",
+  "suggested_fix": "Replace the sticker condition with a condition the slip can express, or make menace unconditional."
+ },
+ {
+  "n": 576,
+  "name": "Seasoned Buttoneer",
+  "oracle_id": "6048a682-f218-4039-8d5e-3e5156817fb2",
+  "category": "OUT_OF_GAME_SETUP",
+  "severity": "minor",
+  "problem": "The ETB opens an Attraction from an Attraction deck that a token does not have, so the clause does nothing.",
+  "suggested_fix": "Replace the attraction clause with a fixed effect such as creating a 1/1 token."
+ },
+ {
+  "n": 581,
+  "name": "Seluma, Light of Aysen",
+  "oracle_id": "dbbf6379-01b4-400d-a277-5887e6be1d0f",
+  "category": "OUT_OF_GAME_SETUP",
+  "severity": "minor",
+  "problem": "The Rulebreaker line changes deckbuilding rules, which do not apply to a token, so that line is inert.",
+  "suggested_fix": "Drop the Rulebreaker line and keep the 4/4 flier with its combat-damage trigger."
+ },
+ {
+  "n": 583,
+  "name": "Shahrazad and Sindbad",
+  "oracle_id": "de7593ef-4115-46f7-a90b-5e12f049ec73",
+  "category": "OTHER",
+  "severity": "minor",
+  "problem": "Combat damage starts a full subgame played with both libraries, which cannot be run from a printed slip.",
+  "suggested_fix": "Replace the subgame trigger with a simple effect such as a life loss or a draw."
+ },
+ {
+  "n": 584,
+  "name": "Shedding Snake",
+  "oracle_id": "10debff6-facb-4bbb-b183-a6e7208d7141",
+  "category": "OUT_OF_GAME_SETUP",
+  "severity": "minor",
+  "problem": "Its ETB reduces commander tax on commanders, and a Momir token has no commanders, so the clause does nothing.",
+  "suggested_fix": "Remove the commander-tax clause and keep the 6/5 menace body."
+ },
+ {
+  "n": 585,
+  "name": "Shellephant",
+  "oracle_id": "544f35f0-56b7-44f9-ae82-3a425553c5cd",
+  "category": "OTHER",
+  "severity": "minor",
+  "problem": "The P/T box prints '?/?' and the slip does not show which base (1/4 or 3/3) is in effect.",
+  "suggested_fix": "Print a fixed base P/T or state the default choice on the slip."
+ },
+ {
+  "n": 586,
+  "name": "Shen, Wish Granter",
+  "oracle_id": "15feddee-9e2a-48a9-842b-3e9e9b5664c2",
+  "category": "OUT_OF_GAME_SETUP",
+  "severity": "minor",
+  "problem": "Scattering seven Dragonstorm Globe token cards into the library needs physical cards, and the win needs seven such permanents, which a token cannot produce.",
+  "suggested_fix": "Replace the scatter and seven-Globe win with a fixed effect the slip can express."
+ },
+ {
+  "n": 590,
+  "name": "Sigardian Evangel",
+  "oracle_id": "a5550795-8cd3-4f29-a9df-02c48b124dbc",
+  "category": "OTHER",
+  "severity": "minor",
+  "problem": "Conjure is a digital-only mechanic; the copy it puts into hand has no physical source, though the tap ETB still works.",
+  "suggested_fix": "Replace the conjure clause with a fixed effect or a printed copy."
+ },
+ {
+  "n": 594,
+  "name": "Slaying Mantis",
+  "oracle_id": "7f67856a-a3f2-4b1c-b10d-40d786dbc481",
+  "category": "DEPENDS_ON_PHYSICAL_CARD",
+  "severity": "minor",
+  "problem": "Enters by being thrown three feet and fights creatures it touched, which requires physically throwing the slip.",
+  "suggested_fix": "Replace the throw with a plain ETB fight against one chosen creature."
+ },
+ {
+  "n": 599,
+  "name": "Sly Spy",
+  "oracle_id": "25aa7281-faf7-44a0-8969-112f40419796",
+  "category": "DEPENDS_ON_PHYSICAL_CARD",
+  "severity": "minor",
+  "problem": "The destroy effect targets a creature facing left in its art, which a player can only judge from dithered art.",
+  "suggested_fix": "Replace the facing condition with a named creature type or a free choice of target."
+ },
+ {
+  "n": 600,
+  "name": "Sly Spy",
+  "oracle_id": "8ca76d15-a3b8-424e-920a-66d28da6ef62",
+  "category": "DEPENDS_ON_PHYSICAL_CARD",
+  "severity": "minor",
+  "problem": "The destroy effect targets a creature facing right in its art, which a player can only judge from dithered art.",
+  "suggested_fix": "Replace the facing condition with a named creature type or a free choice of target."
+ },
+ {
+  "n": 606,
+  "name": "Snapsail Rider",
+  "oracle_id": "4e6c17f0-ecd8-4eaf-9e2d-3643d64d20f3",
+  "category": "OTHER",
+  "severity": "minor",
+  "problem": "Its ETB changes the match's base points, which is outside a single Momir game and has no in-game effect.",
+  "suggested_fix": "Replace the match-points clause with an in-game effect such as drawing a card."
+ },
+ {
+  "n": 611,
+  "name": "Solaflora, Intergalactic Icon",
+  "oracle_id": "8d222aa1-1205-42bc-b607-1cfbba46cb23",
+  "category": "DEPENDS_ON_PHYSICAL_CARD",
+  "severity": "minor",
+  "problem": "Counters and stickers on Solaflora are shared with other creatures, but stickers are physical Unfinity components the slip cannot show.",
+  "suggested_fix": "Drop the sticker wording and keep the counter-sharing text in plain form."
+ },
+ {
+  "n": 613,
+  "name": "Soul Drainer",
+  "oracle_id": "a0d90dcb-5e10-48bf-b147-bab06223c491",
+  "category": "OUT_OF_GAME_SETUP",
+  "severity": "minor",
+  "problem": "The ETB targets a commander an opponent controls, which does not exist in a Momir game, so the ETB has no target and does nothing.",
+  "suggested_fix": "Replace 'destroy target commander' with 'destroy target creature an opponent controls'."
+ },
+ {
+  "n": 614,
+  "name": "Soul Swindler",
+  "oracle_id": "52d90fc8-bd72-432b-a6f8-d4bf6398c50d",
+  "category": "OUT_OF_GAME_SETUP",
+  "severity": "minor",
+  "problem": "The ETB opens an Attraction from an Attraction deck that a token does not have, and the indestructible condition depends on it.",
+  "suggested_fix": "Replace the attraction clause with a fixed effect and make the indestructible condition a printed one."
+ },
+ {
+  "n": 619,
+  "name": "Spike, Tournament Grinder",
+  "oracle_id": "004b2032-0d29-4361-b9c8-a3c0c7b63e2c",
+  "category": "OUT_OF_GAME_SETUP",
+  "severity": "minor",
+  "problem": "Its ability reveals a banned card from outside the game, which a token has no access to, so the ability is dead.",
+  "suggested_fix": "Drop the outside-the-game reveal and keep the 1/1 body."
+ },
+ {
+  "n": 620,
+  "name": "Spinnerette, Arachnobat",
+  "oracle_id": "9372f286-5ea6-4abb-b695-1ad5f46efe34",
+  "category": "OUT_OF_GAME_SETUP",
+  "severity": "minor",
+  "problem": "The ETB opens an Attraction from an Attraction deck that a token does not have, and the bonus needs three Attractions.",
+  "suggested_fix": "Replace the attraction clauses with a fixed effect or drop them."
+ },
+ {
+  "n": 626,
+  "name": "Squirrel Squatters",
+  "oracle_id": "7af6b952-9e53-4f5d-ba6f-d31b42e91bbe",
+  "category": "OUT_OF_GAME_SETUP",
+  "severity": "minor",
+  "problem": "The ETB opens an Attraction from an Attraction deck and the attack trigger counts Attractions visited, which a token cannot do.",
+  "suggested_fix": "Replace the attraction clauses with a fixed effect such as creating a 1/1 Squirrel on attack."
+ },
+ {
+  "n": 627,
+  "name": "Standing Army",
+  "oracle_id": "ae4725e4-7455-4aa7-9360-81e957d7afa8",
+  "category": "OTHER",
+  "severity": "minor",
+  "problem": "Vigilance depends on whether the player is standing, a real-world posture the slip cannot show or check.",
+  "suggested_fix": "Replace the condition with an in-game one or make vigilance unconditional."
+ },
+ {
+  "n": 629,
+  "name": "Steady-Handed Mook",
+  "oracle_id": "4928262c-96eb-475f-ae91-2db82f749cd0",
+  "category": "OUT_OF_GAME_SETUP",
+  "severity": "minor",
+  "problem": "Its ETB assembles a Contraption from a Contraption deck that a token does not have, so the ETB does nothing.",
+  "suggested_fix": "Replace the assemble clause with a fixed effect or drop it and keep the 1/1 deathtouch body."
+ },
+ {
+  "n": 630,
+  "name": "Steamflogger Service Rep",
+  "oracle_id": "97644280-f612-4918-b076-69a20f0a9f3b",
+  "category": "OUT_OF_GAME_SETUP",
+  "severity": "minor",
+  "problem": "Assembling a Contraption needs a Contraption deck that a token does not have, so the clause has no effect.",
+  "suggested_fix": "Replace the assemble clause with a fixed effect or drop it."
+ },
+ {
+  "n": 631,
+  "name": "Steamflogger Temp",
+  "oracle_id": "92e34cfd-d27a-4352-9451-95ddfa3976dd",
+  "category": "OUT_OF_GAME_SETUP",
+  "severity": "minor",
+  "problem": "Its ability assembles a Contraption from a Contraption deck that a token does not have, so the ability does nothing.",
+  "suggested_fix": "Replace the assemble ability with a fixed effect or drop it."
+ },
+ {
+  "n": 632,
+  "name": "Steamflogger of the Month",
+  "oracle_id": "657de352-940f-4201-9c65-5d127de95055",
+  "category": "OUT_OF_GAME_SETUP",
+  "severity": "minor",
+  "problem": "Assembles a Contraption for each Contraption you control, which is always zero for a token, so the ETB does nothing.",
+  "suggested_fix": "Drop the assemble clause and keep the 3/3 body."
+ },
+ {
+  "n": 636,
+  "name": "Stiltstrider",
+  "oracle_id": "9c0d7d7d-5513-4e2b-b834-1ff999ab24f5",
+  "category": "DEPENDS_ON_PHYSICAL_CARD",
+  "severity": "minor",
+  "problem": "The ETB gives two Unfinity tickets and then a sticker on a permanent, both physical components the slip does not provide.",
+  "suggested_fix": "Replace the ticket and sticker clauses with counters or a fixed effect."
+ },
+ {
+  "n": 638,
+  "name": "Stocking Tiger",
+  "oracle_id": "4dc780cc-9961-445f-93bc-54ec80789bce",
+  "category": "DEPENDS_ON_PHYSICAL_CARD",
+  "severity": "minor",
+  "problem": "Enters with a sealed booster pack under it and unwraps it on combat damage, which needs a physical booster pack the slip cannot provide.",
+  "suggested_fix": "Replace the booster pack with a Treasure token or a card draw."
+ },
+ {
+  "n": 642,
+  "name": "Strixhaven Film Student // Cut",
+  "oracle_id": "c5fc0e43-fb1a-40f1-b476-ac0caa54f23b",
+  "category": "OTHER",
+  "severity": "minor",
+  "problem": "The slip prints only the creature face; the prepared state refers to the Cut spell, which a token can never cast, so the prepare trigger does nothing.",
+  "suggested_fix": "Replace the 'becomes prepared' effect with a fixed effect or print the Cut face with a note."
+ },
+ {
+  "n": 647,
+  "name": "Suspicious Nanny",
+  "oracle_id": "2be2b936-3899-4932-940e-7ec989607ec8",
+  "category": "OUT_OF_GAME_SETUP",
+  "severity": "minor",
+  "problem": "Its combat-damage trigger reassembles a Contraption the opponent controls, and no Contraptions exist in a Momir game, so the trigger does nothing.",
+  "suggested_fix": "Replace the reassemble trigger with a fixed effect such as drawing a card."
+ },
+ {
+  "n": 649,
+  "name": "Sword-Swallowing Seraph",
+  "oracle_id": "01efde9a-a20d-4972-b17f-c2d9eb024b0b",
+  "category": "DEPENDS_ON_PHYSICAL_CARD",
+  "severity": "minor",
+  "problem": "The ETB and pump both use name stickers, which are physical Unfinity components the slip cannot represent.",
+  "suggested_fix": "Replace the name sticker with a counter or a fixed effect the slip can express."
+ },
+ {
+  "n": 650,
+  "name": "Syr Cadian, Knight Owl",
+  "oracle_id": "d847854a-8449-4731-a320-b144995042f4",
+  "category": "OTHER",
+  "severity": "minor",
+  "problem": "Its vigilance and flying activate only from sunrise to sunset or sunset to sunrise, real-world times the game cannot check.",
+  "suggested_fix": "Use a game-based day or night counter or make the abilities unconditional."
+ },
+ {
+  "n": 652,
+  "name": "Syx, Robot Overlord",
+  "oracle_id": "54779b84-7dc7-4a89-b0ae-b6c59af5ead8",
+  "category": "OUT_OF_GAME_SETUP",
+  "severity": "minor",
+  "problem": "Its upkeep trigger depends on secretly writing five invaders before the game, which never happens for a token, so the trigger does nothing.",
+  "suggested_fix": "Drop the invader setup and keep the 2/2 body with a fixed effect."
+ },
+ {
+  "n": 653,
+  "name": "T.A.P.P.E.R.",
+  "oracle_id": "6fe49c8d-478e-4240-92fd-8eac66b2e15e",
+  "category": "DEPENDS_ON_PHYSICAL_CARD",
+  "severity": "minor",
+  "problem": "The tap cost needs an untapped creature that has a hat, which is a judgment about card art the slip cannot make reliably.",
+  "suggested_fix": "Replace 'has a hat' with a creature type such as Clown."
+ },
+ {
+  "n": 658,
+  "name": "Tax Keeper",
+  "oracle_id": "5544279d-362c-4eb2-a8bf-a8f9e766947e",
+  "category": "OUT_OF_GAME_SETUP",
+  "severity": "minor",
+  "problem": "Gets +X/+X from the highest commander tax, and a Momir game has no commanders, so it is always a 1/1.",
+  "suggested_fix": "Print a plain 1/1 and drop the commander-tax text."
+ },
+ {
+  "n": 660,
+  "name": "Tchotchke Elemental",
+  "oracle_id": "2c25ee6d-36aa-4237-90ac-5a2a6874d5a1",
+  "category": "DEPENDS_ON_PHYSICAL_CARD",
+  "severity": "minor",
+  "problem": "Grows by placing unique physical items and Unfinity stickers or counters on it, which the slip cannot represent.",
+  "suggested_fix": "Replace the item and sticker growth with a plain counter-based version the slip can track."
+ },
+ {
+  "n": 662,
+  "name": "Team Mage",
+  "oracle_id": "c8f9529d-c7e5-4715-ac09-7a7f10f6800d",
+  "category": "OTHER",
+  "severity": "minor",
+  "problem": "The ETB depends on a team (Cloudspire or Speed Demons) that a token is never on, and the text reads 'search you library' (a typo).",
+  "suggested_fix": "Fix 'you library' to 'your library' and replace the team split with a single fixed search."
+ },
+ {
+  "n": 667,
+  "name": "That Which Was Compleated",
+  "oracle_id": "8dcccb10-7f10-4be8-b945-4c87b6d2f052",
+  "category": "RENDER_PROBLEM",
+  "severity": "minor",
+  "problem": "The two Phyrexian colorless symbols in the mana cost render as small 'CP' text in circles rather than the Phyrexian symbol.",
+  "suggested_fix": "Render the {C/P} symbols as proper Phyrexian mana glyphs or spell the cost as text."
+ },
+ {
+  "n": 669,
+  "name": "The Alien Spellslayer",
+  "oracle_id": "ffb82497-3958-4594-a152-acf0635d31a7",
+  "category": "OTHER",
+  "severity": "minor",
+  "problem": "The type line is misspelled 'Alien Perfomer', and the {Z} rainbow symbol is an unusual glyph a player may misread.",
+  "suggested_fix": "Correct the type line to 'Performer' and add a clear legend for the rainbow symbol."
+ },
+ {
+  "n": 670,
+  "name": "The Ancient Dingus",
+  "oracle_id": "57debcd1-440e-4369-becc-fe71c434bbc8",
+  "category": "OUT_OF_GAME_SETUP",
+  "severity": "minor",
+  "problem": "Its Food replacement puts a random card from a stack of unsleeved cards outside the game into hand, which a token cannot access.",
+  "suggested_fix": "Replace the outside-the-game card stack with a fixed effect such as drawing a card."
+ },
+ {
+  "n": 676,
+  "name": "The Beleaguered Boxer",
+  "oracle_id": "3061c41f-7f58-4f38-afc8-add035cf0c60",
+  "category": "OUT_OF_GAME_SETUP",
+  "severity": "minor",
+  "problem": "The ETB opens a booster pack and removes up to three cards from your deck permanently, but a token has no deck and the pack is physical. The 6/6 body still works.",
+  "suggested_fix": "Replace the ETB with a fixed effect such as drawing a card, keeping the 6/6 body."
+ },
+ {
+  "n": 684,
+  "name": "The Chaos Keeper",
+  "oracle_id": "e8080592-3782-4aa7-84ca-2c019263bf69",
+  "category": "DEPENDS_ON_PHYSICAL_CARD",
+  "severity": "minor",
+  "problem": "It enters with a sealed booster pack under it and its combat-damage trigger takes a card from that pack, which a slip cannot provide. The 1/1 body still works.",
+  "suggested_fix": "Replace the sealed pack with 'reveal the top card of your library and put it into your hand' on combat damage."
+ },
+ {
+  "n": 685,
+  "name": "The Charitable Drafter",
+  "oracle_id": "3d85e2b9-d324-49ca-9d38-a83e880f1467",
+  "category": "OUT_OF_GAME_SETUP",
+  "severity": "minor",
+  "problem": "The ETB opens a booster pack and drafts it with other players, which needs physical packs and other people. The 3/5 body still works.",
+  "suggested_fix": "Replace the draft with a fixed draw or card-selection effect that uses only the library."
+ },
+ {
+  "n": 686,
+  "name": "The Charitable Kids",
+  "oracle_id": "416151f2-8913-4b6e-bc66-134f07da92ac",
+  "category": "OUT_OF_GAME_SETUP",
+  "severity": "minor",
+  "problem": "Its upkeep gift takes a nonland card from outside the game, which a token game cannot supply, so the main ability does nothing. The 2/6 body still works.",
+  "suggested_fix": "Make the gift come from your own hand, or remove the gift and keep the draw, life and counter reward."
+ },
+ {
+  "n": 690,
+  "name": "The Collector",
+  "oracle_id": "d85f70d8-272a-4f62-8e71-92507782db0a",
+  "category": "DEPENDS_ON_PHYSICAL_CARD",
+  "severity": "minor",
+  "problem": "Both abilities depend on a physical card signed by its artist, which the slip cannot represent, so the discard ability is never usable. The 5/5 body still works.",
+  "suggested_fix": "Replace 'signed card' with a condition on the card in play, or drop the abilities."
+ },
+ {
+  "n": 692,
+  "name": "The Commander Recommender",
+  "oracle_id": "696c9e73-b5df-4662-8b66-c3e0d462b583",
+  "category": "OUT_OF_GAME_SETUP",
+  "severity": "minor",
+  "problem": "The ETB brings out a separate Commander deck and has opponents guess from fifteen cards of it, which is outside the game and needs another physical deck.",
+  "suggested_fix": "Replace it with a look-at-top or draw effect from your own library."
+ },
+ {
+  "n": 710,
+  "name": "The Egotistical Velociraptor",
+  "oracle_id": "e0fa50f5-43e5-4b84-89b3-9b6eb5bc7bcc",
+  "category": "OUT_OF_GAME_SETUP",
+  "severity": "minor",
+  "problem": "The ETB needs 'if you cast it', which a token never meets, and it needs another Magic player outside the game to take over. The 6/6 body still works.",
+  "suggested_fix": "Remove the cast condition and the take-over clause, or replace it with a fixed draw and life effect."
+ },
+ {
+  "n": 713,
+  "name": "The Faction Dragon",
+  "oracle_id": "68a71222-aa93-465f-8f8c-73a241c88ba5",
+  "category": "OUT_OF_GAME_SETUP",
+  "severity": "broken",
+  "problem": "The mana cost is chosen during deckbuilding, so the slip prints no mana cost at all even though the card is MV 3. The 4/3 flyer has no readable cost.",
+  "suggested_fix": "Print a fixed three-pip cost, for example {W}{B}{G}, and drop the deckbuilding faction choice."
+ },
+ {
+  "n": 716,
+  "name": "The Fifth Alias",
+  "oracle_id": "af0396fe-ef88-4976-b77a-8684a89d5e68",
+  "category": "OUT_OF_GAME_SETUP",
+  "severity": "minor",
+  "problem": "Its only ability needs a secret list of five nonland cards made from the deck before the game, which a token does not have, so the ability never works. The 5/5 body still works.",
+  "suggested_fix": "Replace the ability with a fixed printed list or a simpler free-cast effect, or remove it."
+ },
+ {
+  "n": 720,
+  "name": "The Generational Historian",
+  "oracle_id": "409fc553-a5e2-44fa-87eb-cd88eded5a75",
+  "category": "OUT_OF_GAME_SETUP",
+  "severity": "minor",
+  "problem": "The cost reduction depends on a year chosen before the game, which a token never gets, so the static does nothing. The 1/2 body still works.",
+  "suggested_fix": "Print a fixed year in the text, for example 'Spells released in 2024 cost {1} less to cast'."
+ },
+ {
+  "n": 723,
+  "name": "The Good Time Sleuth",
+  "oracle_id": "3ee92331-5c48-4941-997b-11229298fca7",
+  "category": "OTHER",
+  "severity": "minor",
+  "problem": "The type line prints as 'Legendary Creature - Human?' with a literal question mark that looks like a printing error. The card otherwise works.",
+  "suggested_fix": "Print the type line as 'Legendary Creature - Human'."
+ },
+ {
+  "n": 725,
+  "name": "The Gunky Runner",
+  "oracle_id": "7d3b14c9-0a0a-479b-a7fe-a87ec708e74d",
+  "category": "OUT_OF_GAME_SETUP",
+  "severity": "minor",
+  "problem": "Its ETB and upkeep shuffle three 'Gunk' cards into opponents' libraries; Gunk is not a card in any game and a token game cannot supply it. The 5/5 body still works.",
+  "suggested_fix": "Remove the Gunk shuffle, or replace it with an effect that uses only cards in play."
+ },
+ {
+  "n": 740,
+  "name": "The Keeper of Kaldra",
+  "oracle_id": "f337f906-50d8-4367-a761-df6282045722",
+  "category": "OUT_OF_GAME_SETUP",
+  "severity": "minor",
+  "problem": "The ETB adds three Kaldra equipment as companions from outside the game, which needs cards outside the game. The 3/3 body and hexproof clause still work.",
+  "suggested_fix": "Remove the companion clause or replace it with 'create a Kaldra Equipment token'."
+ },
+ {
+  "n": 759,
+  "name": "The Most Dangerous Gamer",
+  "oracle_id": "dcb9337b-d5fd-4cd2-a41f-900d170a5ded",
+  "category": "DEPENDS_ON_PHYSICAL_CARD",
+  "severity": "minor",
+  "problem": "Its ETB and attack trigger open Attractions from a separate physical Attraction deck, and the prize trigger depends on that deck, so most of its text cannot be used as printed. The 2/2 deathtouch body still works.",
+  "suggested_fix": "Replace 'open an Attraction' with a non-physical effect such as putting a +1/+1 counter on it."
+ },
+ {
+  "n": 770,
+  "name": "The Policy Maker",
+  "oracle_id": "2d426c89-6cef-44be-8e56-ccf6d94c2d3d",
+  "category": "OUT_OF_GAME_SETUP",
+  "severity": "minor",
+  "problem": "Its ETB and attack trigger need a person outside the game to propose a rule, which a Momir game does not supply. The 3/3 body still works.",
+  "suggested_fix": "Have the table propose the rule instead, or remove the trigger."
+ },
+ {
+  "n": 774,
+  "name": "The Rebellious Intelligence",
+  "oracle_id": "2c582cc7-95c3-492d-9832-075e1e64bccb",
+  "category": "OUT_OF_GAME_SETUP",
+  "severity": "minor",
+  "problem": "Each upkeep it puts a random card from outside the game into your hand, which a token game cannot supply. The 5/5 body and mana ability still work.",
+  "suggested_fix": "Change it to 'put a random card from your library into your hand', or remove the trigger."
+ },
+ {
+  "n": 776,
+  "name": "The Rhystic Storyteller",
+  "oracle_id": "c5374ea8-169f-427c-b94d-94d0e98431c6",
+  "category": "DEPENDS_ON_PHYSICAL_CARD",
+  "severity": "minor",
+  "problem": "Its trigger counts spells with ten or more words of flavor text, and flavor text is not printed on the slip. The 2/3 body still works.",
+  "suggested_fix": "Change the trigger to count words in the rules text, or print the flavor text on the slip."
+ },
+ {
+  "n": 783,
+  "name": "The Sayer of Don't",
+  "oracle_id": "8580fa33-5bbc-4dff-9c54-226d547afd3f",
+  "category": "RENDER_PROBLEM",
+  "severity": "minor",
+  "problem": "The rainbow mana symbol {Z} is drawn as a black circle with a letter Z, not a rainbow glyph. The reminder text explains it, but it can be misread as a letter.",
+  "suggested_fix": "Use the actual rainbow mana glyph for Z in the cost and rules text."
+ },
+ {
+  "n": 788,
+  "name": "The Spike Cactus",
+  "oracle_id": "ab9cba15-4393-4cc5-8324-dae98a9e7642",
+  "category": "OTHER",
+  "severity": "broken",
+  "problem": "Printed as 0/0, and its only counters come from the mana spent to cast it. A token is never cast, so it enters with no counters and dies immediately.",
+  "suggested_fix": "Print a fixed body such as 3/3 for MV 3 and drop the cast-mana counters, or make the counters equal to its mana value."
+ },
+ {
+  "n": 790,
+  "name": "The Strixhaven-Lorwyn Rover",
+  "oracle_id": "db0c209c-f17e-4897-9989-05e17dbaf261",
+  "category": "OUT_OF_GAME_SETUP",
+  "severity": "minor",
+  "problem": "Its only ability depends on a college and creature type chosen before the game begins, which a token never gets, so the copy trigger has no defined target. The text also has a typo, 'beings'.",
+  "suggested_fix": "Print a fixed college and creature type in the text and fix 'beings' to 'begins'."
+ },
+ {
+  "n": 791,
+  "name": "The Stylish Spellslayer",
+  "oracle_id": "e8d70392-c848-4867-9ee5-01e568e3fa8d",
+  "category": "RENDER_PROBLEM",
+  "severity": "minor",
+  "problem": "The rainbow mana symbol {Z} is drawn as a black circle with a letter Z, not a rainbow glyph, in both the cost and the rules text. The reminder text explains it, but it can be misread as a letter.",
+  "suggested_fix": "Use the actual rainbow mana glyph for Z in the cost and rules text."
+ },
+ {
+  "n": 798,
+  "name": "The Urza Finder",
+  "oracle_id": "d66ccf1d-6442-465d-82e7-cc4890cc79d6",
+  "category": "OTHER",
+  "severity": "broken",
+  "problem": "Printed as 0/0, and its only toughness comes from Urza-named permanents. With none on the battlefield it dies on entering, before its ETB can help.",
+  "suggested_fix": "Print a fixed base P/T, such as 1/1, with the Urza bonus added on top."
+ },
+ {
+  "n": 805,
+  "name": "The Whiteboarder",
+  "oracle_id": "ad0f1851-695e-44b0-ad91-9ed6489713f6",
+  "category": "DEPENDS_ON_PHYSICAL_CARD",
+  "severity": "minor",
+  "problem": "The anthem and token ability refer to white-bordered cards and to writing notes and erasing text, which a slip and a game cannot represent. The 1/3 body still works.",
+  "suggested_fix": "Replace 'white-bordered' with a named token type and drop the writing requirement."
+ },
+ {
+  "n": 810,
+  "name": "The Zassacre Zirl",
+  "oracle_id": "089390fe-d521-4d96-8aec-4008a15901f7",
+  "category": "OTHER",
+  "severity": "minor",
+  "problem": "The ETB destroys a commander only 'if you cast them', which a token never satisfies, so the ETB never fires. The 4/4 body and draw trigger still work.",
+  "suggested_fix": "Remove 'if you cast them' so the ETB works on entering."
+ },
+ {
+  "n": 814,
+  "name": "Ticketomaton",
+  "oracle_id": "dc8290d7-83b0-49ef-b0de-7ebb3633a149",
+  "category": "DEPENDS_ON_PHYSICAL_CARD",
+  "severity": "minor",
+  "problem": "Its ETB puts a sticker on a permanent, and stickers are physical Unfinity pieces that a slip cannot carry. The 2/2 body still works.",
+  "suggested_fix": "Replace the sticker with a +1/+1 counter or drop the sticker clause."
+ },
+ {
+  "n": 815,
+  "name": "Ticking Mime Bomb",
+  "oracle_id": "8b4748f6-7dd7-4ebb-8ae9-4535d8247d57",
+  "category": "OUT_OF_GAME_SETUP",
+  "severity": "minor",
+  "problem": "Its ETB pantomimes to a person outside the game who picks the target, and a Momir game has no outside person, so the damage has no defined target.",
+  "suggested_fix": "Have the controller choose a creature they don't control as the target."
+ },
+ {
+  "n": 822,
+  "name": "Toralf's Disciple",
+  "oracle_id": "5bce8636-aa2f-4f0f-b374-60c1eb1d360a",
+  "category": "OUT_OF_GAME_SETUP",
+  "severity": "minor",
+  "problem": "Each attack conjures four Lightning Bolts from outside the game into the library, which a token game cannot supply. The 3/3 haste body still works.",
+  "suggested_fix": "Drop the conjure trigger, or replace it with an effect that uses only the library."
+ },
+ {
+  "n": 825,
+  "name": "Trapeze Artist",
+  "oracle_id": "e5d4eea2-f188-4c53-a878-0f7167206408",
+  "category": "DEPENDS_ON_PHYSICAL_CARD",
+  "severity": "broken",
+  "problem": "It enters by physically flipping the card, and if the flip fails it returns to hand. A token cannot be flipped, and a token returned to hand ceases to exist.",
+  "suggested_fix": "Drop the flip requirement and keep the 2/1 flyer."
+ },
+ {
+  "n": 834,
+  "name": "Tusk and Whiskers",
+  "oracle_id": "de45de7e-5bba-4612-8bb7-755710d93ecf",
+  "category": "DEPENDS_ON_PHYSICAL_CARD",
+  "severity": "minor",
+  "problem": "Its ability puts a sticker on a permanent, and stickers are physical Unfinity pieces that a slip cannot carry. The 4/4 body still works.",
+  "suggested_fix": "Replace the sticker with a counter or remove the sticker clause."
+ },
+ {
+  "n": 846,
+  "name": "Vamping Vampire",
+  "oracle_id": "b71c544b-ba8f-4924-848d-fa0e897dfe94",
+  "category": "OTHER",
+  "severity": "minor",
+  "problem": "Its ETB deals damage equal to stall counters from Plot, but a token is never plotted from hand, so the damage is always 0. The 2/2 flying lifelink body still works.",
+  "suggested_fix": "Replace the ETB with a fixed damage amount."
+ },
+ {
+  "n": 850,
+  "name": "Vile Bile",
+  "oracle_id": "9dc97983-2403-4a1e-8317-fa8ed7c1c13d",
+  "category": "DEPENDS_ON_PHYSICAL_CARD",
+  "severity": "minor",
+  "problem": "Its trigger fires when a player's skin or fingernail touches the creature, a physical action with the slip that cannot be tracked in play. The 2.5/2.5 body still works.",
+  "suggested_fix": "Replace the trigger with an in-game one, such as 'whenever this creature is dealt damage, that creature's controller loses 2 life'."
+ },
+ {
+  "n": 853,
+  "name": "Vorthos, Steward of Myth",
+  "oracle_id": "ac5f7528-d9c8-4d9b-b84c-fbc52efec1b8",
+  "category": "DEPENDS_ON_PHYSICAL_CARD",
+  "severity": "minor",
+  "problem": "The cost reduction matches the chosen character by name, flavor text, or art, and flavor text is not printed on the slip. The 1/3 body still works.",
+  "suggested_fix": "Limit the match to name or art, or print the flavor text on the slip."
+ },
+ {
+  "n": 856,
+  "name": "Weaponized Scrap",
+  "oracle_id": "0f79d896-6e17-41d7-8078-0627f7e1b71b",
+  "category": "DEPENDS_ON_PHYSICAL_CARD",
+  "severity": "broken",
+  "problem": "Upgrade requires it to enter covering another artifact you control, and if it cannot, it is exiled. Covering is a physical action, so the token is usually exiled on entering.",
+  "suggested_fix": "Drop Upgrade and print it as a 6/6 haste artifact creature."
+ },
+ {
+  "n": 857,
+  "name": "Wee Champion",
+  "oracle_id": "ad8b90c0-4c66-4fc6-a749-cd10e6deabdb",
+  "category": "DEPENDS_ON_PHYSICAL_CARD",
+  "severity": "minor",
+  "problem": "Its only trigger depends on placing stickers, which are physical Unfinity pieces, so without them it is an inert 0/1.",
+  "suggested_fix": "Replace the sticker trigger with an effect that works in play, or drop it."
+ },
+ {
+  "n": 860,
+  "name": "Wicker Picker",
+  "oracle_id": "15a71d11-da00-4c1a-bf64-ec3f627ed6a3",
+  "category": "DEPENDS_ON_PHYSICAL_CARD",
+  "severity": "minor",
+  "problem": "Its static gives creature spells you cast a sticker kicker, which can never happen for a token because it is never cast. The 2/3 body still works.",
+  "suggested_fix": "Remove the sticker kicker clause."
+ },
+ {
+  "n": 867,
+  "name": "Witty Demon",
+  "oracle_id": "3fb1b853-62ef-47ac-86d1-d6fe6f7f6963",
+  "category": "OUT_OF_GAME_SETUP",
+  "severity": "minor",
+  "problem": "The ETB depends on the size of your starting library over the minimum, which a token does not have, so the 4-damage branch will usually apply. The 4/3 flyer still works.",
+  "suggested_fix": "Print only one branch, such as the card search, or fix the branch."
+ },
+ {
+  "n": 868,
+  "name": "Wizards of the _____",
+  "oracle_id": "786b0b50-adc7-4d58-b578-1e80680b89bd",
+  "category": "DEPENDS_ON_PHYSICAL_CARD",
+  "severity": "minor",
+  "problem": "Its ETB reads the unique vowels on a name sticker the player writes, a physical step; without a sticker it looks at zero cards. The 3/1 body still works.",
+  "suggested_fix": "Replace the sticker with a fixed name, or drop the look-at-top clause."
+ },
+ {
+  "n": 869,
+  "name": "Wizened Arbiter",
+  "oracle_id": "3726f4c5-c815-4368-abe4-e6463aea9e94",
+  "category": "OUT_OF_GAME_SETUP",
+  "severity": "minor",
+  "problem": "The ETB reveals a white card from outside the game, which does not exist in a token game. The 2/1 body still works.",
+  "suggested_fix": "Change it to exchange with a card in your hand that you name, or drop the trigger."
+ },
+ {
+  "n": 870,
+  "name": "Wolf in _____ Clothing",
+  "oracle_id": "58c9454b-7027-48f4-9e17-310e27b916d1",
+  "category": "DEPENDS_ON_PHYSICAL_CARD",
+  "severity": "minor",
+  "problem": "The ETB reads the unique vowels on a name sticker the player writes, a physical step; without one it does nothing. The 2/3 body still works.",
+  "suggested_fix": "Print a fixed -1/-1 count, or drop the sticker clause."
+ },
+ {
+  "n": 872,
+  "name": "Wowzer, the Aspirational",
+  "oracle_id": "affbbc80-3224-4c4e-bc57-a31f966f929f",
+  "category": "RENDER_PROBLEM",
+  "severity": "minor",
+  "problem": "The name wraps to two lines and the second line runs into the top of the art. The seven-symbol cost row is crowded, and the art crop includes the type-line text baked into the picture.",
+  "suggested_fix": "Shorten the title or fit it on one line, and crop the art to exclude the type-line text."
+ },
+ {
+  "n": 873,
+  "name": "Wrench-Rigger",
+  "oracle_id": "d5444ebd-11e0-4301-88b5-e5d72d85cfb2",
+  "category": "OUT_OF_GAME_SETUP",
+  "severity": "minor",
+  "problem": "Its ETB assembles a Contraption from the separate Contraption deck, which is outside the game. The 1/1 body still works.",
+  "suggested_fix": "Drop the Contraption trigger or replace it with a fixed effect."
+ },
+ {
+  "n": 875,
+  "name": "X",
+  "oracle_id": "ef10c6c6-8e84-46f6-8e11-cd35a2b8fbf1",
+  "category": "OTHER",
+  "severity": "minor",
+  "problem": "Its abilities work from an opponent's hand, and the tap ability puts X into an opponent's hand, where a token would cease to exist. The 2/2 body is usable but the abilities are dead.",
+  "suggested_fix": "Remove the hand-based abilities or replace them with battlefield effects."
+ },
+ {
+  "n": 876,
+  "name": "X, Mystery Racer",
+  "oracle_id": "a097ca92-c032-481c-8447-582c4ad50d02",
+  "category": "OTHER",
+  "severity": "minor",
+  "problem": "Its optional ETB puts X into an opponent's hand, where a token would cease to exist, and its second ability works only from an opponent's hand. The 5/5 body is fine.",
+  "suggested_fix": "Drop the hand clauses and keep the 5/5 body."
+ },
+ {
+  "n": 884,
+  "name": "Your Favorite Missing Character",
+  "oracle_id": "d0908840-684a-40fe-a066-88f0f97d010c",
+  "category": "OUT_OF_GAME_SETUP",
+  "severity": "minor",
+  "problem": "Its name, colors, creature types and one ability are all chosen during deckbuilding, so the token is a nameless 2/2 with no ability and only generic text.",
+  "suggested_fix": "Print a fixed name, colors and one ability in the text."
+ },
+ {
+  "n": 893,
+  "name": "_____ Bird Gets the Worm",
+  "oracle_id": "2ce375c8-7c37-40b3-95cf-e0aa958bb317",
+  "category": "DEPENDS_ON_PHYSICAL_CARD",
+  "severity": "minor",
+  "problem": "The ETB gains life equal to the unique vowels on a name sticker the player writes, a physical step; without a sticker it gains nothing. The 2/4 flyer still works.",
+  "suggested_fix": "Print a fixed life gain, or drop the sticker clause."
+ },
+ {
+  "n": 894,
+  "name": "_____ Goblin",
+  "oracle_id": "88222fd2-8316-426c-8218-64f6be5ca0f8",
+  "category": "DEPENDS_ON_PHYSICAL_CARD",
+  "severity": "minor",
+  "problem": "The ETB adds {R} for each unique vowel on a name sticker the player writes, a physical step; without one it adds nothing. The 2/2 body still works.",
+  "suggested_fix": "Print a fixed amount of {R}, or drop the sticker clause."
+ },
+ {
+  "n": 895,
+  "name": "_____ _____ _____ Trespasser",
+  "oracle_id": "75854e14-5f15-443d-b342-b27fc3ab4b6e",
+  "category": "DEPENDS_ON_PHYSICAL_CARD",
+  "severity": "minor",
+  "problem": "Its pump scales with the name stickers the player writes, which are physical; without one the pump is +0/+0. The 2/1 body still works.",
+  "suggested_fix": "Print a fixed pump, or drop the sticker clause."
+ },
+ {
+  "n": 896,
+  "name": "_____-o-saurus",
+  "oracle_id": "32921952-8846-418d-8689-c42dbc24a7b8",
+  "category": "DEPENDS_ON_PHYSICAL_CARD",
+  "severity": "minor",
+  "problem": "The ETB puts counters equal to the unique vowels on a name sticker the player writes, a physical step; without one it adds no counters. The 3/3 body still works.",
+  "suggested_fix": "Print a fixed counter count, or drop the sticker clause."
+ }
+]
