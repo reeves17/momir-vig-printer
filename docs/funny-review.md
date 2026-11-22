@@ -62,7 +62,7 @@ Card fixes, in `momir/fixes.py`:
 | Awoken Nephilim | Copies a Guildpact Nephilim named during deckbuilding; was MV 0 `*/*` | Moved to MV 5 (every Guildpact Nephilim is MV 5), with a note to name one |
 | Inspirational Antelope, Built Bear, Your Favorite Missing Character, The Strixhaven-Lorwyn Rover, Convention Maro | Choices made before the game (Maro's text has literal `[CHOICE A]`) | A "Momir:" note: make the choice when the token is created |
 | The Faction Dragon | Cost comes from a commander faction; the slip had no cost | A note: no commander, so no faction and no cost |
-| Enolc, Perfect Clone | A copy of your partner commander, so with no commander it had no cost and undefined `*/*`. Missed in the first triage. | A note: as the token is created, it becomes a copy of another creature you control but keeps its name; with none, it's a 0/0 |
+| Enolc, Perfect Clone | A copy of your partner commander, so with no commander it had no cost and undefined `*/*`. Missed in the first triage. | A note: no commanders, so it copies nothing; it's a 0/0 and dies. It stays at MV 0 as a dud. A Clone reading was tried and rejected: at MV 0 it's a free copy of your best creature, far stronger than anything else there. |
 
 `momir verify` checks that the B.F.M., Common Curve Filler, Awoken Nephilim and Enolc fixes are
 still applied after every rebuild, and `tests/test_fixes.py` covers each fix.

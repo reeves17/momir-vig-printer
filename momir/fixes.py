@@ -15,8 +15,8 @@ card-by-card fixes:
   one of those is MV 5, so it moves from MV 0 to MV 5.
 * Cards that make a choice before the game get a "Momir:" note saying to make it
   when the token is created.
-* Enolc, Perfect Clone copies a partner commander, which Momir doesn't have. Its
-  note makes it a Clone of another creature you control that keeps its name.
+* Enolc, Perfect Clone copies a partner commander, which Momir doesn't have, so
+  its note says it's a 0/0 that dies: a dud, like Walking Ballista at X = 0.
 
 Regular Momir already has dud rolls (0/0 X creatures, "when you cast" triggers,
 commander-only text), so cards that are merely weak as tokens are left alone.
@@ -50,11 +50,10 @@ NOTES = {
     "The Faction Dragon": "it isn't your commander, so it has no faction and no mana cost.",
     "Awoken Nephilim": "name a Nephilim from Guildpact when this token is created. "
                        "It's a copy of that card, and legendary.",
-    # Its cost and */* come from a partner commander, which Momir doesn't have; the
-    # closest sensible reading is a Clone that keeps its name (added after the review).
-    "Enolc, Perfect Clone": "there are no commanders, so as this token is created, choose another "
-                            "creature you control. It's a copy of that creature, except it keeps its "
-                            "name. With no other creature, it's a 0/0.",
+    # Its cost and */* come from a partner commander, which Momir doesn't have, so
+    # it's a 0/0. Making it a Clone was tried and rejected: at MV 0 (no mana, just a
+    # discard) a free copy of your best creature is far stronger than anything else there.
+    "Enolc, Perfect Clone": "there are no commanders, so it copies nothing. It's a 0/0 and dies.",
 }
 MV = {"Awoken Nephilim": 5}
 

@@ -138,8 +138,13 @@ Two follow-ups in the same session:
 
 - **The miss.** The reviewers had flagged Enolc as broken, but triage filed it as a dud. With no
   commander, its cost and `*/*` are undefined, so its slip didn't make sense.
-- **The fix.** A "Momir:" note in `momir/fixes.py`: it becomes a copy of another creature you
-  control, keeping its name; with none, it's a 0/0. `verify` checks for the note.
+- **The fix.** A "Momir:" note in `momir/fixes.py`. The first version (commit `a3daff1`) made it
+  a Clone: a copy of another creature you control, keeping its name. The user pointed out
+  that's too strong. At MV 0, Momir costs no mana (just a discarded land), so it was a free copy
+  of your best creature, far beyond any other MV 0 roll. The options were a Clone moved to MV 4,
+  or an honest dud. The user chose the dud. The note now reads "there are no commanders, so it
+  copies nothing. It's a 0/0 and dies", and `verify` checks that it's still at MV 0 with its
+  note.
 - **The pool-wide scan.** Every funny card was scanned for undefined cost or stats. Only Enolc
   needed a fix; Shellephant, Catch of the Day, the die-roll cards and Loopy Lobster define their
   own stats.

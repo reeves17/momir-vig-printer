@@ -43,7 +43,7 @@ def test_notes_and_mv_moves():
     assert by["Awoken Nephilim"]["mv"] == 5 and "Guildpact" in by["Awoken Nephilim"]["note"]
     assert by["Inspirational Antelope"]["note"].startswith("choose the keyword")
     assert by["Mesa Chicken"]["note"] is None
-    assert by["Enolc, Perfect Clone"]["mv"] == 0 and "copy of that creature" in by["Enolc, Perfect Clone"]["note"]
+    assert by["Enolc, Perfect Clone"]["mv"] == 0 and "It's a 0/0 and dies" in by["Enolc, Perfect Clone"]["note"]
 
 
 def test_flavor_and_details_only_when_rules_refer_to_them():
