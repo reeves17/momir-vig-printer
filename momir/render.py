@@ -1,8 +1,9 @@
 """Render a Momir token slip as a 1-bit image, 384 dots wide.
 
 Layout (top to bottom): name + mana cost, dithered art, type line, rules text,
-P/T, back face for transform/flip cards, then the artist / copyright credit
-that Scryfall asks for whenever art crops are shown.
+P/T, back face for transform/flip cards, then the footer: the card's original
+set and rarity, and the artist / copyright credit that Scryfall asks for
+whenever art crops are shown.
 
 Slips are a fixed 88 mm (704 dots at 8 dots/mm), the long edge of a real card,
 so they stack and shuffle evenly. If a card does not fit, the layout reflows:
@@ -22,6 +23,7 @@ from PIL import Image, ImageDraw, ImageFont
 
 from .art import PRINT_WIDTH
 from .paths import ART_DIR, FONTS_DIR
+from .pool import first_printed_text
 
 W = PRINT_WIDTH
 SLIP_ROWS = 704          # 88 mm at 203 dpi
@@ -154,22 +156,43 @@ def text_block(text: str, size: int, bold: bool = False, align: str = "left",
     return h, draw_fn
 
 
+NAME_MIN_W = 140  # narrower than this beside the cost, and the cost moves below the name
+
+
 def header_block(name: str, cost: str, size: int) -> Block:
+    full = W - 2 * MARGIN
+    cost_pcs = _pieces(cost.replace(" ", "")) if cost else []
+
+    def cost_width(f) -> int:
+        return sum(_piece_width(k, t, f) for k, t in cost_pcs)
+
     cf = font(size, True)
-    cost_w = sum(_piece_width(k, t, cf) for k, t in _pieces(cost.replace(" ", ""))) if cost else 0
-    avail = W - 2 * MARGIN - cost_w - (8 if cost_w else 0)
+    cost_w = cost_width(cf)
+    # A huge cost (B.F.M.'s fifteen {B}) gets its own line, shrunk to fit.
+    stacked = cost_w > full - NAME_MIN_W
+    if stacked:
+        cs = size
+        while cs > 12 and cost_width(font(cs, True)) > full:
+            cs -= 1
+        cf = font(cs, True)
+    avail = full if stacked else full - cost_w - (8 if cost_w else 0)
     s = size
     while s > 18 and font(s, True).getlength(name) > avail:
         s -= 1
     nf = font(s, True)
     lh = _line_h(nf, 0.05)
     lines = wrap(name, nf, avail)
-    h = max(len(lines) * lh, _line_h(cf, 0.05))
+    cost_lh = _line_h(cf, 0.05)
+    h = len(lines) * lh + cost_lh if stacked else max(len(lines) * lh, cost_lh)
 
     def draw_fn(img, draw, y):
-        _draw_lines(draw, lines, nf, MARGIN, y + max(0, (_line_h(cf, 0.05) - lh) // 2), lh)
+        if stacked:
+            _draw_lines(draw, lines, nf, MARGIN, y, lh)
+            _draw_lines(draw, [cost_pcs], cf, MARGIN, y + len(lines) * lh, cost_lh, align="right")
+            return
+        _draw_lines(draw, lines, nf, MARGIN, y + max(0, (cost_lh - lh) // 2), lh)
         if cost:
-            _draw_lines(draw, [_pieces(cost.replace(" ", ""))], cf, MARGIN, y, lh, align="right")
+            _draw_lines(draw, [cost_pcs], cf, MARGIN, y, lh, align="right")
     return h, draw_fn
 
 
@@ -273,15 +296,23 @@ def _face_blocks(face: dict, lay: Layout, back: bool = False) -> List[Block]:
     return blocks
 
 
-def _footer(card: dict, pool_size: Optional[int]) -> List[Block]:
+def footer_lines(card: dict, pool_size: Optional[int]) -> List[str]:
+    lines = []
+    first = first_printed_text(card)
+    if first:
+        lines.append(f"First printed: {first}")
     credit = "™ & © Wizards of the Coast"
     if card.get("artist"):
         credit = f"Illus. {card['artist']} · {credit}"
     tail = f"MOMIR TOKEN · MV {card['mv']}"
     if pool_size:
         tail += f" · 1 of {pool_size:,}"
-    lines = [credit, tail]
-    return [spacer(GAP), rule_block(1), spacer(3), text_block("\n".join(lines), 13), spacer(4)]
+    return lines + [credit, tail]
+
+
+def _footer(card: dict, pool_size: Optional[int]) -> List[Block]:
+    text = "\n".join(footer_lines(card, pool_size))
+    return [spacer(GAP), rule_block(1), spacer(3), text_block(text, 13), spacer(4)]
 
 
 def load_art(oracle_id: str, art_dir: Path = ART_DIR) -> Optional[Image.Image]:
@@ -295,6 +326,10 @@ def load_art(oracle_id: str, art_dir: Path = ART_DIR) -> Optional[Image.Image]:
 def render_card(card: dict, art: Optional[Image.Image] = None, pool_size: Optional[int] = None,
                 fixed_length: bool = True) -> Image.Image:
     faces = card["faces"]
+    if not card.get("artist"):
+        # Text-only playtest cards (Unknown Event, Prismatic Pride) have no
+        # illustration; Scryfall's "art crop" is just a slice of their text.
+        art = None
     footer = _footer(card, pool_size)
     best = None
     for lay in REFLOW:

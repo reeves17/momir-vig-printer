@@ -1,6 +1,6 @@
 """Command line: build the card index and art on a PC, and dry-run slips as PNGs.
 
-    momir build-data            download oracle_cards, filter, write data/momir.db, verify
+    momir build-data            download oracle_cards + default_cards, filter, write data/momir.db, verify
     momir verify                re-run checks (--update-snapshot to accept new counts)
     momir counts                per-MV pool sizes
     momir build-art             fetch + pre-dither art crops (--mv, --limit, --redither)
@@ -10,7 +10,7 @@
 
 On the Pi (or with --mock on a computer):
     momir run                   the Momir box: knob, display, printer
-    momir print 4               roll one MV-4 creature and print it (bench test)
+    momir print 4               roll one MV-4 creature and print it (bench test; --pool funny)
     momir print-test            print a heat/density test pattern
     momir display-test          show 123456 and every digit on the TM1637
 """
@@ -28,7 +28,7 @@ from pathlib import Path
 
 from . import art, paths, pool, render, scryfall, verify
 from . import config as configmod
-from .db import CardDB, write_db
+from .db import POOL_MODES, CardDB, write_db
 
 
 def _progress(stage: str, done: int, total: int) -> None:
@@ -36,33 +36,50 @@ def _progress(stage: str, done: int, total: int) -> None:
         print(f"  {stage}: {done}/{total}", flush=True)
 
 
-def cmd_build_data(a) -> int:
-    if a.offline:
-        src = scryfall.latest_cached_bulk(paths.CACHE_DIR)
+def _bulk(kind: str, offline: bool, force: bool):
+    """(path, updated) of the newest bulk file of `kind`, downloading it unless offline."""
+    if offline:
+        src = scryfall.latest_cached_bulk(paths.CACHE_DIR, kind)
         if src is None:
-            print("no cached bulk file; run without --offline", file=sys.stderr)
-            return 1
-        updated = src.name.split("-")[-1].split(".")[0]
-    else:
-        info = scryfall.bulk_info("oracle_cards")
-        updated = info["updated_at"]
-        print(f"oracle_cards updated {updated} ({info['compressed_size'] / 1e6:.1f} MB)")
-        src = scryfall.download_bulk(paths.CACHE_DIR, force=a.force_download)
-    print(f"reading {src.name}")
+            raise SystemExit(f"no cached {kind} bulk file; run without --offline")
+        return src, src.name.split("-")[-1].split(".")[0]
+    info = scryfall.bulk_info(kind)
+    print(f"{kind} updated {info['updated_at']} ({info['compressed_size'] / 1e6:.1f} MB)", flush=True)
+    return scryfall.download_bulk(paths.CACHE_DIR, kind, force=force), info["updated_at"]
+
+
+def cmd_build_data(a) -> int:
+    src, updated = _bulk("oracle_cards", a.offline, a.force_download)
+    prints_src, _ = _bulk("default_cards", a.offline, a.force_download)
     t0 = time.time()
+    print(f"reading {prints_src.name} for original printings and paper releases", flush=True)
+    paper_ids: set = set()
+
+    def note_paper_cards(printings):
+        for c in printings:
+            paper_ids.update(pool.released_paper_ids([c]))
+            yield c
+
+    originals = pool.original_printings(note_paper_cards(scryfall.iter_bulk(prints_src)))
+    print(f"reading {src.name}", flush=True)
     reasons = collections.Counter()
     records = []
     for card in scryfall.iter_bulk(src):
-        r = pool.exclusion_reason(card)
+        r = pool.exclusion_reason(card, paper_ids)
         reasons[r or "in pool"] += 1
         if r is None:
-            records.append(pool.to_record(card))
+            oid = card["oracle_id"]
+            records.append(pool.to_record(card, originals.get(oid)))
     write_db(paths.DB_PATH, records, {
         "source": src.name,
+        "printings_source": prints_src.name,
         "bulk_updated_at": updated,
         "built_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
     })
     print(f"wrote {paths.DB_PATH} with {len(records):,} creatures in {time.time() - t0:.1f}s")
+    no_first = [r["name"] for r in records if not r["first_set_code"]]
+    if no_first:
+        print(f"  no original printing found for {len(no_first)}: {no_first[:5]}")
     for reason, n in reasons.most_common():
         print(f"  {n:>6,}  {reason}")
     return cmd_verify(argparse.Namespace(update_snapshot=False))
@@ -230,7 +247,7 @@ def cmd_run(a) -> int:
                         cfg.hold_s, cfg.off_s, cfg.encoder_reverse)
     shutdown = (lambda: print("(mock) would shut down", flush=True)) if a.mock else system_shutdown(cfg.shutdown_command)
     app = MomirApp(CardDB(paths.DB_PATH), printer, display, start_mv=cfg.start_mv,
-                   include_funny=cfg.include_funny, art=cfg.art, fixed_length=cfg.fixed_length,
+                   pool=a.pool or cfg.pool, art=cfg.art, fixed_length=cfg.fixed_length,
                    lockout_s=cfg.lockout_s, hold_s=cfg.hold_s, off_s=cfg.off_s, shutdown=shutdown)
     try:
         app.run(events)
@@ -250,7 +267,7 @@ def cmd_print(a) -> int:
     from .display import ConsoleDisplay
     printer = _printer(cfg, a.mock)
     app = MomirApp(CardDB(paths.DB_PATH), printer, ConsoleDisplay(), start_mv=a.mv,
-                   include_funny=cfg.include_funny, art=cfg.art and not a.no_art,
+                   pool=a.pool or cfg.pool, art=cfg.art and not a.no_art,
                    fixed_length=cfg.fixed_length, threaded=False)
     t0 = time.time()
     app.print_random()
@@ -296,7 +313,7 @@ def main(argv=None) -> int:
     p = argparse.ArgumentParser(prog="momir", description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = p.add_subparsers(dest="cmd", required=True)
 
-    s = sub.add_parser("build-data", help="download + filter Scryfall oracle_cards into data/momir.db")
+    s = sub.add_parser("build-data", help="download Scryfall bulk data, filter it into data/momir.db")
     s.add_argument("--force-download", action="store_true")
     s.add_argument("--offline", action="store_true", help="use the newest cached bulk file")
     s.set_defaults(fn=cmd_build_data)
@@ -341,6 +358,9 @@ def main(argv=None) -> int:
         if name == "print":
             s.add_argument("mv", type=int)
             s.add_argument("--no-art", action="store_true")
+        if name in ("run", "print"):
+            s.add_argument("--pool", choices=POOL_MODES,
+                           help="cards to draw from (default: pool in momir.ini, else both)")
         s.add_argument("--mock", action="store_true",
                        help="no hardware: keyboard knob, console display, slips saved as PNGs")
         s.add_argument("--config", type=Path, help="INI file (default momir.ini or $MOMIR_CONFIG)")

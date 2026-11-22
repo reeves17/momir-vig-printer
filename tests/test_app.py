@@ -62,13 +62,15 @@ def test_starts_showing_mv_and_pool(app):
     assert app.display.shown[-1] == " 3.   2"
 
 
-def test_turn_clamps_to_0_16(app):
+def test_turn_clamps_to_16_and_stops_at_pool_screen(app):
     for _ in range(30):
         app.handle(Event("turn", +1))
     assert app.mv == 16 and app.display.shown[-1] == "16.   1"
-    for _ in range(30):
+    for _ in range(16):
         app.handle(Event("turn", -1))
     assert app.mv == 0 and app.display.shown[-1] == " 0.  --"
+    app.handle(Event("turn", -1))              # one more: the pool screen, not MV -1
+    assert app.mv == -1 and app.display.shown[-1] == "bOtH"
 
 
 def test_press_prints_and_lockout_blocks_double_press(app):
@@ -131,3 +133,59 @@ def test_config_overrides(tmp_path):
     assert cfg.digit_order == [0, 1, 2, 3, 4, 5]
     assert cfg.shutdown_command == ["sudo", "systemctl", "poweroff"]
     assert cfg.port == "/dev/serial0"          # untouched default
+
+
+# ---------------------------------------------------------------- pool modes
+
+@pytest.fixture()
+def mixed_app(tmp_path):
+    path = tmp_path / "m.db"
+    write_db(path, [rec("a", "Alpha", 3), rec("b", "Beta", 3), dict(rec("f", "Funny Guy", 3), funny_set=1),
+                    dict(rec("g", "Joke Dragon", 16), funny_set=1)], {"source": "t"})
+    return MomirApp(CardDB(path), FakePrinter(), FakeDisplay(), start_mv=0, art=False,
+                    rng=random.Random(0), threaded=False)
+
+
+def test_turning_below_zero_shows_and_cycles_the_pool(mixed_app):
+    a = mixed_app
+    a.handle(Event("turn", -1))
+    assert a.display.shown[-1] == "bOtH" and a.pool == "both"
+    a.handle(Event("turn", -1))
+    assert a.display.shown[-1] == "SErIUS" and a.pool == "serious"
+    a.handle(Event("turn", -1))
+    assert a.display.shown[-1] == "FUnnY" and a.pool == "funny"
+    a.handle(Event("turn", -1))
+    assert a.pool == "both"                    # wraps around
+    a.handle(Event("press"))                   # a press on the pool screen also switches, never prints
+    assert a.pool == "serious" and a.printer.images == []
+
+
+def test_pool_choice_changes_counts_and_rolls(mixed_app):
+    a = mixed_app
+    a.handle(Event("turn", -3))                # pool screen, then two clicks: serious -> funny
+    assert a.pool == "funny"
+    a.handle(Event("turn", +4))                # back up to MV 3
+    assert a.mv == 3 and a.display.shown[-1] == " 3.   1"
+    a.handle(Event("press"))
+    assert a.last_name == "Funny Guy"
+    a.handle(Event("turn", +20))
+    assert a.display.shown[-1] == "16.   1"   # only the funny MV-16 card
+
+
+def test_serious_pool_never_rolls_funny(tmp_path, mixed_app):
+    a = MomirApp(mixed_app.db, FakePrinter(), FakeDisplay(), start_mv=3, pool="serious", art=False,
+                 rng=random.Random(1), threaded=False, lockout_s=0)
+    for _ in range(20):
+        a.handle(Event("press"))
+    assert set(a.history) == {"Alpha", "Beta"}
+
+
+def test_config_pool_and_legacy_include_funny(tmp_path):
+    ini = tmp_path / "m.ini"
+    ini.write_text("[app]\npool = funny\n")
+    assert configmod.load(ini).pool == "funny"
+    ini.write_text("[app]\ninclude_funny = no\n")
+    assert configmod.load(ini).pool == "serious"
+    ini.write_text("[app]\npool = silly\n")
+    with pytest.raises(ValueError):
+        configmod.load(ini)

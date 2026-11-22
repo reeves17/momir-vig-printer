@@ -4,6 +4,9 @@ From a blank SD card to a box that prints when you press the knob. Commands in *
 run in this repo on your computer, and commands in **Pi** blocks run over SSH on the Pi.
 Replace `pi` with whatever username you choose in step 1.
 
+Following steps 0–6 in order rebuilds the box exactly as it runs now. Anything that went wrong
+along the way, and how it was fixed, is in [troubleshooting.md](troubleshooting.md).
+
 ## 0. Before the parts arrive (Mac)
 
 Build the card index and the dithered art. The art is a one-time download of about 1.4 GB
@@ -37,6 +40,12 @@ your card. Under *Edit settings*, set:
 Then write the card, put it in the Pi, and power the Pi from its USB-C supply. No printer is
 needed yet.
 
+The current build used Raspberry Pi Imager 2.0.12 and Raspberry Pi OS Lite (64-bit) based on
+Debian 13 "trixie" (Python 3.13), user `pi`, password login, Wi-Fi on the home 5 GHz network.
+Imager writes these settings as cloud-init files on the card's boot partition (`user-data`,
+`network-config`, `meta-data`); `network-config` is also the backup the Wi-Fi repair in
+troubleshooting.md restores from.
+
 ## 2. Copy the project over (Mac)
 
 Copy your SSH key so you can log in without typing the password each time:
@@ -60,6 +69,7 @@ then reboots. It:
 - adds `dtoverlay=disable-bt`, so GPIO14/15 get the full PL011 UART. Without it, the Pi 4's
   "mini UART" drifts with the CPU clock and garbles prints;
 - installs gpiozero, lgpio and the DejaVu font used on the slips;
+- turns off Wi-Fi power saving (`/etc/NetworkManager/conf.d/momir-wifi-powersave.conf`);
 - lets your user run `systemctl poweroff` without a password, for the knob's shutdown hold.
 
 ```bash
@@ -129,6 +139,8 @@ Wire the printer as in [hardware.md](hardware.md):
 
 ### Power troubleshooting
 
+More problems and their fixes are in [troubleshooting.md](troubleshooting.md).
+
 If the printer stays completely dead (no self-test, no paper feed), check the 9 V path with a
 multimeter before anything else. With the adapter plugged in, the panel jack's wires should
 read about +9 V, and the + wire must go to the printer's +. Then check that the printer's
@@ -143,26 +155,75 @@ If prints come out with missing chunks at high baud, set `max_rows_per_sec = 400
 
 Setting `art = no` roughly halves the time at any baud.
 
-## 5. Start at boot (Pi)
+## 5. Start at boot (Mac)
 
 ```bash
-sudo cp deploy/momir@.service /etc/systemd/system/ && sudo systemctl enable --now momir@$USER
+ssh -t pi@momir.local 'cd ~/momir-vig-printer && sudo cp deploy/momir@.service /etc/systemd/system/ && sudo systemctl enable --now momir@$USER'
 ```
 
-The display should show ` 3.4533` (mana value 3, 4,533 creatures). To check the logs:
+The display should show ` 3.4601` (mana value 3, 4,601 creatures in the default `both` pool).
+To check the logs:
 
 ```bash
-journalctl -u momir@$USER -f
+ssh pi@momir.local journalctl -u momir@pi -f
 ```
+
+## 6. Read-only mode: safe to unplug (Mac)
+
+Without this, pulling the plug while the Pi is writing can corrupt files on the SD card. That
+happened on 2026-11-22 and wiped the Wi-Fi settings (see
+[troubleshooting.md](troubleshooting.md#pi-boots-but-never-joins-wi-fi)).
+`deploy/pi-readonly-setup.sh` turns on Raspberry Pi OS's overlay file system: while the box runs,
+every change goes to RAM and is dropped at the next boot, and the card itself is never written.
+
+```bash
+ssh -t pi@momir.local 'sudo bash ~/momir-vig-printer/deploy/pi-readonly-setup.sh'
+```
+
+It:
+
+- installs the `momir-rw` helper to `/usr/local/sbin` and lets your user run it without a
+  password (`/etc/sudoers.d/momir-rw`). Updates use it to make the card writable for a moment;
+- installs `overlayroot` (Debian's overlay package, which rebuilds the initramfs);
+- runs `raspi-config nonint do_overlayfs 0`, which adds `overlayroot=tmpfs` to `cmdline.txt`
+  and marks the boot partition read-only in `/etc/fstab`;
+- reboots.
+
+Check it from the Mac:
+
+```bash
+ssh pi@momir.local /usr/local/sbin/momir-rw status
+```
+
+It should say `read-only mode: ON`, and `findmnt /media/root-ro` should show `ro`. Turned on
+and verified 2026-11-22: an update through `deploy/update-pi.sh` survived the reboot, and slips
+still print in about 23 s. From now on, unplug whenever you like; the 5-second knob shutdown is
+optional.
+
+Each boot starts with the clock at the time read-only mode was switched on, because the Pi can't
+save its clock to the card any more. It corrects itself as soon as it reaches an internet time
+server, usually within a couple of minutes. Until then, log times are off, and so is any
+"sent in" timing that spans the jump. Knob timing isn't affected. Changes made on the Pi by hand are lost at the next boot, so make them with
+the update script below, or turn read-only mode off first.
+
+To turn it off (for bigger changes such as `apt` upgrades):
+
+```bash
+ssh -t pi@momir.local 'sudo raspi-config nonint do_overlayfs 1 && sudo reboot'
+```
+
+The boot partition stays read-only until `sudo raspi-config nonint disable_bootro`, which only
+works once the overlay is off. Turn it back on with step 6's script again.
 
 ## Using it
 
 | Knob | Does |
 |---|---|
 | Turn | Change mana value 0–16. The display shows `MV.POOL`, e.g. `8. 204`; `14.  --` means no creatures. |
+| Turn below 0 | The pool screen: `bOtH`, `SErIUS` or `FUnnY`. Each further click down (or a press) switches pool; turn back up to play. The counts on the display follow the pool. |
 | Press | Print a random creature with that mana value. The display shows `PrInt` meanwhile. |
 | Hold ~2 s, release | Reprint the last slip (display shows `rEPr` while held) |
-| Hold ~5 s, release | Shut the Pi down (display shows `OFF`), then unplug |
+| Hold ~5 s, release | Shut the Pi down (display shows `OFF`). Optional once read-only mode (step 6) is on: you can just unplug. |
 
 ## Updating the card pool after a new set (Mac, then Pi)
 
@@ -172,14 +233,17 @@ Rebuild on the Mac:
 .venv/bin/momir build-data && .venv/bin/momir verify --update-snapshot && .venv/bin/momir build-art
 ```
 
-Copy the new data to the Pi:
+Copy the new code and data to the Pi and reload the app:
 
 ```bash
-rsync -av data/momir.db data/art pi@momir.local:~/momir-vig-printer/data/
+deploy/update-pi.sh
 ```
 
-Restart the app on the Pi:
+In read-only mode it makes the card writable (`momir-rw on`), copies the files onto the card
+underneath (`/media/root-ro/home/pi/momir-vig-printer`), makes it read-only again and reboots
+the Pi (`momir-rw off`); the display is back in about a minute. Without read-only mode it copies
+straight to `~/momir-vig-printer` and restarts the app. It never copies `momir.ini`, the venv
+or the download cache.
 
-```bash
-ssh pi@momir.local sudo systemctl restart momir@pi
-```
+The same script deploys code changes. A change to Python dependencies (`pyproject.toml`) also
+needs `pip install -e '.[pi]'` on the Pi with read-only mode off.

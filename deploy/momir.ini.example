@@ -40,8 +40,14 @@ digit_order = 2 1 0 5 4 3
 
 [app]
 start_mv = 3
-# Include the black-border Unfinity-style cards that are legal in eternal formats.
-include_funny = yes
+# Which cards to draw from at startup:
+#   both     every creature (default)
+#   serious  no funny cards
+#   funny    only funny cards: the Un-sets (Unglued, Unhinged, Unstable,
+#            Unsanctioned, Unfinity), Unknown Event and Mystery Booster playtest
+#            cards, and joke promos
+# You can also switch while playing: turn the knob below 0.
+pool = both
 # Seconds after a print before the button works again (stops accidental double prints).
 lockout_s = 2.0
 # Hold the knob this long to reprint the last slip, and this long to shut down.

@@ -1,0 +1,55 @@
+#!/bin/sh
+# momir-rw: write to the SD card while the Momir Pi runs read-only.
+#
+# With read-only mode on (overlayroot=tmpfs in cmdline.txt), every change on
+# the Pi goes to RAM and is gone at the next boot, so pulling the plug can't
+# damage the card. The real root filesystem is mounted read-only at
+# /media/root-ro. This helper briefly makes it writable for updates:
+#
+#   sudo momir-rw on       make /media/root-ro writable; copy updates there
+#   sudo momir-rw off      flush, make it read-only again, and reboot so the
+#                          running system sees the new files
+#   sudo momir-rw restart  restart the Momir app
+#   momir-rw status        show whether read-only mode is on
+#
+# deploy/update-pi.sh on the computer runs all of this for you.
+set -e
+LOWER=/media/root-ro
+
+overlay_on() { grep -q "overlayroot=tmpfs" /proc/cmdline; }
+
+case "$1" in
+  status)
+    if overlay_on; then
+      echo "read-only mode: ON (changes live in RAM; the card is at $LOWER)"
+      if findmnt -no OPTIONS "$LOWER" | grep -q '^rw'; then
+        echo "card is currently WRITABLE (run: sudo momir-rw off)"
+      fi
+    else
+      echo "read-only mode: OFF (changes are written straight to the card)"
+    fi
+    ;;
+  on)
+    if overlay_on; then
+      mount -o remount,rw "$LOWER"
+      echo "$LOWER is writable; copy updates into $LOWER/home/..."
+    else
+      echo "read-only mode is off; the card is already writable"
+    fi
+    ;;
+  off)
+    sync
+    if overlay_on; then
+      mount -o remount,ro "$LOWER"
+      echo "card is read-only again; rebooting to load the update"
+      systemctl reboot
+    fi
+    ;;
+  restart)
+    systemctl restart 'momir@*.service'
+    ;;
+  *)
+    echo "usage: momir-rw on|off|restart|status" >&2
+    exit 2
+    ;;
+esac

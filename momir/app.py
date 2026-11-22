@@ -1,6 +1,9 @@
 """The Momir box: knob in, slips out.
 
     turn          change mana value (0-16); display shows "MV.POOL", e.g. " 3.4533"
+    turn below 0  the pool screen: shows bOtH / SErIUS / FUnnY; each further
+                  click down (or a press) switches to the next pool, and turning
+                  back up returns to MV 0 drawing from the chosen pool
     press         roll a random creature with that MV and print it
     hold ~2 s     reprint the last slip (someone lost theirs)
     hold ~5 s     shut the Pi down (display shows "OFF")
@@ -23,25 +26,28 @@ from PIL import Image
 
 from . import render
 from .controls import Event
-from .db import MAX_MV, CardDB
+from .db import MAX_MV, POOL_MODES, CardDB, pool_mode
 from .display import mv_text
 
 log = logging.getLogger("momir")
 
+POOL_SCREEN = -1   # knob position below MV 0
+POOL_LABEL = {"both": "bOtH", "serious": "SErIUS", "funny": "FUnnY"}
+
 
 class MomirApp:
-    def __init__(self, db: CardDB, printer, display, *, start_mv: int = 3, include_funny: bool = True,
+    def __init__(self, db: CardDB, printer, display, *, start_mv: int = 3, pool="both",
                  art: bool = True, fixed_length: bool = True, lockout_s: float = 2.0,
                  hold_s: float = 1.5, off_s: float = 5.0,
                  shutdown: Optional[Callable[[], None]] = None, rng=None,
                  clock: Callable[[], float] = time.monotonic, threaded: bool = True):
         self.db, self.printer, self.display = db, printer, display
-        self.include_funny, self.art, self.fixed_length = include_funny, art, fixed_length
+        self.pool, self.art, self.fixed_length = pool_mode(pool), art, fixed_length
         self.lockout_s, self.hold_s, self.off_s = lockout_s, hold_s, off_s
         self.shutdown = shutdown or (lambda: None)
         self.rng = rng or secrets.SystemRandom()
         self.clock, self.threaded = clock, threaded
-        self.counts = db.counts(include_funny)
+        self.counts = db.counts(self.pool)
         self.mv = max(0, min(MAX_MV, start_mv))
         self.last_slip: Optional[Image.Image] = None
         self.last_name: Optional[str] = None
@@ -55,16 +61,36 @@ class MomirApp:
 
     # ------------------------------------------------------------------ display
     def refresh(self) -> None:
-        if not self.busy:
+        if self.busy:
+            return
+        if self.mv == POOL_SCREEN:
+            self.display.show(POOL_LABEL[self.pool])
+        else:
             self.display.show(mv_text(self.mv, self.counts.get(self.mv, 0)))
+
+    def next_pool(self) -> None:
+        self.pool = POOL_MODES[(POOL_MODES.index(self.pool) + 1) % len(POOL_MODES)]
+        self.counts = self.db.counts(self.pool)
+        log.info("pool -> %s", self.pool)
+
+    def turn(self, steps: int) -> None:
+        for _ in range(abs(steps)):
+            if steps < 0 and self.mv == POOL_SCREEN:
+                self.next_pool()
+            else:
+                self.mv = max(POOL_SCREEN, min(MAX_MV, self.mv + (1 if steps > 0 else -1)))
+        self.refresh()
 
     # ------------------------------------------------------------------ events
     def handle(self, ev: Event) -> None:
         if ev.kind == "turn":
-            self.mv = max(0, min(MAX_MV, self.mv + int(ev.value)))
-            self.refresh()
+            self.turn(int(ev.value))
         elif ev.kind == "press":
-            self.print_random()
+            if self.mv == POOL_SCREEN:
+                self.next_pool()
+                self.refresh()
+            else:
+                self.print_random()
         elif ev.kind == "hold":
             self.reprint()
         elif ev.kind == "holding":
@@ -97,7 +123,7 @@ class MomirApp:
         if not self._may_print():
             log.info("press ignored (busy or within lockout)")
             return
-        card = self.db.roll(self.mv, self.rng, self.include_funny)
+        card = self.db.roll(self.mv, self.rng, self.pool)
         if card is None:
             slip, name = render.render_no_creature(self.mv, self.fixed_length), f"(no creature at MV {self.mv})"
         else:

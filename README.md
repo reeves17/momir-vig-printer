@@ -5,7 +5,7 @@ random creature card with that mana value on a 58 mm thermal printer, as the tok
 
 Background research and the build plan are in
 [reports/Momir Vig printer build guide.md](reports/Momir%20Vig%20printer%20build%20guide.md).
-Setting up the Pi: [docs/pi-setup.md](docs/pi-setup.md). The hardware plan (Pi 4 and printer in one box, two wall plugs) and the shopping list with
+Setting up the Pi: [docs/pi-setup.md](docs/pi-setup.md); problems and fixes: [docs/troubleshooting.md](docs/troubleshooting.md). The hardware plan (Pi 4 and printer in one box, two wall plugs) and the shopping list with
 links and wiring are in [docs/hardware.md](docs/hardware.md). Case notes and remixes are in [cad/](cad/README.md).
 
 ## Status
@@ -16,7 +16,7 @@ links and wiring are in [docs/hardware.md](docs/hardware.md). Case notes and rem
 | 2. Bench print | ESC/POS driver (`momir print`, `print-test`); printer wired TTL direct to the Pi at 9600 baud | **done** (2026-11-21) |
 | 3. Controls | KY-040 knob (turn / press / hold), TM1637 display (`momir run`, `--mock` without hardware); starts at boot via systemd | **done** (2026-11-21) |
 | 4. Power | 9 V adapter → panel jack → printer; official USB-C supply → Pi 4 | **done** (bench) |
-| 5. Hardening | Read-only root, fast boot, sync job | |
+| 5. Hardening | Read-only SD card (overlay file system), Wi-Fi power saving off, one-step updates (`deploy/update-pi.sh`) | **done** (2026-11-22) |
 | 6. Enclosure | Print the designer's original body + lid (Printables 1735878); assemble | ready to print |
 
 ## Setup (PC)
@@ -31,13 +31,40 @@ python3 -m venv .venv && .venv/bin/pip install -e '.[dev]'
 .venv/bin/momir build-data
 ```
 
-This downloads Scryfall's `oracle_cards` bulk file (about 25 MB, cached in `data/cache/`). It then
-filters the file to Momir-eligible creatures, writes `data/momir.db`, and runs the checks.
+This downloads two Scryfall bulk files, cached in `data/cache/`:
+
+- `oracle_cards` (about 26 MB): one entry per card, which the pool is built from;
+- `default_cards` (about 81 MB): every printing, used to find each card's **original printing**.
+
+It then filters the cards to Momir-eligible creatures, writes `data/momir.db`, and runs the checks.
 The filter keeps cards whose **front face** is a creature and that aren't `not_legal` in Vintage.
 It drops tokens, art cards, planes and similar extras, meld results, and creatures that exist only
 on a back face. It deliberately does **not** filter on `games`, because that field describes only
-one printing. As of 2026-11-16 the pool is **18,145** creatures, and MV 14 and anything above 16
-are empty.
+one printing.
+
+**Funny cards are in, as a separate pool.** These are cards that aren't Vintage-legal but have
+a released paper printing:
+
+- the Un-sets (Unglued, Unhinged, Unstable, Unsanctioned, Unfinity), silver-border and acorn
+  cards included;
+- Unknown Event and Mystery Booster playtest cards, and Mystery Booster Commander novelties;
+- joke promos: Heroes of the Realm, Happy Holidays, Ponies, Robot Chicken and the like.
+
+They're flagged `funny_set`. Black-border Unfinity cards count as funny too; regular cards a
+joke set reprinted, like Steamflogger Boss, don't. Digital-only cards and previews of unreleased
+sets stay out, as do Unstable's augments (they can't exist alone) and Little Girl (mana value ½,
+which no X matches). Text-only playtest cards with no illustration print without art.
+
+`pool` in `momir.ini` picks what the box draws from: `both` (default), `serious` (no funny cards)
+or `funny` (only funny cards). You can also switch while playing by turning the knob below 0.
+
+As of 2026-11-22 the pool is **18,973** creatures: 18,076 serious and 897 funny. In the serious
+pool, MV 14 and anything above 16 are empty.
+
+The original printing is the earliest paper printing, with one exception for promos. A promo from
+less than a year before the card's first real set (prerelease, Game Day, FNM, convention) counts
+as a preview of that set, so the set is named. A card that came out as a promo long before any set keeps the promo,
+e.g. Nalathni Dragon (Dragon Con, 1994). Only 4 cards in the pool do.
 
 `momir verify` checks the invariants (MV 13 is only Emrakul, MV 16 is only Draco, Palinchron is
 present, Brisela is absent, …). It also compares per-MV counts with `snapshots/mv_counts.json`.
@@ -72,7 +99,9 @@ and `data/momir.db` go on the device. To re-tune without downloading again, use
 
 Each slip is 384 × 704 dots, which is 48 × 88 mm, a card's long edge. It shows the name and
 cost, the art, the type line and rules text, and P/T. Transform and flip cards also get their
-back face. The artist / ™ & © credit and "MOMIR TOKEN · MV n · 1 of N" go at the bottom.
+back face. The footer has the original printing ("First printed: Urza's Legacy (ULG) 1999 ·
+Rare"), the artist / ™ & © credit, and "MOMIR TOKEN · MV n · 1 of N". The art and artist come
+from Scryfall's chosen printing (usually the best scan), which may be a later one.
 If a card doesn't fit, the layout first drops reminder text, then shrinks the text, then drops
 the art. Rules text is never cut.
 

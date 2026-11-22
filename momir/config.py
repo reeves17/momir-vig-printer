@@ -14,6 +14,8 @@ from typing import List, Optional, Tuple
 
 from .paths import REPO_ROOT
 
+from .db import pool_mode
+
 
 @dataclass
 class Config:
@@ -39,7 +41,7 @@ class Config:
     digit_order: List[int] = field(default_factory=lambda: [2, 1, 0, 5, 4, 3])
     # [app]
     start_mv: int = 3
-    include_funny: bool = True
+    pool: str = "both"        # both | serious | funny (funny = Un-sets, playtest, joke cards)
     lockout_s: float = 2.0
     hold_s: float = 1.5
     off_s: float = 5.0
@@ -75,7 +77,11 @@ def load(path: Optional[Path] = None) -> Config:
     get("gpio", "encoder_reverse", b)
     get("display", "brightness", int)
     get("display", "digit_order", _ints)
-    get("app", "start_mv", int); get("app", "include_funny", b)
+    get("app", "start_mv", int)
+    if p.has_option("app", "pool"):
+        cfg.pool = pool_mode(p.get("app", "pool").strip().lower())
+    elif p.has_option("app", "include_funny"):   # older configs
+        cfg.pool = pool_mode(b(p.get("app", "include_funny")))
     get("app", "lockout_s", float); get("app", "hold_s", float); get("app", "off_s", float)
     get("app", "shutdown_command", str.split)
     return cfg

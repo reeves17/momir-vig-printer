@@ -90,8 +90,8 @@ SIGNALS (Pi 4 GPIO header)
   before the printer is ever connected.
 - Never power the printer from the Pi's 5 V pins; it draws far more than the Pi can supply.
 - These GPIO pins are the defaults the software will use in stage 3.
-- Turning off: unplug both adapters. Stage 3 adds a shutdown action, and stage 5 makes the SD
-  card safe to unplug without one.
+- Turning off: unplug both adapters. With read-only mode on ([pi-setup.md](pi-setup.md) step 6)
+  that's safe at any time; without it, hold the knob 5 s first to shut the Pi down.
 
 ## Other options (not the current plan)
 
