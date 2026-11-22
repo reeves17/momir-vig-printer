@@ -3,6 +3,19 @@
 Problems hit while building the box, how each was diagnosed, and the exact fix, so they can be
 repeated. Newest first.
 
+**Start with a status slip.** Turn the knob below 0 to the pool screen and hold it about 2
+seconds. The slip shows, without opening the case or connecting anything:
+
+- whether a Wi-Fi network is configured at all, and if so whether it's connected, with signal and
+  address;
+- whether the clock has synced;
+- whether read-only mode is on;
+- power warnings and temperature;
+- the code version and the card data.
+
+"NO NETWORK CONFIGURED" on it means the Wi-Fi settings are gone; see the first Wi-Fi entry
+below.
+
 ## A print right after boot reports a very long time
 
 **Seen 2026-11-22**, the first print after the first read-only boot: `momir print` reported
@@ -16,13 +29,28 @@ that print (`journalctl -u systemd-timesyncd` shows "Initial clock synchronizati
 **Fix:** none needed. Only log times and that one measurement are affected; the knob's lockout
 uses a timer that ignores clock changes.
 
-## `momir-rw status` exits with an error when everything is fine
+## An update stops at "mount point is busy"
 
-**Seen 2026-11-22.** The first installed version of `momir-rw` printed the right status but
-exited with code 1 when the card wasn't writable, which stops `&&` chains. It's fixed in
-`deploy/momir-rw`. The copy installed on the Pi (`/usr/local/sbin/momir-rw`) is the old one
-until it's reinstalled. It's only cosmetic, and `deploy/update-pi.sh` doesn't use `status`.
-To reinstall it (this reboots the Pi):
+**Seen 2026-11-22**, on the second update in read-only mode. `deploy/update-pi.sh` copied the
+files, but `momir-rw off` failed with `mount: /media/root-ro: mount point is busy` and didn't
+reboot. The Pi kept running the old code, so `momir status` was "invalid choice", and the card
+underneath stayed writable.
+
+**Cause:** the update replaced Python files that the running app had loaded. The old copies were
+still in use, and ext4 refuses to switch a disk to read-only while replaced files are in use.
+The first update only touched docs, so it didn't hit this.
+
+**Fix:** `deploy/momir-rw` now syncs, tries the read-only remount, and reboots either way; the
+reboot remounts everything cleanly. The same version fixes `momir-rw status`, which exited with
+code 1 when everything was fine. Because the installed helper (`/usr/local/sbin/momir-rw`) is
+owned by root, the fixed copy was put onto the still-writable card and installed with one sudo
+command, which also rebooted the Pi:
+
+```bash
+ssh -t pi@momir.local 'sudo install -m 755 /media/root-ro/home/pi/momir-vig-printer/deploy/momir-rw /media/root-ro/usr/local/sbin/momir-rw && sync && sudo reboot'
+```
+
+To reinstall the helper at any other time, with the card read-only, make it writable first:
 
 ```bash
 ssh -t pi@momir.local 'sudo /usr/local/sbin/momir-rw on && sudo install -m 755 ~/momir-vig-printer/deploy/momir-rw /media/root-ro/usr/local/sbin/momir-rw && sudo /usr/local/sbin/momir-rw off'
@@ -117,6 +145,9 @@ or from the card on the Mac.
 **Prevention.** Read-only mode, [pi-setup.md step 6](pi-setup.md#6-read-only-mode-safe-to-unplug-mac).
 With it on, NetworkManager's rewrites go to RAM, and pulling the plug can't damage the card.
 Wi-Fi power saving is now turned off by `deploy/pi-root-setup.sh` on fresh setups too.
+
+**Detecting it now.** A status slip (pool screen, hold ~2 s) would have shown
+"Wi-Fi: NO NETWORK CONFIGURED" straight away. It was added after this incident for exactly that.
 
 **What turned out not to matter.** The 3D-printed case and its position next to the printer:
 the Pi didn't connect next to the router either, and once repaired it had −40 dBm inside the

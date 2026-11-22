@@ -40,8 +40,15 @@ case "$1" in
   off)
     sync
     if overlay_on; then
-      mount -o remount,ro "$LOWER"
-      echo "card is read-only again; rebooting to load the update"
+      # Replacing files the running system has loaded (Python modules) leaves
+      # them in use, and ext4 then refuses a read-only remount ("busy"). The
+      # data is already synced, and the reboot remounts everything cleanly, so
+      # reboot either way.
+      if mount -o remount,ro "$LOWER" 2>/dev/null; then
+        echo "card is read-only again; rebooting to load the update"
+      else
+        echo "card still in use (replaced files are loaded); data is synced, the reboot finishes it"
+      fi
       systemctl reboot
     fi
     ;;

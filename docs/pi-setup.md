@@ -222,6 +222,7 @@ works once the overlay is off. Turn it back on with step 6's script again.
 | Turn | Change mana value 0–16. The display shows `MV.POOL`, e.g. `8. 204`; `14.  --` means no creatures. |
 | Turn below 0 | The pool screen: `bOtH`, `SErIUS` or `FUnnY`. Each further click down (or a press) switches pool; turn back up to play. The counts on the display follow the pool. |
 | Press | Print a random creature with that mana value. The display shows `PrInt` meanwhile. |
+| Hold ~2 s on the pool screen | Print a **status slip**: Wi-Fi network, signal and address, whether the clock has synced, read-only mode, power and temperature, code version and card data. The display shows `StAt` while held. The same report from a computer: `ssh pi@momir.local 'cd momir-vig-printer && .venv/bin/momir status'`. |
 | Hold ~2 s, release | Reprint the last slip (display shows `rEPr` while held) |
 | Hold ~5 s, release | Shut the Pi down (display shows `OFF`). Optional once read-only mode (step 6) is on: you can just unplug. |
 

@@ -13,6 +13,7 @@ never cut; a card that still does not fit simply prints longer.
 
 from __future__ import annotations
 
+import getpass
 import re
 from dataclasses import dataclass
 from functools import lru_cache
@@ -24,6 +25,7 @@ from PIL import Image, ImageDraw, ImageFont
 from .art import PRINT_WIDTH
 from .paths import ART_DIR, FONTS_DIR
 from .pool import first_printed_text
+from .status import mdns_name
 
 W = PRINT_WIDTH
 SLIP_ROWS = 704          # 88 mm at 203 dpi
@@ -366,6 +368,33 @@ def render_no_creature(mv: int, fixed_length: bool = True) -> Image.Image:
     ]
     footer = [spacer(GAP), rule_block(1), spacer(3), text_block("MOMIR VIG PRINTER", 13, align="center"), spacer(4)]
     return compose(blocks, SLIP_ROWS if fixed_length else 0, footer)
+
+
+STATUS_KEY_W = 110
+
+
+def _row_block(key: str, value: str, size: int) -> Block:
+    kh, kdraw = text_block(key, size, True, width=STATUS_KEY_W, x0=MARGIN)
+    vh, vdraw = text_block(value, size, width=W - 2 * MARGIN - STATUS_KEY_W - 6, x0=MARGIN + STATUS_KEY_W + 6)
+
+    def draw_fn(img, draw, y):
+        kdraw(img, draw, y)
+        vdraw(img, draw, y)
+    return max(kh, vh), draw_fn
+
+
+def render_status(clock: str, sections) -> Image.Image:
+    """The box's health report (status.gather) as a text slip, as long as it needs."""
+    blocks: List[Block] = [spacer(4), text_block("MOMIR STATUS", 30, True, align="center"),
+                           text_block(clock, 16, align="center")]
+    for title, rows in sections:
+        blocks += [spacer(GAP), rule_block(2), spacer(4), text_block(title, 18, True), spacer(2)]
+        for key, value in rows:
+            blocks += [_row_block(key, value, 17), spacer(2)]
+    footer = [spacer(GAP), rule_block(1), spacer(3),
+              text_block(f"Help: docs/troubleshooting.md · ssh {getpass.getuser()}@{mdns_name()}",
+                         13, align="center"), spacer(4)]
+    return compose(blocks, 0, footer)
 
 
 def preview(img: Image.Image, scale: int = 2) -> Image.Image:

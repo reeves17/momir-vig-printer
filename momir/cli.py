@@ -13,6 +13,7 @@ On the Pi (or with --mock on a computer):
     momir print 4               roll one MV-4 creature and print it (bench test; --pool funny)
     momir print-test            print a heat/density test pattern
     momir display-test          show 123456 and every digit on the TM1637
+    momir status [--print]      health report: Wi-Fi, address, power, read-only mode, code
 """
 
 from __future__ import annotations
@@ -248,7 +249,8 @@ def cmd_run(a) -> int:
     shutdown = (lambda: print("(mock) would shut down", flush=True)) if a.mock else system_shutdown(cfg.shutdown_command)
     app = MomirApp(CardDB(paths.DB_PATH), printer, display, start_mv=cfg.start_mv,
                    pool=a.pool or cfg.pool, art=cfg.art, fixed_length=cfg.fixed_length,
-                   lockout_s=cfg.lockout_s, hold_s=cfg.hold_s, off_s=cfg.off_s, shutdown=shutdown)
+                   lockout_s=cfg.lockout_s, hold_s=cfg.hold_s, off_s=cfg.off_s, shutdown=shutdown,
+                   baud=cfg.baud)
     try:
         app.run(events)
     except KeyboardInterrupt:
@@ -288,6 +290,21 @@ def cmd_print_test(a) -> int:
     if a.mock:
         print(f"saved {printer.printed[-1]}")
     printer.close()
+    return 0
+
+
+def cmd_status(a) -> int:
+    from . import status
+    cfg = configmod.load(a.config)
+    db = CardDB(paths.DB_PATH) if paths.DB_PATH.exists() else None
+    clock, sections = status.gather(db, a.pool or cfg.pool, cfg.baud)
+    print(status.as_text(clock, sections))
+    if a.print:
+        printer = _printer(cfg, a.mock)
+        printer.print_image(render.render_status(clock, sections))
+        if a.mock:
+            print(f"saved {printer.printed[-1]}")
+        printer.close()
     return 0
 
 
@@ -353,12 +370,15 @@ def main(argv=None) -> int:
     for name, fn, help_ in (("run", cmd_run, "run the Momir box (knob, display, printer)"),
                             ("print", cmd_print, "roll one creature and print it"),
                             ("print-test", cmd_print_test, "print a heat/density test pattern"),
+                            ("status", cmd_status, "show the box's health report (--print for a slip)"),
                             ("display-test", cmd_display_test, "exercise the TM1637 display")):
         s = sub.add_parser(name, help=help_)
         if name == "print":
             s.add_argument("mv", type=int)
             s.add_argument("--no-art", action="store_true")
-        if name in ("run", "print"):
+        if name == "status":
+            s.add_argument("--print", action="store_true", help="also print it as a slip")
+        if name in ("run", "print", "status"):
             s.add_argument("--pool", choices=POOL_MODES,
                            help="cards to draw from (default: pool in momir.ini, else both)")
         s.add_argument("--mock", action="store_true",

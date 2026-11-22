@@ -4,6 +4,9 @@
     turn below 0  the pool screen: shows bOtH / SErIUS / FUnnY; each further
                   click down (or a press) switches to the next pool, and turning
                   back up returns to MV 0 drawing from the chosen pool
+    hold ~2 s on the pool screen
+                  print a status slip: Wi-Fi, address, power, read-only mode,
+                  code and card data (display shows "StAt" while held)
     press         roll a random creature with that MV and print it
     hold ~2 s     reprint the last slip (someone lost theirs)
     hold ~5 s     shut the Pi down (display shows "OFF")
@@ -24,7 +27,7 @@ from typing import Callable, List, Optional
 
 from PIL import Image
 
-from . import render
+from . import render, status
 from .controls import Event
 from .db import MAX_MV, POOL_MODES, CardDB, pool_mode
 from .display import mv_text
@@ -39,12 +42,15 @@ class MomirApp:
     def __init__(self, db: CardDB, printer, display, *, start_mv: int = 3, pool="both",
                  art: bool = True, fixed_length: bool = True, lockout_s: float = 2.0,
                  hold_s: float = 1.5, off_s: float = 5.0,
-                 shutdown: Optional[Callable[[], None]] = None, rng=None,
+                 shutdown: Optional[Callable[[], None]] = None, rng=None, baud: Optional[int] = None,
+                 status_slip: Optional[Callable[["MomirApp"], Image.Image]] = None,
                  clock: Callable[[], float] = time.monotonic, threaded: bool = True):
         self.db, self.printer, self.display = db, printer, display
         self.pool, self.art, self.fixed_length = pool_mode(pool), art, fixed_length
         self.lockout_s, self.hold_s, self.off_s = lockout_s, hold_s, off_s
         self.shutdown = shutdown or (lambda: None)
+        self.baud = baud
+        self.status_slip = status_slip or default_status_slip
         self.rng = rng or secrets.SystemRandom()
         self.clock, self.threaded = clock, threaded
         self.counts = db.counts(self.pool)
@@ -92,10 +98,14 @@ class MomirApp:
             else:
                 self.print_random()
         elif ev.kind == "hold":
-            self.reprint()
+            if self.mv == POOL_SCREEN:
+                self.print_status()
+            else:
+                self.reprint()
         elif ev.kind == "holding":
             if not self.busy and ev.value >= self.hold_s:
-                self.display.show(" OFF" if ev.value >= self.off_s else "rEPr")
+                held = "StAt" if self.mv == POOL_SCREEN else "rEPr"
+                self.display.show(" OFF" if ev.value >= self.off_s else held)
         elif ev.kind == "off":
             self.display.show(" OFF")
             log.info("shutting down")
@@ -144,6 +154,19 @@ class MomirApp:
         log.info("reprint %s", self.last_name)
         self._send(self.last_slip)
 
+    def print_status(self) -> None:
+        """The health report slip; doesn't replace the slip a reprint would print."""
+        if not self._may_print():
+            return
+        try:
+            slip = self.status_slip(self)
+        except Exception:
+            log.exception("status slip failed")
+            self.display.show(" Err")
+            return
+        log.info("status slip")
+        self._send(slip)
+
     def _send(self, slip: Image.Image) -> None:
         self.busy = True
         self._last_print_at = self.clock()
@@ -165,6 +188,11 @@ class MomirApp:
         self.busy = False
         self._last_print_at = self.clock()      # lockout counts from the end of printing
         self.refresh()
+
+
+def default_status_slip(app: "MomirApp") -> Image.Image:
+    clock, sections = status.gather(app.db, app.pool, app.baud)
+    return render.render_status(clock, sections)
 
 
 def system_shutdown(command: List[str]) -> Callable[[], None]:
