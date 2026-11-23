@@ -16,6 +16,7 @@ import json
 from pathlib import Path
 from typing import List
 
+from . import fixes
 from .db import CardDB
 
 MUST_INCLUDE = {
@@ -33,11 +34,10 @@ MUST_INCLUDE = {
 MUST_INCLUDE_UN = {
     "B.F.M. (Big Furry Monster)": 15,                        # Unglued, two cards, MV 15 each
     "Gnome-Made Engine": 4,                                  # Unstable host
-    "Phyrexian Broodstar": 8,                                # Unknown Event playtest card
-    "Patient Turtle": 4,                                     # Mystery Booster playtest card
-    "Dairy Cow": 1,                                          # Mystery Booster 2 playtest card
-    "Robot Chicken": 4,                                      # Celebration card
-    "Fruitcake Elemental": 3,                                # Happy Holidays promo
+    "Dairy Cow": 1,                                          # Mystery Booster 2, on the very-silly list
+    "Five Kids in a Trenchcoat": 3,                          # Mystery Booster playtest, very silly
+    "Fruitcake Elemental": 3,                                # Happy Holidays promo, very silly
+    "Noyd, Keeper of the Void": None,                        # Unknown Event, very silly (any MV)
 }
 # Regular cards reprinted in an Un-set: in the pool and *not* flagged funny.
 NOT_FUNNY = ["Steamflogger Boss"]
@@ -47,6 +47,8 @@ MUST_EXCLUDE = [
     "Agadeem's Awakening // Agadeem, the Undercrypt",        # not a creature at all
     "Little Girl",                                           # MV 1/2: no X matches
     "Half-Kitten, Half-",                                    # Unstable augment, can't exist alone
+    "Maular, the Next Evolution",                            # funny but only overpowered: not Un-set or very silly
+    "Phyrexian Broodstar",                                   # plain playtest design, not very silly
 ]
 
 # Original printing (set code, rarity) for cards whose history is well known.
@@ -101,7 +103,7 @@ def check_invariants(db: CardDB) -> List[str]:
         card = db.find(name)
         if card is None or card["name"] != name:
             errors.append(f"missing from pool: {name}")
-        elif (card["mv"], card["funny_set"]) != (mv, 1):
+        elif (card["mv"] if mv is not None else None, card["funny_set"]) != (mv, 1):
             errors.append(f"{name}: MV {card['mv']} funny {card['funny_set']}, expected MV {mv} funny 1")
     # Card-by-card fixes (fixes.py) still applied.
     bfm = db.con.execute("SELECT mv, faces, note FROM cards WHERE name = 'B.F.M. (Big Furry Monster)'").fetchall()
@@ -110,6 +112,10 @@ def check_invariants(db: CardDB) -> List[str]:
     curve = sorted(r[0] for r in db.con.execute("SELECT mv FROM cards WHERE name = 'Common Curve Filler'"))
     if curve and curve != list(range(1, 10)):
         errors.append(f"Common Curve Filler should be at MV 1-9, got {curve}")
+    for name in fixes.EXCLUDE:
+        card = db.find(name)
+        if card is not None and card["name"] == name:
+            errors.append(f"{name} is excluded in fixes.py but is in the pool")
     enolc = db.find("Enolc, Perfect Clone")
     if enolc is not None and (enolc["mv"], bool(enolc.get("note"))) != (0, True):
         errors.append("Enolc, Perfect Clone should be at MV 0 with its Momir note (a 0/0 dud)")

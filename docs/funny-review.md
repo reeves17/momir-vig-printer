@@ -64,6 +64,56 @@ Card fixes, in `momir/fixes.py`:
 | The Faction Dragon | Cost comes from a commander faction; the slip had no cost | A note: no commander, so no faction and no cost |
 | Enolc, Perfect Clone | A copy of your partner commander, so with no commander it had no cost and undefined `*/*`. Missed in the first triage. | A note: no commanders, so it copies nothing; it's a 0/0 and dies. It stays at MV 0 as a dud. A Clone reading was tried and rejected: at MV 0 it's a free copy of your best creature, far stronger than anything else there. |
 
+## Only Un-sets and very silly cards (2026-11-22)
+
+**The user's call:** "only unset cards and very silly cards". The rest of the funny pool had cards
+that are just overpowered or plain, like Maular, the Next Evolution, a 10/10 Rulebreaker.
+
+**How it was decided:**
+
+1. All 565 funny cards without an Un-set printing were exported, with their rules text.
+2. Four Claude Sonnet subagents classified each card as KEEP (very silly: the joke is in the
+   rules) or DROP. They worked from a written definition with calibration cards.
+   - **Keep:** Fruitcake Elemental, Stocking Tiger, Rarity, Bicycle Elemental.
+   - **Drop:** Maular, Old Way Phyrexian, Panglacial Shinobi, Nira, Efteekay.
+   - **Rule:** "when unsure, drop".
+3. The full keep list (134) and the drops the agents named as borderline were reviewed by hand.
+   Four calls were overridden:
+   - **Chira, All In:** dropped. Its "gag" is only that it triggers a lot.
+   - **Drake with Set's Mechanic:** dropped. Only the name is a joke, matching the agents' drop
+     of Bear with Set's Mechanic.
+   - **Colossal Dreadmaw and Storm Crow:** kept. It fuses two meme commons into one card.
+   - **The Playful Winners:** kept. You put tally marks on the physical card.
+
+**Result:**
+
+- **Kept:** 136 cards, listed with their reasons in `momir/silly_keep.json`.
+- **Dropped:** 429 cards.
+- **The record:** every decision, with its reason and any override, is in
+  [funny-review/silly-2026-11-22.json](funny-review/silly-2026-11-22.json).
+- **Mechanism:** `fixes.funny_filter` keeps every card with an Un-set printing and every name
+  on the list. Other funny cards leave both pools; regular cards are unaffected.
+- **The funny pool went from 903 to 474**, and the whole pool to 18,550.
+- **Some fixes now apply to cards that are gone:** Awoken Nephilim, Enolc, Convention Maro and
+  others are out. Their notes stay in `fixes.py`, harmless, in case a card comes back.
+
+**The definition given to the agents**, in short:
+
+- **Keep:** the joke is in the rules. It breaks the fourth wall (real objects, people, speech,
+  the physical card, events or Magic culture), has an absurd or parody premise, makes a pun
+  into the mechanic, or is a deliberate joke template.
+- **Drop:** it reads like a normal card (even if strong or odd), it's a design experiment, it's
+  a Commander or deckbuilding variant, it's a crossover that plays straight, or it's mainly
+  strong.
+
+To add or remove a card, edit `momir/silly_keep.json` (name → reason) and rebuild.
+
+**Removed from the pool** (the `EXCLUDE` list in `momir/fixes.py`, checked by `momir verify`):
+
+| Card | Why |
+|---|---|
+| Doctor Strange, Master of Magic | 2026-11-22, the user's call: "not interesting". It's a 2/3 flier from Secret Lair Countdown whose other abilities need you to cast spells, which never happens in Momir. The regular Doctor Strange, Surgeon stays in the serious pool. |
+
 `momir verify` checks that the B.F.M., Common Curve Filler, Awoken Nephilim and Enolc fixes are
 still applied after every rebuild, and `tests/test_fixes.py` covers each fix.
 

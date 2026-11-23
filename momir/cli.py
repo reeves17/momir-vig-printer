@@ -55,10 +55,12 @@ def cmd_build_data(a) -> int:
     t0 = time.monotonic()
     print(f"reading {prints_src.name} for original printings and paper releases", flush=True)
     paper_ids: set = set()
+    un_ids: set = set()
 
     def note_paper_cards(printings):
         for c in printings:
             paper_ids.update(pool.released_paper_ids([c]))
+            un_ids.update(pool.un_set_ids([c]))
             yield c
 
     originals = pool.original_printings(note_paper_cards(scryfall.iter_bulk(prints_src)))
@@ -71,7 +73,7 @@ def cmd_build_data(a) -> int:
         if r is None:
             oid = card["oracle_id"]
             records.append(pool.to_record(card, originals.get(oid)))
-    records = fixes.apply(records)
+    records = fixes.apply(records, un_ids)
     write_db(paths.DB_PATH, records, {
         "source": src.name,
         "printings_source": prints_src.name,

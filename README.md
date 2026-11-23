@@ -42,13 +42,16 @@ It drops tokens, art cards, planes and similar extras, meld results, and creatur
 on a back face. It deliberately does **not** filter on `games`, because that field describes only
 one printing.
 
-**Funny cards are in, as a separate pool.** These are cards that aren't Vintage-legal but have
-a released paper printing:
+**Funny cards are in, as a separate pool: the Un-sets plus very silly cards.**
 
-- the Un-sets (Unglued, Unhinged, Unstable, Unsanctioned, Unfinity), silver-border and acorn
-  cards included;
-- Unknown Event and Mystery Booster playtest cards, and Mystery Booster Commander novelties;
-- joke promos: Heroes of the Realm, Happy Holidays, Ponies, Robot Chicken and the like.
+- **Every Un-set creature:** Unglued, Unhinged, Unstable, Unsanctioned and Unfinity,
+  silver-border and acorn cards included.
+- **Very silly cards from everything else.** That means playtest sets, Mystery Booster and joke
+  promos, but only those whose rules are a joke: a real booster pack or toy, a 30-minute timer,
+  high-fives, puns that are the mechanic. They're the 136 on the reviewed list in
+  `momir/silly_keep.json`.
+- **Left out:** the plain or merely overpowered ones from those sets, like Maular, the Next
+  Evolution. See [docs/funny-review.md](docs/funny-review.md).
 
 They're flagged `funny_set`. Black-border Unfinity cards count as funny too; regular cards a
 joke set reprinted, like Steamflogger Boss, don't. Digital-only cards and previews of unreleased
@@ -60,7 +63,7 @@ that printed wrong or made no sense were reviewed and fixed card by card; see
 `pool` in `momir.ini` picks what the box draws from: `both` (default), `serious` (no funny cards)
 or `funny` (only funny cards). You can also switch while playing by turning the knob below 0.
 
-As of 2026-11-22 the pool is **18,980** entries: 18,076 serious and 904 funny (B.F.M. counts once,
+As of 2026-11-22 the pool is **18,550** entries: 18,076 serious and 474 funny (B.F.M. counts once,
 Common Curve Filler once at each MV 1–9). In the serious
 pool, MV 14 and anything above 16 are empty.
 

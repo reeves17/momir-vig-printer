@@ -14,12 +14,11 @@ Rules (see reports/Momir Vig printer build guide.md):
   `legalities.vintage == "not_legal"` removes Alchemy/digital-only cards,
   playtest cards and other joke-set extras, while keeping banned ones (ante).
 * Funny cards are in too, flagged `funny_set` so the device can leave them
-  out or play with only them: every creature that is not Vintage-legal but has
-  a released paper printing. That is the Un-sets (Unglued, Unhinged, Unstable,
-  Unsanctioned, Unfinity: silver-border, acorn and Unstable's hosts), Unknown
-  Event and Mystery Booster playtest cards, Mystery Booster Commander novelty
-  cards, and joke promos (Heroes of the Realm, holiday cards, Ponies, Robot
-  Chicken...). Black-border cards first printed in a funny set (Unfinity) are
+  out or play with only them. A creature that isn't Vintage-legal but has a
+  released paper printing is a candidate. fixes.funny_filter then keeps every
+  Un-set card (Unglued, Unhinged, Unstable, Unsanctioned, Unfinity, with their
+  silver-border, acorn and host cards), plus only the "very silly" cards from
+  other joke sets (fixes.silly_keep). Black-border cards first printed in a funny set (Unfinity) are
   flagged too; regular cards a joke set reprinted (Steamflogger Boss) are not.
   Still out: digital-only cards, previews of unreleased sets, augments (which
   can't exist on their own), and Little Girl, whose mana value of 1/2 no X can
@@ -77,6 +76,11 @@ def is_meld_result(card: dict) -> bool:
         p.get("component") == "meld_result" and p.get("name") == card.get("name")
         for p in card.get("all_parts") or ()
     )
+
+
+def un_set_ids(printings: Iterable[dict]) -> set:
+    """Oracle IDs of every card with a printing in an Un-set."""
+    return {c["oracle_id"] for c in printings if c.get("set") in UN_SETS and c.get("oracle_id")}
 
 
 def released_paper_ids(printings: Iterable[dict], today: Optional[date] = None) -> set:

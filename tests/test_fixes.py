@@ -37,6 +37,24 @@ def test_curve_filler_at_every_mv_1_to_9():
     assert out[0]["faces"][0]["power"] == "1"          # variants don't share face dicts
 
 
+def test_funny_pool_keeps_un_sets_and_listed_silly_cards_only():
+    un_card = dict(rec("Mesa Chicken", 2, "un"), funny_set=1)
+    silly = dict(rec("Fruitcake Elemental", 3, "fc"), funny_set=1)
+    plain = dict(rec("Maular, the Next Evolution", 7, "maular"), funny_set=1)
+    serious = dict(rec("Grizzly Bears", 2, "bears"), funny_set=0)
+    curve = dict(rec("Common Curve Filler", 0, "ccf"), funny_set=1)
+    keep = {"Fruitcake Elemental": "pass the fruitcake", "Common Curve Filler": "write a number"}
+    out = fixes.funny_filter([un_card, silly, plain, serious, curve], {"un"}, keep)
+    assert [r["name"] for r in out] == ["Mesa Chicken", "Fruitcake Elemental", "Grizzly Bears", "Common Curve Filler"]
+    variants = fixes.expand_curve_filler([curve])
+    assert len(fixes.funny_filter(variants, set(), keep)) == 9        # variants match by name
+
+
+def test_excluded_cards_are_dropped():
+    out = fixes.apply([rec("Doctor Strange, Master of Magic", 4), rec("Mesa Chicken", 2)])
+    assert [r["name"] for r in out] == ["Mesa Chicken"]
+
+
 def test_notes_and_mv_moves():
     out = fixes.apply([rec("Awoken Nephilim", 0), rec("Inspirational Antelope", 2), rec("Mesa Chicken", 2),
                        rec("Enolc, Perfect Clone", 0)])

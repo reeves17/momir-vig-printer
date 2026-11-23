@@ -1,0 +1,3396 @@
+[
+ {
+  "name": "A Girl and Her Dogs",
+  "source": "Mystery Booster 2",
+  "decision": "drop",
+  "reason": "Plays as a normal or commander-variant Magic card without a real joke."
+ },
+ {
+  "name": "Abbot of the Sacred Meeple",
+  "source": "Mystery Booster 2",
+  "decision": "keep",
+  "reason": "Settlers-style board game parody with sheep and buildings."
+ },
+ {
+  "name": "Adventurer Beguiler",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Reads as an ordinary or design-experiment card, no joke in the rules."
+ },
+ {
+  "name": "Aggressive Detective",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays as a normal or commander-variant Magic card without a real joke."
+ },
+ {
+  "name": "Agoraphobic Phyrexian",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Reads as an ordinary or design-experiment card, no joke in the rules."
+ },
+ {
+  "name": "Alena, Frontline Rush",
+  "source": "Prismatic Pride",
+  "decision": "drop",
+  "reason": "Plays as a normal or design-experiment card without a joke in the rules."
+ },
+ {
+  "name": "Alesha, Who Makes History",
+  "source": "Prismatic Pride",
+  "decision": "drop",
+  "reason": "Reads as an ordinary or design-experiment card, no joke in the rules."
+ },
+ {
+  "name": "All-Star Kicker",
+  "source": "Mystery Booster 2",
+  "decision": "keep",
+  "reason": "Team passes a real ball (gives a card or permanent to a teammate) as a sports gag."
+ },
+ {
+  "name": "Anax and Cymede & Kynaios and Tiro",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Reads as an ordinary or design-experiment card, no joke in the rules."
+ },
+ {
+  "name": "Andrios, Roaming Explorer",
+  "source": "2021 Heroes of the Realm",
+  "decision": "drop",
+  "reason": "Plays like a normal or experimental card with no gag in the rules."
+ },
+ {
+  "name": "Ano'thr, Equipment Commander",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays as a normal or commander-variant Magic card without a real joke."
+ },
+ {
+  "name": "Applejack",
+  "source": "Secret Lair Drop",
+  "decision": "keep",
+  "reason": "Puts a real toy you own onto the battlefield."
+ },
+ {
+  "name": "Arcbound Mamba",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays like a normal or experimental card with no gag in the rules."
+ },
+ {
+  "name": "Arteeoh, Dread Scavenger",
+  "source": "2021 Heroes of the Realm",
+  "decision": "drop",
+  "reason": "Plays as a normal or design-experiment card without a joke in the rules."
+ },
+ {
+  "name": "Arvad of the Weatherlight",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays as a normal or commander-variant Magic card without a real joke."
+ },
+ {
+  "name": "Auntie Ant, Ant Auntie",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays as a normal or design-experiment card without a joke in the rules."
+ },
+ {
+  "name": "Auntie Flint",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays as a normal or design-experiment card without a joke in the rules."
+ },
+ {
+  "name": "Autumn Willow and Baron Sengir",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays as a normal or design-experiment card without a joke in the rules."
+ },
+ {
+  "name": "Autumn Willow, Harmony",
+  "source": "Mystery Booster Commander Edition",
+  "decision": "drop",
+  "reason": "Reads as an ordinary or design-experiment card, no joke in the rules."
+ },
+ {
+  "name": "Avacyn and Griselbrand",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Reads as an ordinary or design-experiment card, no joke in the rules."
+ },
+ {
+  "name": "Awoken Nephilim",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Reads as an ordinary or design-experiment card, no joke in the rules."
+ },
+ {
+  "name": "Azorius Traffic Enforcement",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays as a normal or design-experiment card without a joke in the rules."
+ },
+ {
+  "name": "Azra Matchthrower",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays like a normal or experimental card with no gag in the rules."
+ },
+ {
+  "name": "Bad Knight",
+  "source": "Unknown Event",
+  "decision": "keep",
+  "reason": "Scores points for a real-world event team at game end."
+ },
+ {
+  "name": "Balefang the Unslayable",
+  "source": "Mystery Booster Commander Edition",
+  "decision": "drop",
+  "reason": "Plays like a normal or experimental card with no gag in the rules."
+ },
+ {
+  "name": "Banding Sliver",
+  "source": "Mystery Booster Playtest Cards 2019",
+  "decision": "drop",
+  "reason": "Plays as a normal or commander-variant Magic card without a real joke."
+ },
+ {
+  "name": "Baneslayer Aspirant",
+  "source": "Mystery Booster Playtest Cards 2019",
+  "decision": "drop",
+  "reason": "Plays like a normal or experimental card with no gag in the rules."
+ },
+ {
+  "name": "Barce, Friend Finder",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays as a normal or design-experiment card without a joke in the rules."
+ },
+ {
+  "name": "Battle Myrsphere",
+  "source": "Unknown Event",
+  "decision": "keep",
+  "reason": "Tap battles so they are oriented like a regular Magic card: physical card gag."
+ },
+ {
+  "name": "Bear with Set's Mechanic",
+  "source": "Mystery Booster Playtest Cards 2019",
+  "decision": "drop",
+  "reason": "Plays as a normal or design-experiment card without a joke in the rules."
+ },
+ {
+  "name": "Beta Ray Bill",
+  "source": "Secret Lair Countdown",
+  "decision": "drop",
+  "reason": "Plays as a normal or design-experiment card without a joke in the rules."
+ },
+ {
+  "name": "Bicycle Elemental",
+  "source": "MagicFest 2026",
+  "decision": "keep",
+  "reason": "The pun is the mechanic: cycling for cards with a chosen word."
+ },
+ {
+  "name": "Bin Chicken",
+  "source": "Unknown Event",
+  "decision": "keep",
+  "reason": "Treat Food as Junk and vice versa; bin chicken gag."
+ },
+ {
+  "name": "Biting Remark",
+  "source": "Mystery Booster Playtest Cards 2019",
+  "decision": "drop",
+  "reason": "Plays like a normal or experimental card with no gag in the rules."
+ },
+ {
+  "name": "Blended Twistling",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays as a normal or commander-variant Magic card without a real joke."
+ },
+ {
+  "name": "Blood Poet",
+  "source": "Mystery Booster Playtest Cards 2019",
+  "decision": "drop",
+  "reason": "Reads as an ordinary or design-experiment card, no joke in the rules."
+ },
+ {
+  "name": "Bloodspatter Vampire",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays like a normal or experimental card with no gag in the rules."
+ },
+ {
+  "name": "Blor the Impervious",
+  "source": "Mystery Booster Commander Edition",
+  "decision": "drop",
+  "reason": "Plays as a normal or design-experiment card without a joke in the rules."
+ },
+ {
+  "name": "Blu, Mansion Prince",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Reads as an ordinary or design-experiment card, no joke in the rules."
+ },
+ {
+  "name": "Blurry Visionary",
+  "source": "Mystery Booster 2",
+  "decision": "keep",
+  "reason": "Put two physical cards back-to-back in one sleeve."
+ },
+ {
+  "name": "Bobby, Another Dwarf",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays like a normal or experimental card with no gag in the rules."
+ },
+ {
+  "name": "Bog Humbugs",
+  "source": "Happy Holidays",
+  "decision": "keep",
+  "reason": "You hum notes of a festive song when it deals damage."
+ },
+ {
+  "name": "Bolshack Dragon",
+  "source": "Mystery Booster 2",
+  "decision": "keep",
+  "reason": "Rules text with strikethrough gags (breaker, 1000, fire) as a joke on Bolshack Dragon."
+ },
+ {
+  "name": "Bone Rattler",
+  "source": "Mystery Booster Playtest Cards 2019",
+  "decision": "drop",
+  "reason": "Plays like a normal or experimental card with no gag in the rules."
+ },
+ {
+  "name": "Boss Uramon, Shadow's Reach",
+  "source": "Mystery Booster Commander Edition",
+  "decision": "drop",
+  "reason": "Plays as a normal or design-experiment card without a joke in the rules."
+ },
+ {
+  "name": "Boulder Jockey",
+  "source": "Mystery Booster 2",
+  "decision": "drop",
+  "reason": "Plays like a normal or experimental card with no gag in the rules."
+ },
+ {
+  "name": "Bram, Baguette Brawler",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays as a normal or commander-variant Magic card without a real joke."
+ },
+ {
+  "name": "Brave Falconhawk",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays as a normal or commander-variant Magic card without a real joke."
+ },
+ {
+  "name": "Brigid, Who's Seen Some Stuff",
+  "source": "Mystery Booster 2",
+  "decision": "drop",
+  "reason": "Reads as an ordinary or design-experiment card, no joke in the rules."
+ },
+ {
+  "name": "Bringer of Green Zenith's Twilight",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays like a normal or experimental card with no gag in the rules."
+ },
+ {
+  "name": "Built Bear",
+  "source": "Mystery Booster 2",
+  "decision": "keep",
+  "reason": "Build-a-Bear gag: circle points during deckbuilding for abilities."
+ },
+ {
+  "name": "Buried Ogre",
+  "source": "Mystery Booster Playtest Cards 2019",
+  "decision": "drop",
+  "reason": "Plays as a normal or commander-variant Magic card without a real joke."
+ },
+ {
+  "name": "Catch of the Day",
+  "source": "Mystery Booster 2",
+  "decision": "drop",
+  "reason": "Plays as a normal or commander-variant Magic card without a real joke."
+ },
+ {
+  "name": "Catch-Up Mechanic",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Reads as an ordinary or design-experiment card, no joke in the rules."
+ },
+ {
+  "name": "Celestine Cave Witch",
+  "source": "Mystery Booster Playtest Cards 2019",
+  "decision": "drop",
+  "reason": "Plays as a normal or commander-variant Magic card without a real joke."
+ },
+ {
+  "name": "Champion of the Hareish",
+  "source": "Mystery Booster 2",
+  "decision": "drop",
+  "reason": "Plays like a normal or experimental card with no gag in the rules."
+ },
+ {
+  "name": "Champions of Archery // Join the Group",
+  "source": "2019 Heroes of the Realm",
+  "decision": "drop",
+  "reason": "Plays as a normal or commander-variant Magic card without a real joke."
+ },
+ {
+  "name": "Chancellor of the Mulligan",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays as a normal or commander-variant Magic card without a real joke."
+ },
+ {
+  "name": "Chandra's Dragonmech",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays like a normal or experimental card with no gag in the rules."
+ },
+ {
+  "name": "Char-Dog",
+  "source": "Unknown Event",
+  "decision": "keep",
+  "reason": "Hot dog food-dog pun that hurts you."
+ },
+ {
+  "name": "Chatzuk, Mighty Guitarist",
+  "source": "Mystery Booster 2",
+  "decision": "keep",
+  "reason": "'Banding (Just ask around until you find someone who knows.)' mocks banding."
+ },
+ {
+  "name": "Chea, Friend to Maybe Too Many",
+  "source": "Mystery Booster 2",
+  "decision": "drop",
+  "reason": "Plays as a normal or design-experiment card without a joke in the rules."
+ },
+ {
+  "name": "Cheer",
+  "source": "Happy Holidays",
+  "decision": "keep",
+  "reason": "Evoke by really celebrating your opponent with a gift or a toast."
+ },
+ {
+  "name": "Chief Magistrate of Mercadia",
+  "source": "Mystery Booster Commander Edition",
+  "decision": "drop",
+  "reason": "Plays as a normal or commander-variant Magic card without a real joke."
+ },
+ {
+  "name": "Chimney Goyf",
+  "source": "Mystery Booster Playtest Cards 2019",
+  "decision": "drop",
+  "reason": "Plays as a normal or commander-variant Magic card without a real joke."
+ },
+ {
+  "name": "Chira, All In",
+  "source": "Mystery Booster Commander Edition",
+  "decision": "drop",
+  "reason": "Commander-edition design; its 'gag' is only that it triggers a lot (reviewer override).",
+  "overridden": true
+ },
+ {
+  "name": "Chronobot",
+  "source": "Mystery Booster Playtest Cards 2019",
+  "decision": "drop",
+  "reason": "Plays like a normal or experimental card with no gag in the rules."
+ },
+ {
+  "name": "Cinnamon, Seasoned Steed",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays as a normal or commander-variant Magic card without a real joke."
+ },
+ {
+  "name": "Collectigull // Only the Best",
+  "source": "2019 Heroes of the Realm",
+  "decision": "keep",
+  "reason": "Protection from common and rewards Booster Fun cards."
+ },
+ {
+  "name": "Colossal Dreadmaw and Storm Crow",
+  "source": "Unknown Event",
+  "decision": "keep",
+  "reason": "Two famous meme commons fused into one 'Flying, trample' card (reviewer override).",
+  "overridden": true
+ },
+ {
+  "name": "Common Curve Filler",
+  "source": "Unknown Event",
+  "decision": "keep",
+  "reason": "Write a number on the card during deckbuilding."
+ },
+ {
+  "name": "Compleated Clone Shell",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays as a normal or commander-variant Magic card without a real joke."
+ },
+ {
+  "name": "Control Win Condition",
+  "source": "Mystery Booster Playtest Cards 2019",
+  "decision": "keep",
+  "reason": "Rules text addresses a real player: 'This means you, Mark.'"
+ },
+ {
+  "name": "Convention Maro",
+  "source": "MagicFest 2024",
+  "decision": "drop",
+  "reason": "Plays as a normal or design-experiment card without a joke in the rules."
+ },
+ {
+  "name": "Creepy Crawler",
+  "source": "Mystery Booster 2",
+  "decision": "drop",
+  "reason": "Plays like a normal or experimental card with no gag in the rules."
+ },
+ {
+  "name": "Critter, Behind the Camera",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays as a normal or design-experiment card without a joke in the rules."
+ },
+ {
+  "name": "Crow Scarer",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays like a normal or experimental card with no gag in the rules."
+ },
+ {
+  "name": "Cyclopean Titan",
+  "source": "Mystery Booster Playtest Cards 2019",
+  "decision": "drop",
+  "reason": "Plays as a normal or design-experiment card without a joke in the rules."
+ },
+ {
+  "name": "Dairy Cow",
+  "source": "Mystery Booster 2",
+  "decision": "keep",
+  "reason": "Milk counters and grazing type are a cow pun mechanic."
+ },
+ {
+  "name": "Dan, Shrewd Trader",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays as a normal or commander-variant Magic card without a real joke."
+ },
+ {
+  "name": "Davvol, Evincar of Rath",
+  "source": "Mystery Booster Commander Edition",
+  "decision": "drop",
+  "reason": "Plays as a normal or design-experiment card without a joke in the rules."
+ },
+ {
+  "name": "Daxiver, Izzet Electromancer",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Reads as an ordinary or design-experiment card, no joke in the rules."
+ },
+ {
+  "name": "Decorated Knight // Present Arms",
+  "source": "Happy Holidays",
+  "decision": "drop",
+  "reason": "Plays as a normal or design-experiment card without a joke in the rules."
+ },
+ {
+  "name": "Defender of the Queue",
+  "source": "Mystery Booster 2",
+  "decision": "drop",
+  "reason": "Reads as an ordinary or design-experiment card, no joke in the rules."
+ },
+ {
+  "name": "Delphia, Undecided",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays like a normal or experimental card with no gag in the rules."
+ },
+ {
+  "name": "Demon Detective",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Reads as an ordinary or design-experiment card, no joke in the rules."
+ },
+ {
+  "name": "Devoted Abzan",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays as a normal or commander-variant Magic card without a real joke."
+ },
+ {
+  "name": "Devoted Jeskai",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays like a normal or experimental card with no gag in the rules."
+ },
+ {
+  "name": "Devoted Mardu",
+  "source": "Unknown Event",
+  "decision": "keep",
+  "reason": "Reminder text breaks the fourth wall: I'm out of room."
+ },
+ {
+  "name": "Devoted Sultai",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays as a normal or commander-variant Magic card without a real joke."
+ },
+ {
+  "name": "Devoted Temur",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays as a normal or design-experiment card without a joke in the rules."
+ },
+ {
+  "name": "Discord, Lord of Disharmony",
+  "source": "Secret Lair Drop",
+  "decision": "drop",
+  "reason": "Plays like a normal or experimental card with no gag in the rules."
+ },
+ {
+  "name": "Disguise Agent",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Reads as an ordinary or design-experiment card, no joke in the rules."
+ },
+ {
+  "name": "Dockbreacher",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays as a normal or commander-variant Magic card without a real joke."
+ },
+ {
+  "name": "Domesticated Mammoth",
+  "source": "Mystery Booster Playtest Cards 2019",
+  "decision": "drop",
+  "reason": "Plays like a normal or experimental card with no gag in the rules."
+ },
+ {
+  "name": "Drake with Set's Mechanic",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Only the name is a joke; consistent with Bear with Set's Mechanic (reviewer override).",
+  "overridden": true
+ },
+ {
+  "name": "Drop Bear",
+  "source": "Unknown Event",
+  "decision": "keep",
+  "reason": "Drop Bear Australian parody, koala horror fights from above."
+ },
+ {
+  "name": "Dwarven Confluencer",
+  "source": "Mystery Booster 2",
+  "decision": "drop",
+  "reason": "Plays as a normal or commander-variant Magic card without a real joke."
+ },
+ {
+  "name": "Educated Detective",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays like a normal or experimental card with no gag in the rules."
+ },
+ {
+  "name": "Efteekay, Flame of the Kav",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays as a normal or commander-variant Magic card without a real joke."
+ },
+ {
+  "name": "Ekthi, Contaminator Priest",
+  "source": "Mystery Booster Commander Edition",
+  "decision": "drop",
+  "reason": "Plays as a normal or commander-variant Magic card without a real joke."
+ },
+ {
+  "name": "Elda, Conjurer of Spectacle",
+  "source": "Mystery Booster Commander Edition",
+  "decision": "drop",
+  "reason": "Plays as a normal or commander-variant Magic card without a real joke."
+ },
+ {
+  "name": "Eldest Dragon Highlander",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays as a normal or commander-variant Magic card without a real joke."
+ },
+ {
+  "name": "Elusen, the Giving",
+  "source": "2022 Heroes of the Realm",
+  "decision": "drop",
+  "reason": "Reads as an ordinary or design-experiment card, no joke in the rules."
+ },
+ {
+  "name": "Emerald Collector",
+  "source": "Mystery Booster Commander Edition",
+  "decision": "drop",
+  "reason": "Plays as a normal or design-experiment card without a joke in the rules."
+ },
+ {
+  "name": "Emerin, Shivan Angel",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays as a normal or design-experiment card without a joke in the rules."
+ },
+ {
+  "name": "Emrakul and Chatterfang",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Reads as an ordinary or design-experiment card, no joke in the rules."
+ },
+ {
+  "name": "Enolc, Perfect Clone",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays as a normal or commander-variant Magic card without a real joke."
+ },
+ {
+  "name": "Euroakus",
+  "source": "2020 Heroes of the Realm",
+  "decision": "drop",
+  "reason": "Reads as an ordinary or design-experiment card, no joke in the rules."
+ },
+ {
+  "name": "Euru, Acorn Scrounger",
+  "source": "Mystery Booster Commander Edition",
+  "decision": "drop",
+  "reason": "Reads as an ordinary or design-experiment card, no joke in the rules."
+ },
+ {
+  "name": "Everlasting Lich",
+  "source": "Mystery Booster Playtest Cards 2019",
+  "decision": "drop",
+  "reason": "Reads as an ordinary or design-experiment card, no joke in the rules."
+ },
+ {
+  "name": "Evy, Fang Keeper",
+  "source": "Unknown Event",
+  "decision": "keep",
+  "reason": "You physically draw on the creature: wings, boots, fangs."
+ },
+ {
+  "name": "Experiment Five",
+  "source": "Mystery Booster Playtest Cards 2019",
+  "decision": "drop",
+  "reason": "Plays as a normal or commander-variant Magic card without a real joke."
+ },
+ {
+  "name": "Falko, Showoff Pilot",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays like a normal or experimental card with no gag in the rules."
+ },
+ {
+  "name": "Farseeing Flockmate",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Reads as an ordinary or design-experiment card, no joke in the rules."
+ },
+ {
+  "name": "Fear of Fear Itself",
+  "source": "Unknown Event",
+  "decision": "keep",
+  "reason": "Fear of Fear Itself gives fear; pun is the mechanic."
+ },
+ {
+  "name": "Fear of Forgetting Names",
+  "source": "Unknown Event",
+  "decision": "keep",
+  "reason": "Makes a creature lose its name; protection from creatures with no names."
+ },
+ {
+  "name": "Fear of Going 0-2 Drop",
+  "source": "Unknown Event",
+  "decision": "keep",
+  "reason": "Gets bonus based on your real event record (0-1)."
+ },
+ {
+  "name": "Fear of Unsleeved Decks",
+  "source": "Unknown Event",
+  "decision": "keep",
+  "reason": "Gets bonuses only if you play without sleeves."
+ },
+ {
+  "name": "Fear of the Unknown",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays as a normal or design-experiment card without a joke in the rules."
+ },
+ {
+  "name": "Felothar, Rights and Wrongs",
+  "source": "Prismatic Pride",
+  "decision": "drop",
+  "reason": "Plays as a normal or design-experiment card without a joke in the rules."
+ },
+ {
+  "name": "Fioran Reformist",
+  "source": "Unknown Event",
+  "decision": "keep",
+  "reason": "Gets rid of the monarchy and imposes democracy."
+ },
+ {
+  "name": "Five Kids in a Trenchcoat",
+  "source": "Mystery Booster Playtest Cards 2019",
+  "decision": "keep",
+  "reason": "Counts as five creatures because it is five kids in a trenchcoat."
+ },
+ {
+  "name": "Flavor Disaster",
+  "source": "Mystery Booster 2",
+  "decision": "drop",
+  "reason": "Plays as a normal or design-experiment card without a joke in the rules."
+ },
+ {
+  "name": "Flitwing, Lyev Detective",
+  "source": "Mystery Booster Commander Edition",
+  "decision": "drop",
+  "reason": "Plays as a normal or design-experiment card without a joke in the rules."
+ },
+ {
+  "name": "Fludge, Gunk Guardian",
+  "source": "Mystery Booster 2",
+  "decision": "keep",
+  "reason": "Shuffles Gunk cards into the opponent's library."
+ },
+ {
+  "name": "Fluttershy",
+  "source": "Secret Lair Drop",
+  "decision": "keep",
+  "reason": "Stares creatures down in real life; counters on creatures with tails."
+ },
+ {
+  "name": "Forestfolk",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Reads as an ordinary or design-experiment card, no joke in the rules."
+ },
+ {
+  "name": "Frenemy of the Guildpact",
+  "source": "Mystery Booster Playtest Cards 2019",
+  "decision": "drop",
+  "reason": "Reads as an ordinary or design-experiment card, no joke in the rules."
+ },
+ {
+  "name": "Frie, Displaced in Time",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays like a normal or experimental card with no gag in the rules."
+ },
+ {
+  "name": "Frogkin Kidnapper",
+  "source": "Mystery Booster Playtest Cards 2019",
+  "decision": "drop",
+  "reason": "Plays like a normal or experimental card with no gag in the rules."
+ },
+ {
+  "name": "Frontier Explorer",
+  "source": "Mystery Booster Playtest Cards 2019",
+  "decision": "drop",
+  "reason": "Reads as an ordinary or design-experiment card, no joke in the rules."
+ },
+ {
+  "name": "Fruitcake Elemental",
+  "source": "Happy Holidays",
+  "decision": "keep",
+  "reason": "You pass the fruitcake."
+ },
+ {
+  "name": "Garruk's Lost Wolf // Hey, Has Anyone Seen Garruk?",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays as a normal or commander-variant Magic card without a real joke."
+ },
+ {
+  "name": "Gen, Confider of Ages",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays as a normal or design-experiment card without a joke in the rules."
+ },
+ {
+  "name": "Genevieve, Conniving Dragon",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays like a normal or experimental card with no gag in the rules."
+ },
+ {
+  "name": "Geometric Weird",
+  "source": "Mystery Booster Playtest Cards 2019",
+  "decision": "drop",
+  "reason": "Plays like a normal or experimental card with no gag in the rules."
+ },
+ {
+  "name": "Gerrard and Hanna",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays as a normal or design-experiment card without a joke in the rules."
+ },
+ {
+  "name": "Gigi Wellplayed",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays as a normal or design-experiment card without a joke in the rules."
+ },
+ {
+  "name": "Gingerbehemoth",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays as a normal or design-experiment card without a joke in the rules."
+ },
+ {
+  "name": "Glava, Five-Advents Mage",
+  "source": "Mystery Booster Commander Edition",
+  "decision": "drop",
+  "reason": "Plays like a normal or experimental card with no gag in the rules."
+ },
+ {
+  "name": "Glimpse, the Unthinkable",
+  "source": "Mystery Booster 2",
+  "decision": "keep",
+  "reason": "Self-referential: its name and it cannot be chosen."
+ },
+ {
+  "name": "Glorious Dragon-Kin",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays as a normal or design-experiment card without a joke in the rules."
+ },
+ {
+  "name": "Gobland",
+  "source": "Mystery Booster 2",
+  "decision": "drop",
+  "reason": "Plays as a normal or commander-variant Magic card without a real joke."
+ },
+ {
+  "name": "Goblin Savant",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Reads as an ordinary or design-experiment card, no joke in the rules."
+ },
+ {
+  "name": "Golgari Death Swarm",
+  "source": "Mystery Booster Playtest Cards 2019",
+  "decision": "drop",
+  "reason": "Plays as a normal or design-experiment card without a joke in the rules."
+ },
+ {
+  "name": "Gomif, Fast Racer",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays like a normal or experimental card with no gag in the rules."
+ },
+ {
+  "name": "Good Knight",
+  "source": "Unknown Event",
+  "decision": "keep",
+  "reason": "Scores points for a real-world event team at game end."
+ },
+ {
+  "name": "Grakk the Pacifist",
+  "source": "Mystery Booster Commander Edition",
+  "decision": "drop",
+  "reason": "Reads as an ordinary or design-experiment card, no joke in the rules."
+ },
+ {
+  "name": "Grandmother Goby",
+  "source": "Mystery Booster Commander Edition",
+  "decision": "drop",
+  "reason": "Plays as a normal or design-experiment card without a joke in the rules."
+ },
+ {
+  "name": "Grek the Ogre",
+  "source": "Unknown Event",
+  "decision": "keep",
+  "reason": "Shrek parody: Donkey, Cat, Ogre, Swamp and Food tokens made at random."
+ },
+ {
+  "name": "Grimlock, Dinobot Leader // Grimlock, Ferocious King",
+  "source": "HasCon 2017",
+  "decision": "keep",
+  "reason": "Requires converting a real Transformers toy you own."
+ },
+ {
+  "name": "Grizzlegom, Hurloon Hero",
+  "source": "Mystery Booster Commander Edition",
+  "decision": "drop",
+  "reason": "Plays as a normal or commander-variant Magic card without a real joke."
+ },
+ {
+  "name": "Groaaaaag, Hungry Monster",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays as a normal or commander-variant Magic card without a real joke."
+ },
+ {
+  "name": "Growing Detective",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays like a normal or experimental card with no gag in the rules."
+ },
+ {
+  "name": "Gunk Slug",
+  "source": "Mystery Booster Playtest Cards 2019",
+  "decision": "keep",
+  "reason": "Shuffles joke Gunk token cards into the opponent's library."
+ },
+ {
+  "name": "Gustha Ebbasdotter",
+  "source": "Mystery Booster Commander Edition",
+  "decision": "drop",
+  "reason": "Reads as an ordinary or design-experiment card, no joke in the rules."
+ },
+ {
+  "name": "Hadran, Naya Sunseeder",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Reads as an ordinary or design-experiment card, no joke in the rules."
+ },
+ {
+  "name": "Halana and Alena and Gisa and Geralf",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays like a normal or experimental card with no gag in the rules."
+ },
+ {
+  "name": "Halana, Covering Fire",
+  "source": "Prismatic Pride",
+  "decision": "drop",
+  "reason": "Plays like a normal or experimental card with no gag in the rules."
+ },
+ {
+  "name": "Hero's Uncle",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays as a normal or commander-variant Magic card without a real joke."
+ },
+ {
+  "name": "High Troller",
+  "source": "Mystery Booster Playtest Cards 2019",
+  "decision": "keep",
+  "reason": "Troll pun: targeted spells cost less and pick random targets."
+ },
+ {
+  "name": "Higher Level Zone Monster",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays as a normal or commander-variant Magic card without a real joke."
+ },
+ {
+  "name": "Hish of the Snake Cult",
+  "source": "Mystery Booster 2",
+  "decision": "drop",
+  "reason": "Reads as an ordinary or design-experiment card, no joke in the rules."
+ },
+ {
+  "name": "Homer, the Hermit",
+  "source": "Mystery Booster Commander Edition",
+  "decision": "drop",
+  "reason": "Plays as a normal or commander-variant Magic card without a real joke."
+ },
+ {
+  "name": "Hound of Urabrask",
+  "source": "Unknown Event",
+  "decision": "keep",
+  "reason": "Oildying is an Undying pun."
+ },
+ {
+  "name": "Htbr, Racetrack Referee",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays as a normal or design-experiment card without a joke in the rules."
+ },
+ {
+  "name": "Illuminating Detective",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Reads as an ordinary or design-experiment card, no joke in the rules."
+ },
+ {
+  "name": "Impatient Iguana",
+  "source": "Mystery Booster Playtest Cards 2019",
+  "decision": "drop",
+  "reason": "Reads as an ordinary or design-experiment card, no joke in the rules."
+ },
+ {
+  "name": "Impressive Rat",
+  "source": "Unknown Event",
+  "decision": "keep",
+  "reason": "Hole counter on a land that 'continues to intrigue' is a pun on investigate."
+ },
+ {
+  "name": "Incisor Steed",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays like a normal or experimental card with no gag in the rules."
+ },
+ {
+  "name": "Incubation Triformer",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays like a normal or experimental card with no gag in the rules."
+ },
+ {
+  "name": "Innocuous Insect",
+  "source": "Mystery Booster Playtest Cards 2019",
+  "decision": "drop",
+  "reason": "Plays as a normal or design-experiment card without a joke in the rules."
+ },
+ {
+  "name": "Inspirational Antelope",
+  "source": "Mystery Booster Playtest Cards 2019",
+  "decision": "keep",
+  "reason": "Write a keyword on the physical card before the game."
+ },
+ {
+  "name": "Interplanar Brushwagg",
+  "source": "Mystery Booster Playtest Cards 2019",
+  "decision": "drop",
+  "reason": "Plays as a normal or commander-variant Magic card without a real joke."
+ },
+ {
+  "name": "Interrogation Robot",
+  "source": "Unknown Event",
+  "decision": "keep",
+  "reason": "Unhinged Who/What/When/Where/Why split card reference as the mechanic."
+ },
+ {
+  "name": "Invasion Specialist",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays as a normal or design-experiment card without a joke in the rules."
+ },
+ {
+  "name": "Isamaru and Yoshimaru",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays as a normal or design-experiment card without a joke in the rules."
+ },
+ {
+  "name": "Istvan, Butcher of Eln",
+  "source": "Mystery Booster Commander Edition",
+  "decision": "drop",
+  "reason": "Plays like a normal or experimental card with no gag in the rules."
+ },
+ {
+  "name": "Itazura, Lingering Wick",
+  "source": "Mystery Booster Commander Edition",
+  "decision": "drop",
+  "reason": "Reads as an ordinary or design-experiment card, no joke in the rules."
+ },
+ {
+  "name": "Jabs, Mistress of Mockery",
+  "source": "Mystery Booster Commander Edition",
+  "decision": "drop",
+  "reason": "Plays as a normal or design-experiment card without a joke in the rules."
+ },
+ {
+  "name": "Jandor, Fortuned Traveler",
+  "source": "Mystery Booster Commander Edition",
+  "decision": "drop",
+  "reason": "Plays as a normal or commander-variant Magic card without a real joke."
+ },
+ {
+  "name": "Jasconian Isle",
+  "source": "Mystery Booster Playtest Cards 2019",
+  "decision": "drop",
+  "reason": "Plays as a normal or design-experiment card without a joke in the rules."
+ },
+ {
+  "name": "Jeska and Kamahl",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays as a normal or commander-variant Magic card without a real joke."
+ },
+ {
+  "name": "Jeskai Baller",
+  "source": "Mystery Booster 2",
+  "decision": "drop",
+  "reason": "Plays like a normal or experimental card with no gag in the rules."
+ },
+ {
+  "name": "Jet Collector",
+  "source": "Mystery Booster Commander Edition",
+  "decision": "drop",
+  "reason": "Reads as an ordinary or design-experiment card, no joke in the rules."
+ },
+ {
+  "name": "Jiffy, Vehicle Repairer",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays like a normal or experimental card with no gag in the rules."
+ },
+ {
+  "name": "Joven and Chandler",
+  "source": "Mystery Booster Commander Edition",
+  "decision": "drop",
+  "reason": "Plays as a normal or commander-variant Magic card without a real joke."
+ },
+ {
+  "name": "Joven and Chandler",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays like a normal or experimental card with no gag in the rules."
+ },
+ {
+  "name": "Kallist Rhoka",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays as a normal or design-experiment card without a joke in the rules."
+ },
+ {
+  "name": "Keeper of the Crown // Coronation of the Wilds",
+  "source": "Mystery Booster 2",
+  "decision": "drop",
+  "reason": "Plays like a normal or experimental card with no gag in the rules."
+ },
+ {
+  "name": "Keeper of the Secret Lair",
+  "source": "2019 Heroes of the Realm",
+  "decision": "keep",
+  "reason": "Refers to Secret Lair products as a spell type."
+ },
+ {
+  "name": "Kevin, Questing Dragon",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays as a normal or design-experiment card without a joke in the rules."
+ },
+ {
+  "name": "Kharis & The Beholder",
+  "source": "2018 Heroes of the Realm",
+  "decision": "drop",
+  "reason": "Plays like a normal or experimental card with no gag in the rules."
+ },
+ {
+  "name": "Khod, Etlan Shiis Envoy",
+  "source": "Mystery Booster Playtest Cards 2019",
+  "decision": "drop",
+  "reason": "Plays as a normal or commander-variant Magic card without a real joke."
+ },
+ {
+  "name": "King Kynaios of Meletis",
+  "source": "Prismatic Pride",
+  "decision": "drop",
+  "reason": "Plays as a normal or design-experiment card without a joke in the rules."
+ },
+ {
+  "name": "King Tiro of Meletis",
+  "source": "Prismatic Pride",
+  "decision": "drop",
+  "reason": "Plays as a normal or commander-variant Magic card without a real joke."
+ },
+ {
+  "name": "Knight of Lost Causes",
+  "source": "Mystery Booster 2",
+  "decision": "drop",
+  "reason": "Plays as a normal or commander-variant Magic card without a real joke."
+ },
+ {
+  "name": "Koma and Toski, Compleated",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Reads as an ordinary or design-experiment card, no joke in the rules."
+ },
+ {
+  "name": "Kozilek, Compleated",
+  "source": "Mystery Booster 2",
+  "decision": "drop",
+  "reason": "Plays as a normal or commander-variant Magic card without a real joke."
+ },
+ {
+  "name": "Kuroki, Thief of Talents",
+  "source": "Mystery Booster Commander Edition",
+  "decision": "drop",
+  "reason": "Plays as a normal or design-experiment card without a joke in the rules."
+ },
+ {
+  "name": "Kylem All-Star",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays as a normal or design-experiment card without a joke in the rules."
+ },
+ {
+  "name": "Lander Rizzi",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Reads as an ordinary or design-experiment card, no joke in the rules."
+ },
+ {
+  "name": "Lazier Goblin",
+  "source": "Mystery Booster Playtest Cards 2019",
+  "decision": "drop",
+  "reason": "Plays as a normal or commander-variant Magic card without a real joke."
+ },
+ {
+  "name": "Learned Learner",
+  "source": "Mystery Booster Playtest Cards 2019",
+  "decision": "drop",
+  "reason": "Plays like a normal or experimental card with no gag in the rules."
+ },
+ {
+  "name": "Leech Medic",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Reads as an ordinary or design-experiment card, no joke in the rules."
+ },
+ {
+  "name": "Lifening Elemental",
+  "source": "Mystery Booster 2",
+  "decision": "drop",
+  "reason": "Plays as a normal or commander-variant Magic card without a real joke."
+ },
+ {
+  "name": "Lightning Colt",
+  "source": "Mystery Booster Playtest Cards 2019",
+  "decision": "drop",
+  "reason": "Reads as an ordinary or design-experiment card, no joke in the rules."
+ },
+ {
+  "name": "Literal Delver of Secrets",
+  "source": "Unknown Event",
+  "decision": "keep",
+  "reason": "Literal Delver of Secrets: delve pun on the flip card."
+ },
+ {
+  "name": "Locus Cobra",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays like a normal or experimental card with no gag in the rules."
+ },
+ {
+  "name": "Lona, Tracker of the Known",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays as a normal or design-experiment card without a joke in the rules."
+ },
+ {
+  "name": "Loopy Lobster",
+  "source": "Mystery Booster Playtest Cards 2019",
+  "decision": "drop",
+  "reason": "Plays as a normal or design-experiment card without a joke in the rules."
+ },
+ {
+  "name": "Lord of Atlanta",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays as a normal or commander-variant Magic card without a real joke."
+ },
+ {
+  "name": "Lorthos, Tentacled Terror",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays as a normal or commander-variant Magic card without a real joke."
+ },
+ {
+  "name": "Louvaq, the Aberrant",
+  "source": "Mystery Booster Playtest Cards 2019",
+  "decision": "drop",
+  "reason": "Plays like a normal or experimental card with no gag in the rules."
+ },
+ {
+  "name": "Lutri, Pauper Otter",
+  "source": "Mystery Booster 2",
+  "decision": "drop",
+  "reason": "Plays as a normal or commander-variant Magic card without a real joke."
+ },
+ {
+  "name": "Lyna, Veil of Vengeance",
+  "source": "Mystery Booster Commander Edition",
+  "decision": "drop",
+  "reason": "Plays as a normal or design-experiment card without a joke in the rules."
+ },
+ {
+  "name": "M'Odo, the Gnarled Oracle",
+  "source": "2017 Heroes of the Realm",
+  "decision": "drop",
+  "reason": "Plays like a normal or experimental card with no gag in the rules."
+ },
+ {
+  "name": "Maeve, Wearer of Many Hats",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays like a normal or experimental card with no gag in the rules."
+ },
+ {
+  "name": "Magic Designer",
+  "source": "Unknown Event",
+  "decision": "keep",
+  "reason": "Digs for playtest cards; a playtest-culture gag."
+ },
+ {
+  "name": "MagicConsecrated Sphinx",
+  "source": "Unknown Event",
+  "decision": "keep",
+  "reason": "Parody of a convention with prize tickets and go to sleep modes."
+ },
+ {
+  "name": "Magus of the Chains",
+  "source": "Mystery Booster 2",
+  "decision": "drop",
+  "reason": "Plays as a normal or commander-variant Magic card without a real joke."
+ },
+ {
+  "name": "Mana Max, Afterburner",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays as a normal or design-experiment card without a joke in the rules."
+ },
+ {
+  "name": "Manakin and Millikin",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Reads as an ordinary or design-experiment card, no joke in the rules."
+ },
+ {
+  "name": "Margle, Cousin of Yargle",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Reads as an ordinary or design-experiment card, no joke in the rules."
+ },
+ {
+  "name": "Massimo, the Magician",
+  "source": "Mystery Booster Commander Edition",
+  "decision": "drop",
+  "reason": "Reads as an ordinary or design-experiment card, no joke in the rules."
+ },
+ {
+  "name": "Matoc, Lavamancer",
+  "source": "Mystery Booster Commander Edition",
+  "decision": "drop",
+  "reason": "Plays as a normal or commander-variant Magic card without a real joke."
+ },
+ {
+  "name": "Maular, the Next Evolution",
+  "source": "Mystery Booster Commander Edition",
+  "decision": "drop",
+  "reason": "Reads as an ordinary or design-experiment card, no joke in the rules."
+ },
+ {
+  "name": "Maître Tree",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays like a normal or experimental card with no gag in the rules."
+ },
+ {
+  "name": "Meatsqueak, Hoard Lord",
+  "source": "Mystery Booster Commander Edition",
+  "decision": "drop",
+  "reason": "Plays as a normal or commander-variant Magic card without a real joke."
+ },
+ {
+  "name": "Memnarchitect",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays like a normal or experimental card with no gag in the rules."
+ },
+ {
+  "name": "Merfolk Surveyor",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays as a normal or design-experiment card without a joke in the rules."
+ },
+ {
+  "name": "Metagamer",
+  "source": "Mystery Booster Playtest Cards 2019",
+  "decision": "keep",
+  "reason": "Makes the latest Mythic Championship winning decks cost more: Magic culture gag."
+ },
+ {
+  "name": "Mijo, the Bull",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays like a normal or experimental card with no gag in the rules."
+ },
+ {
+  "name": "Minnea, Planar Tourist",
+  "source": "Unknown Event",
+  "decision": "keep",
+  "reason": "Spells from a plane with joking proof rules and event flavor."
+ },
+ {
+  "name": "Miss Highwater",
+  "source": "Mystery Booster Commander Edition",
+  "decision": "drop",
+  "reason": "Reads as an ordinary or design-experiment card, no joke in the rules."
+ },
+ {
+  "name": "Mister Cheddar, Cheese Sliver",
+  "source": "Unknown Event",
+  "decision": "keep",
+  "reason": "Ratmanship pun keyword makes Rats and Slivers Rat Slivers."
+ },
+ {
+  "name": "Monet, Sensei of the Sewers",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays as a normal or design-experiment card without a joke in the rules."
+ },
+ {
+  "name": "Mothers Yamazaki",
+  "source": "Mystery Booster 2",
+  "decision": "drop",
+  "reason": "Reads as an ordinary or design-experiment card, no joke in the rules."
+ },
+ {
+  "name": "Mr. Wiggles, Helpful Butterfly",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays as a normal or design-experiment card without a joke in the rules."
+ },
+ {
+  "name": "Ms. Bumbleflower, No Longer Kind",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays like a normal or experimental card with no gag in the rules."
+ },
+ {
+  "name": "Muraganda Eldrazi",
+  "source": "Mystery Booster 2",
+  "decision": "drop",
+  "reason": "Reads as an ordinary or design-experiment card, no joke in the rules."
+ },
+ {
+  "name": "Must Be Knights",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays like a normal or experimental card with no gag in the rules."
+ },
+ {
+  "name": "Myntasha, Honored One",
+  "source": "2019 Heroes of the Realm",
+  "decision": "keep",
+  "reason": "Open a real sealed booster pack and use a booster pile."
+ },
+ {
+  "name": "Myojin of Night's Reach and Grim Betrayal",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays as a normal or design-experiment card without a joke in the rules."
+ },
+ {
+  "name": "Mysterious Hero",
+  "source": "Unknown Event",
+  "decision": "keep",
+  "reason": "Hidden second card in the sleeve; 'Don't tell anyone!'"
+ },
+ {
+  "name": "Mzed, Mercenary Leader",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Reads as an ordinary or design-experiment card, no joke in the rules."
+ },
+ {
+  "name": "Narod, the Beige Flower",
+  "source": "Mystery Booster 2",
+  "decision": "drop",
+  "reason": "Plays like a normal or experimental card with no gag in the rules."
+ },
+ {
+  "name": "Nephilim Epochal",
+  "source": "Mystery Booster Commander Edition",
+  "decision": "drop",
+  "reason": "Plays as a normal or design-experiment card without a joke in the rules."
+ },
+ {
+  "name": "New Master of Arms",
+  "source": "Mystery Booster 2",
+  "decision": "drop",
+  "reason": "Plays as a normal or design-experiment card without a joke in the rules."
+ },
+ {
+  "name": "Nightmare Moon // Princess Luna",
+  "source": "Ponies: The Galloping",
+  "decision": "keep",
+  "reason": "Pony parody: anypony may pay to become your friend, gifts appreciated, moon-art cards from outside the game."
+ },
+ {
+  "name": "Niko, Spark of Victory",
+  "source": "Prismatic Pride",
+  "decision": "drop",
+  "reason": "Plays as a normal or commander-variant Magic card without a real joke."
+ },
+ {
+  "name": "Nim Mongoose",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays as a normal or commander-variant Magic card without a real joke."
+ },
+ {
+  "name": "Nira, Hellkite Duelist",
+  "source": "2016 Heroes of the Realm",
+  "decision": "drop",
+  "reason": "Reads as an ordinary or design-experiment card, no joke in the rules."
+ },
+ {
+  "name": "Nivea, Beloved Battlemage",
+  "source": "Mystery Booster Commander Edition",
+  "decision": "drop",
+  "reason": "Plays as a normal or commander-variant Magic card without a real joke."
+ },
+ {
+  "name": "No-Regrets Egret",
+  "source": "Mystery Booster 2",
+  "decision": "drop",
+  "reason": "Plays as a normal or design-experiment card without a joke in the rules."
+ },
+ {
+  "name": "Noble Ox",
+  "source": "Mystery Booster 2",
+  "decision": "drop",
+  "reason": "Plays like a normal or experimental card with no gag in the rules."
+ },
+ {
+  "name": "Norin and Feldon",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays as a normal or commander-variant Magic card without a real joke."
+ },
+ {
+  "name": "Noyd, Keeper of the Void",
+  "source": "Unknown Event",
+  "decision": "keep",
+  "reason": "Starts a real 30-minute timer, then Noyd delivers himself to exile."
+ },
+ {
+  "name": "Oddric, Lunar Marquis",
+  "source": "Mystery Booster 2",
+  "decision": "keep",
+  "reason": "Gag list of obscure keywords it grants, played as a joke on Odric."
+ },
+ {
+  "name": "Oilskelion",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays like a normal or experimental card with no gag in the rules."
+ },
+ {
+  "name": "Olag and Miau, New Friends",
+  "source": "Mystery Booster Commander Edition",
+  "decision": "drop",
+  "reason": "Reads as an ordinary or design-experiment card, no joke in the rules."
+ },
+ {
+  "name": "Old Way Phyrexian",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays like a normal or experimental card with no gag in the rules."
+ },
+ {
+  "name": "Olinda the Oblivious",
+  "source": "Mystery Booster Commander Edition",
+  "decision": "keep",
+  "reason": "Skunk gives creatures odor counters that keep smelling after it leaves."
+ },
+ {
+  "name": "Omnipresent Impostor",
+  "source": "Mystery Booster 2",
+  "decision": "drop",
+  "reason": "Plays like a normal or experimental card with no gag in the rules."
+ },
+ {
+  "name": "Oozeavite",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Reads as an ordinary or design-experiment card, no joke in the rules."
+ },
+ {
+  "name": "Optimus Prime, Inspiring Leader",
+  "source": "2018 Heroes of the Realm",
+  "decision": "drop",
+  "reason": "Reads as an ordinary or design-experiment card, no joke in the rules."
+ },
+ {
+  "name": "Oracle of the Alpha",
+  "source": "Mystery Booster 2",
+  "decision": "drop",
+  "reason": "Plays as a normal or design-experiment card without a joke in the rules."
+ },
+ {
+  "name": "Ormacar, Relic Wraith",
+  "source": "2023 Heroes of the Realm",
+  "decision": "drop",
+  "reason": "Reads as an ordinary or design-experiment card, no joke in the rules."
+ },
+ {
+  "name": "Panglacial Shinobi",
+  "source": "Mystery Booster 2",
+  "decision": "drop",
+  "reason": "Plays as a normal or design-experiment card without a joke in the rules."
+ },
+ {
+  "name": "Patient Turtle",
+  "source": "Mystery Booster Playtest Cards 2019",
+  "decision": "drop",
+  "reason": "Plays as a normal or commander-variant Magic card without a real joke."
+ },
+ {
+  "name": "Pearl Collector",
+  "source": "Mystery Booster Commander Edition",
+  "decision": "drop",
+  "reason": "Plays like a normal or experimental card with no gag in the rules."
+ },
+ {
+  "name": "Phila, Unsealed",
+  "source": "Unknown Event",
+  "decision": "keep",
+  "reason": "Rules depend on the real-world result of an event."
+ },
+ {
+  "name": "Phyrexian Adapter",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Reads as an ordinary or design-experiment card, no joke in the rules."
+ },
+ {
+  "name": "Phyrexian Broodstar",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays like a normal or experimental card with no gag in the rules."
+ },
+ {
+  "name": "Phyrexian Chimney Imp",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays as a normal or commander-variant Magic card without a real joke."
+ },
+ {
+  "name": "Phyrexian Cytoshaper",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays as a normal or design-experiment card without a joke in the rules."
+ },
+ {
+  "name": "Phyrexian Esthetician",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays like a normal or experimental card with no gag in the rules."
+ },
+ {
+  "name": "Phyrexian Ornithopter",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays like a normal or experimental card with no gag in the rules."
+ },
+ {
+  "name": "Phyrexian Seedling",
+  "source": "Mystery Booster 2",
+  "decision": "drop",
+  "reason": "Reads as an ordinary or design-experiment card, no joke in the rules."
+ },
+ {
+  "name": "Pinchy McStingbutt",
+  "source": "Mystery Booster 2",
+  "decision": "drop",
+  "reason": "Plays like a normal or experimental card with no gag in the rules."
+ },
+ {
+  "name": "Pinkie Pie",
+  "source": "Secret Lair Drop",
+  "decision": "keep",
+  "reason": "Treasure whenever the physical art has a smile."
+ },
+ {
+  "name": "Pirk, Heroic Captain",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays as a normal or design-experiment card without a joke in the rules."
+ },
+ {
+  "name": "Plain Walker",
+  "source": "Mystery Booster 2",
+  "decision": "keep",
+  "reason": "Planeswalkerwalk pun; planeswalks you in real Planechase."
+ },
+ {
+  "name": "Plane-Merge Elf",
+  "source": "Mystery Booster Playtest Cards 2019",
+  "decision": "drop",
+  "reason": "Plays as a normal or commander-variant Magic card without a real joke."
+ },
+ {
+  "name": "Platinum Persecutor",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays as a normal or commander-variant Magic card without a real joke."
+ },
+ {
+  "name": "Pokey, the Scallywagg",
+  "source": "Mystery Booster 2",
+  "decision": "keep",
+  "reason": "Swaps coin flips and d20 rolls for each other as a dice gag."
+ },
+ {
+  "name": "Polis the Planeshifter",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays as a normal or commander-variant Magic card without a real joke."
+ },
+ {
+  "name": "Power Level Analyzer",
+  "source": "Unknown Event",
+  "decision": "keep",
+  "reason": "Players secretly pick a number 1 to 10 and reveal, gag about power level."
+ },
+ {
+  "name": "Praetorhoof Behemoth",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays as a normal or commander-variant Magic card without a real joke."
+ },
+ {
+  "name": "Princess Snowfall",
+  "source": "Unknown Event",
+  "decision": "keep",
+  "reason": "Snow White parody that copies Seven Dwarves."
+ },
+ {
+  "name": "Princess Twilight Sparkle",
+  "source": "Ponies: The Galloping",
+  "decision": "keep",
+  "reason": "Everypony wins the game with the five ponies."
+ },
+ {
+  "name": "Priority Avenger",
+  "source": "Mystery Booster Playtest Cards 2019",
+  "decision": "drop",
+  "reason": "Plays like a normal or experimental card with no gag in the rules."
+ },
+ {
+  "name": "Puresteel Angel",
+  "source": "Mystery Booster Playtest Cards 2019",
+  "decision": "drop",
+  "reason": "Plays as a normal or design-experiment card without a joke in the rules."
+ },
+ {
+  "name": "Quest Compleated Beast",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays as a normal or commander-variant Magic card without a real joke."
+ },
+ {
+  "name": "Questing Cosplayer",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Reads as an ordinary or design-experiment card, no joke in the rules."
+ },
+ {
+  "name": "Queue of Beetles",
+  "source": "Mystery Booster Playtest Cards 2019",
+  "decision": "keep",
+  "reason": "Queue pun: the stack becomes first in, first out."
+ },
+ {
+  "name": "Raccoon",
+  "source": "Unknown Event",
+  "decision": "keep",
+  "reason": "Forage has no benefit but the little guy appreciates it."
+ },
+ {
+  "name": "Rafi, Retro Racer",
+  "source": "Unknown Event",
+  "decision": "keep",
+  "reason": "Brings back mana burn and combat damage on the stack; 'ask somebody over 30'."
+ },
+ {
+  "name": "Rainbow Dash",
+  "source": "Secret Lair Drop",
+  "decision": "keep",
+  "reason": "You track a real percentage of coolness."
+ },
+ {
+  "name": "Rankle, Master of Pranksters",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Reads as an ordinary or design-experiment card, no joke in the rules."
+ },
+ {
+  "name": "Rarity",
+  "source": "Ponies: The Galloping",
+  "decision": "keep",
+  "reason": "Reveal a real My Little Pony toy you own."
+ },
+ {
+  "name": "Ratatwotwo",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays like a normal or experimental card with no gag in the rules."
+ },
+ {
+  "name": "Really Charming Prince",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Reads as an ordinary or design-experiment card, no joke in the rules."
+ },
+ {
+  "name": "Recycla-bird",
+  "source": "Mystery Booster Playtest Cards 2019",
+  "decision": "drop",
+  "reason": "Plays like a normal or experimental card with no gag in the rules."
+ },
+ {
+  "name": "Red Herring",
+  "source": "Mystery Booster Playtest Cards 2019",
+  "decision": "drop",
+  "reason": "Plays like a normal or experimental card with no gag in the rules."
+ },
+ {
+  "name": "Red Priest of Yawgmoth",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Reads as an ordinary or design-experiment card, no joke in the rules."
+ },
+ {
+  "name": "Red and Black Legac",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays like a normal or experimental card with no gag in the rules."
+ },
+ {
+  "name": "Retto, Family Racer",
+  "source": "Unknown Event",
+  "decision": "keep",
+  "reason": "Secretly write a family list and say a catchphrase aloud."
+ },
+ {
+  "name": "Reverse Ninja",
+  "source": "Unknown Event",
+  "decision": "keep",
+  "reason": "Ustujnin is ninjutsu reversed, a wordplay mechanic."
+ },
+ {
+  "name": "Rideable Mantis",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays as a normal or commander-variant Magic card without a real joke."
+ },
+ {
+  "name": "Rikala, Homarid King",
+  "source": "Mystery Booster Commander Edition",
+  "decision": "drop",
+  "reason": "Plays like a normal or experimental card with no gag in the rules."
+ },
+ {
+  "name": "Riku and Riku",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays as a normal or design-experiment card without a joke in the rules."
+ },
+ {
+  "name": "Rin and Seri, Inseparabler",
+  "source": "Mystery Booster 2",
+  "decision": "keep",
+  "reason": "Cats are Dogs and Dogs are Cats, an absurd swap."
+ },
+ {
+  "name": "Rinta, Cousin of Sitka",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays as a normal or commander-variant Magic card without a real joke."
+ },
+ {
+  "name": "Riven Turnbull and Princess Lucrezia",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays like a normal or experimental card with no gag in the rules."
+ },
+ {
+  "name": "Robby, Another Dwarf",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays as a normal or commander-variant Magic card without a real joke."
+ },
+ {
+  "name": "Robot Chicken",
+  "source": "Celebration Cards",
+  "decision": "drop",
+  "reason": "Plays like a normal or experimental card with no gag in the rules."
+ },
+ {
+  "name": "Rocco, Snack Supplier",
+  "source": "Prismatic Pride",
+  "decision": "drop",
+  "reason": "Plays like a normal or experimental card with no gag in the rules."
+ },
+ {
+  "name": "Rosewater's Nemesis",
+  "source": "Unknown Event",
+  "decision": "keep",
+  "reason": "Poke at Mark Rosewater: protection from Phyrexians and poison tolerance."
+ },
+ {
+  "name": "Ruby Collector",
+  "source": "Mystery Booster Commander Edition",
+  "decision": "drop",
+  "reason": "Reads as an ordinary or design-experiment card, no joke in the rules."
+ },
+ {
+  "name": "Ruff, Underdog Champ",
+  "source": "Mystery Booster Playtest Cards 2019",
+  "decision": "keep",
+  "reason": "Rules text jokes 'We'll errata this to be true' and checks losing a real match."
+ },
+ {
+  "name": "Runed Terror",
+  "source": "Mystery Booster 2",
+  "decision": "drop",
+  "reason": "Plays like a normal or experimental card with no gag in the rules."
+ },
+ {
+  "name": "Rusko, Clockmaker",
+  "source": "Mystery Booster 2",
+  "decision": "drop",
+  "reason": "Reads as an ordinary or design-experiment card, no joke in the rules."
+ },
+ {
+  "name": "Sagrada Familiar",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays as a normal or design-experiment card without a joke in the rules."
+ },
+ {
+  "name": "Sahir, Visitor in Darkness",
+  "source": "Mystery Booster Commander Edition",
+  "decision": "drop",
+  "reason": "Reads as an ordinary or design-experiment card, no joke in the rules."
+ },
+ {
+  "name": "Sapphire Collector",
+  "source": "Mystery Booster Commander Edition",
+  "decision": "drop",
+  "reason": "Reads as an ordinary or design-experiment card, no joke in the rules."
+ },
+ {
+  "name": "Sash and Waistcoat, Unmen",
+  "source": "Mystery Booster Commander Edition",
+  "decision": "drop",
+  "reason": "Plays as a normal or commander-variant Magic card without a real joke."
+ },
+ {
+  "name": "Sawtooth Avenger",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays as a normal or design-experiment card without a joke in the rules."
+ },
+ {
+  "name": "Search Elemental",
+  "source": "Mystery Booster 2",
+  "decision": "keep",
+  "reason": "Scryfall pun: scry triggers off searching your library."
+ },
+ {
+  "name": "Seasoned Weaponsmith",
+  "source": "Mystery Booster Playtest Cards 2019",
+  "decision": "drop",
+  "reason": "Plays as a normal or design-experiment card without a joke in the rules."
+ },
+ {
+  "name": "Seer of the Bright Side",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays as a normal or commander-variant Magic card without a real joke."
+ },
+ {
+  "name": "Segante, Doing Crimes",
+  "source": "Prismatic Pride",
+  "decision": "drop",
+  "reason": "Plays as a normal or commander-variant Magic card without a real joke."
+ },
+ {
+  "name": "Selenia, the Cursed Heart",
+  "source": "Mystery Booster Commander Edition",
+  "decision": "drop",
+  "reason": "Plays as a normal or commander-variant Magic card without a real joke."
+ },
+ {
+  "name": "Seluma, Light of Aysen",
+  "source": "Mystery Booster Commander Edition",
+  "decision": "drop",
+  "reason": "Plays as a normal or design-experiment card without a joke in the rules."
+ },
+ {
+  "name": "Shahrazad and Sindbad",
+  "source": "Unknown Event",
+  "decision": "keep",
+  "reason": "Starts a Magic subgame inside the game."
+ },
+ {
+  "name": "Shedding Snake",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays as a normal or design-experiment card without a joke in the rules."
+ },
+ {
+  "name": "Shen, Wish Granter",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Reads as an ordinary or design-experiment card, no joke in the rules."
+ },
+ {
+  "name": "Shroomsday, Feast Spoiler",
+  "source": "Unknown Event",
+  "decision": "keep",
+  "reason": "Food that spoils; they can still eat it before it goes bad."
+ },
+ {
+  "name": "Siege Elemental",
+  "source": "Mystery Booster Playtest Cards 2019",
+  "decision": "drop",
+  "reason": "Plays as a normal or commander-variant Magic card without a real joke."
+ },
+ {
+  "name": "Sigardian Evangel",
+  "source": "Mystery Booster 2",
+  "decision": "drop",
+  "reason": "Reads as an ordinary or design-experiment card, no joke in the rules."
+ },
+ {
+  "name": "Simic, Value Engine",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays as a normal or commander-variant Magic card without a real joke."
+ },
+ {
+  "name": "Sliv-Mizzet, Hivemind",
+  "source": "Mystery Booster Playtest Cards 2019",
+  "decision": "drop",
+  "reason": "Reads as an ordinary or design-experiment card, no joke in the rules."
+ },
+ {
+  "name": "Slivdrazi Monstrosity",
+  "source": "Mystery Booster Playtest Cards 2019",
+  "decision": "drop",
+  "reason": "Plays like a normal or experimental card with no gag in the rules."
+ },
+ {
+  "name": "Sliver of Hope",
+  "source": "Mystery Booster 2",
+  "decision": "keep",
+  "reason": "Hope pun: Slivers have the keyword hope."
+ },
+ {
+  "name": "Slobad, Actually Just Fine",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Reads as an ordinary or design-experiment card, no joke in the rules."
+ },
+ {
+  "name": "Snapsail Rider",
+  "source": "Unknown Event",
+  "decision": "keep",
+  "reason": "Match worth 6 points; reminder text suggests conceding."
+ },
+ {
+  "name": "Sojourner's Enforcermite",
+  "source": "Unknown Event",
+  "decision": "keep",
+  "reason": "Affinity for Affinity with affinitycycling pun."
+ },
+ {
+  "name": "Sol, Advocate Eternal",
+  "source": "2018 Heroes of the Realm",
+  "decision": "drop",
+  "reason": "Plays like a normal or experimental card with no gag in the rules."
+ },
+ {
+  "name": "Soul Drainer",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Reads as an ordinary or design-experiment card, no joke in the rules."
+ },
+ {
+  "name": "Soul of Mirrodin",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays as a normal or design-experiment card without a joke in the rules."
+ },
+ {
+  "name": "Spare Changeling",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays as a normal or design-experiment card without a joke in the rules."
+ },
+ {
+  "name": "Spuzzem Strategist",
+  "source": "Mystery Booster 2",
+  "decision": "drop",
+  "reason": "Reads as an ordinary or design-experiment card, no joke in the rules."
+ },
+ {
+  "name": "Squidnapper",
+  "source": "Mystery Booster Playtest Cards 2019",
+  "decision": "drop",
+  "reason": "Plays like a normal or experimental card with no gag in the rules."
+ },
+ {
+  "name": "Starting Town NPC",
+  "source": "Mystery Booster 2",
+  "decision": "keep",
+  "reason": "Parody of an RPG starting-town NPC; every creature gets a Fetch Herbs side quest."
+ },
+ {
+  "name": "Stika, Playtestress",
+  "source": "Unknown Event",
+  "decision": "keep",
+  "reason": "Rewards casting playtest cards, a playtest-card gag."
+ },
+ {
+  "name": "Stocking Tiger",
+  "source": "Happy Holidays",
+  "decision": "keep",
+  "reason": "Enters with a real sealed booster pack under it."
+ },
+ {
+  "name": "Stone Drake",
+  "source": "Mystery Booster 2",
+  "decision": "drop",
+  "reason": "Plays as a normal or design-experiment card without a joke in the rules."
+ },
+ {
+  "name": "Stormscale Wurm",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays as a normal or design-experiment card without a joke in the rules."
+ },
+ {
+  "name": "Strixhaven Film Student // Cut",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Reads as an ordinary or design-experiment card, no joke in the rules."
+ },
+ {
+  "name": "Subgoyf",
+  "source": "Mystery Booster 2",
+  "decision": "keep",
+  "reason": "Subtypes joke counting Jace, Urza's and 'absolutely not limited to'."
+ },
+ {
+  "name": "Sue, Everlasting Dinosaur",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays like a normal or experimental card with no gag in the rules."
+ },
+ {
+  "name": "Swarm of Locus",
+  "source": "Mystery Booster Playtest Cards 2019",
+  "decision": "drop",
+  "reason": "Reads as an ordinary or design-experiment card, no joke in the rules."
+ },
+ {
+  "name": "Syr Konrad's Squire",
+  "source": "Unknown Event",
+  "decision": "keep",
+  "reason": "Absurdly long list of zone changes that each ping for 1 as a gag."
+ },
+ {
+  "name": "Syx, Robot Overlord",
+  "source": "Unknown Event",
+  "decision": "keep",
+  "reason": "Secretly write down card names on paper and guess."
+ },
+ {
+  "name": "Tarelily, Lovestruck Archer",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays as a normal or commander-variant Magic card without a real joke."
+ },
+ {
+  "name": "Tarkiran Towelsbane",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays as a normal or design-experiment card without a joke in the rules."
+ },
+ {
+  "name": "Tax Keeper",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Reads as an ordinary or design-experiment card, no joke in the rules."
+ },
+ {
+  "name": "Tax Taker",
+  "source": "Mystery Booster 2",
+  "decision": "drop",
+  "reason": "Plays like a normal or experimental card with no gag in the rules."
+ },
+ {
+  "name": "Team Mage",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Reads as an ordinary or design-experiment card, no joke in the rules."
+ },
+ {
+  "name": "Teferi, Druid of Argoth",
+  "source": "Mystery Booster 2",
+  "decision": "drop",
+  "reason": "Plays like a normal or experimental card with no gag in the rules."
+ },
+ {
+  "name": "Tenacious Pup",
+  "source": "Mystery Booster 2",
+  "decision": "drop",
+  "reason": "Plays like a normal or experimental card with no gag in the rules."
+ },
+ {
+  "name": "Terry Pin, Turboturtle",
+  "source": "Mystery Booster 2",
+  "decision": "drop",
+  "reason": "Reads as an ordinary or design-experiment card, no joke in the rules."
+ },
+ {
+  "name": "That Which Was Compleated",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays as a normal or design-experiment card without a joke in the rules."
+ },
+ {
+  "name": "The Actualizer",
+  "source": "Unknown Event",
+  "decision": "keep",
+  "reason": "You read card details aloud and lie about one; opponents guess."
+ },
+ {
+  "name": "The Alien Spellslayer",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays like a normal or experimental card with no gag in the rules."
+ },
+ {
+  "name": "The Ancient Dingus",
+  "source": "Unknown Event",
+  "decision": "keep",
+  "reason": "Puts random unsleeved cards from outside the game into your hand."
+ },
+ {
+  "name": "The Ash Lizard",
+  "source": "Unknown Event",
+  "decision": "keep",
+  "reason": "Ash pun in card names; you have to look these cards up."
+ },
+ {
+  "name": "The Asker of More Mana",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays like a normal or experimental card with no gag in the rules."
+ },
+ {
+  "name": "The Bear Force Pilot",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays as a normal or commander-variant Magic card without a real joke."
+ },
+ {
+  "name": "The Bear Force Pilot Runner",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays as a normal or design-experiment card without a joke in the rules."
+ },
+ {
+  "name": "The Bearded Teakeeper",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays as a normal or commander-variant Magic card without a real joke."
+ },
+ {
+  "name": "The Beleaguered Boxer",
+  "source": "Unknown Event",
+  "decision": "keep",
+  "reason": "Opens a real booster pack and permanently changes your deck."
+ },
+ {
+  "name": "The Bird Champion",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Reads as an ordinary or design-experiment card, no joke in the rules."
+ },
+ {
+  "name": "The Bird Pool",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays as a normal or design-experiment card without a joke in the rules."
+ },
+ {
+  "name": "The Brewing Chef",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Reads as an ordinary or design-experiment card, no joke in the rules."
+ },
+ {
+  "name": "The Bringer of the Red Beard",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays as a normal or design-experiment card without a joke in the rules."
+ },
+ {
+  "name": "The Bus Runner",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Reads as an ordinary or design-experiment card, no joke in the rules."
+ },
+ {
+  "name": "The Caffeinated Runner",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays like a normal or experimental card with no gag in the rules."
+ },
+ {
+  "name": "The Chaos Keeper",
+  "source": "Unknown Event",
+  "decision": "keep",
+  "reason": "Enters with a real sealed booster pack under it."
+ },
+ {
+  "name": "The Charitable Drafter",
+  "source": "Unknown Event",
+  "decision": "keep",
+  "reason": "Opens a real booster and has everyone draft it, keeping cards if feeling generous."
+ },
+ {
+  "name": "The Charitable Kids",
+  "source": "Unknown Event",
+  "decision": "keep",
+  "reason": "Gifts real cards from outside the game; reminder text is a joke."
+ },
+ {
+  "name": "The Cinematic Phoenix",
+  "source": "2019 Heroes of the Realm",
+  "decision": "drop",
+  "reason": "Plays like a normal or experimental card with no gag in the rules."
+ },
+ {
+  "name": "The Clever Magician",
+  "source": "Unknown Event",
+  "decision": "keep",
+  "reason": "Rule Zero: players propose and vote on a new house rule."
+ },
+ {
+  "name": "The Cobra King",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays like a normal or experimental card with no gag in the rules."
+ },
+ {
+  "name": "The Collector",
+  "source": "Unknown Event",
+  "decision": "keep",
+  "reason": "Works on real signed cards and compares artists' name lengths."
+ },
+ {
+  "name": "The Colossal Dreadmaw",
+  "source": "Unknown Event",
+  "decision": "keep",
+  "reason": "Lets you cast any creature as a Colossal Dreadmaw."
+ },
+ {
+  "name": "The Commander Recommender",
+  "source": "Unknown Event",
+  "decision": "keep",
+  "reason": "Minigame guessing a commander from your real deck."
+ },
+ {
+  "name": "The Companion of the Wilds",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays as a normal or design-experiment card without a joke in the rules."
+ },
+ {
+  "name": "The Convention Enthusiast",
+  "source": "Unknown Event",
+  "decision": "keep",
+  "reason": "Play cards from any game; create any resource."
+ },
+ {
+  "name": "The Convincing General",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Reads as an ordinary or design-experiment card, no joke in the rules."
+ },
+ {
+  "name": "The Cookout Creator",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays as a normal or commander-variant Magic card without a real joke."
+ },
+ {
+  "name": "The Cosplayzer",
+  "source": "Unknown Event",
+  "decision": "keep",
+  "reason": "Name must start with Z; stylish cosplay joke about the legend rule."
+ },
+ {
+  "name": "The Countering Runner",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays as a normal or design-experiment card without a joke in the rules."
+ },
+ {
+  "name": "The Countess of Counterspells",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays as a normal or commander-variant Magic card without a real joke."
+ },
+ {
+  "name": "The Covert Blue Mage",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Reads as an ordinary or design-experiment card, no joke in the rules."
+ },
+ {
+  "name": "The Crab Queen",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays as a normal or design-experiment card without a joke in the rules."
+ },
+ {
+  "name": "The Crafter",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays as a normal or design-experiment card without a joke in the rules."
+ },
+ {
+  "name": "The Crimson Avenger",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays as a normal or design-experiment card without a joke in the rules."
+ },
+ {
+  "name": "The Curve Keeper",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays as a normal or commander-variant Magic card without a real joke."
+ },
+ {
+  "name": "The Dilu Horse",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays as a normal or commander-variant Magic card without a real joke."
+ },
+ {
+  "name": "The Disciple of Nissa",
+  "source": "Unknown Event",
+  "decision": "keep",
+  "reason": "Random Nissa copies, with a suggestion to roll a D20."
+ },
+ {
+  "name": "The Disciple of Vess",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays like a normal or experimental card with no gag in the rules."
+ },
+ {
+  "name": "The Dogronmaster",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Reads as an ordinary or design-experiment card, no joke in the rules."
+ },
+ {
+  "name": "The Duke of Midrange",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays like a normal or experimental card with no gag in the rules."
+ },
+ {
+  "name": "The Egotistical Velociraptor",
+  "source": "Unknown Event",
+  "decision": "keep",
+  "reason": "Asks another player to take over your game with witty banter."
+ },
+ {
+  "name": "The Everforger",
+  "source": "Mystery Booster Commander Edition",
+  "decision": "drop",
+  "reason": "Plays as a normal or design-experiment card without a joke in the rules."
+ },
+ {
+  "name": "The Fact Checker",
+  "source": "Unknown Event",
+  "decision": "keep",
+  "reason": "Players guess and quiz each other on the top card out loud."
+ },
+ {
+  "name": "The Faction Dragon",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays as a normal or commander-variant Magic card without a real joke."
+ },
+ {
+  "name": "The Fearsome Flock",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Reads as an ordinary or design-experiment card, no joke in the rules."
+ },
+ {
+  "name": "The Fifth Alias",
+  "source": "Unknown Event",
+  "decision": "keep",
+  "reason": "Secret list of five cards and exclaiming a card's name aloud."
+ },
+ {
+  "name": "The Fish Brewer",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Reads as an ordinary or design-experiment card, no joke in the rules."
+ },
+ {
+  "name": "The Flavormancer",
+  "source": "Unknown Event",
+  "decision": "keep",
+  "reason": "Gives creature types by flavor, 'Yes, planeswalkers get creature types this way. Don't worry about it.'"
+ },
+ {
+  "name": "The Game-Changing Host",
+  "source": "Unknown Event",
+  "decision": "keep",
+  "reason": "Retroactive 'he's been here the whole time' and a random game changer picked from a real list."
+ },
+ {
+  "name": "The Generational Historian",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays like a normal or experimental card with no gag in the rules."
+ },
+ {
+  "name": "The Goblin Mastermind",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays as a normal or commander-variant Magic card without a real joke."
+ },
+ {
+  "name": "The Good Gamers",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays as a normal or commander-variant Magic card without a real joke."
+ },
+ {
+  "name": "The Good Time Sleuth",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays as a normal or design-experiment card without a joke in the rules."
+ },
+ {
+  "name": "The Great Juggernaut",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays as a normal or commander-variant Magic card without a real joke."
+ },
+ {
+  "name": "The Gunky Runner",
+  "source": "Unknown Event",
+  "decision": "keep",
+  "reason": "Shuffles real Gunk cards into opponent libraries; Ew-minance pun."
+ },
+ {
+  "name": "The Herald of Numot",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Reads as an ordinary or design-experiment card, no joke in the rules."
+ },
+ {
+  "name": "The Highland Runner",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays as a normal or commander-variant Magic card without a real joke."
+ },
+ {
+  "name": "The Horizon Seeker",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays as a normal or design-experiment card without a joke in the rules."
+ },
+ {
+  "name": "The Ice Dancer",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays as a normal or commander-variant Magic card without a real joke."
+ },
+ {
+  "name": "The Inspector Inspector",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays as a normal or commander-variant Magic card without a real joke."
+ },
+ {
+  "name": "The Joiner of Cats",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays as a normal or commander-variant Magic card without a real joke."
+ },
+ {
+  "name": "The Judge of Height",
+  "source": "Unknown Event",
+  "decision": "keep",
+  "reason": "Creature height equals toughness plus mana value; absurd height comparison."
+ },
+ {
+  "name": "The Juzam Master",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays as a normal or commander-variant Magic card without a real joke."
+ },
+ {
+  "name": "The Kami Knight",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays like a normal or experimental card with no gag in the rules."
+ },
+ {
+  "name": "The Karfell Rocker",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays as a normal or design-experiment card without a joke in the rules."
+ },
+ {
+  "name": "The Karst, Enchanted",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays as a normal or design-experiment card without a joke in the rules."
+ },
+ {
+  "name": "The Keeper of Dark Pacts",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays as a normal or design-experiment card without a joke in the rules."
+ },
+ {
+  "name": "The Keeper of Favorite Cards",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays like a normal or experimental card with no gag in the rules."
+ },
+ {
+  "name": "The Keeper of Four Scythes",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays as a normal or commander-variant Magic card without a real joke."
+ },
+ {
+  "name": "The Keeper of Kaldra",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays as a normal or design-experiment card without a joke in the rules."
+ },
+ {
+  "name": "The Keeper of the Yellow Hat",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Reads as an ordinary or design-experiment card, no joke in the rules."
+ },
+ {
+  "name": "The King of Grixis",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays like a normal or experimental card with no gag in the rules."
+ },
+ {
+  "name": "The Kinnan Hirer",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Reads as an ordinary or design-experiment card, no joke in the rules."
+ },
+ {
+  "name": "The Knight of Commentary",
+  "source": "Unknown Event",
+  "decision": "keep",
+  "reason": "Lets you ask friends and phone contacts for advice mid-game."
+ },
+ {
+  "name": "The Knight of Land Drops",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays like a normal or experimental card with no gag in the rules."
+ },
+ {
+  "name": "The Knight of Weeks",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays like a normal or experimental card with no gag in the rules."
+ },
+ {
+  "name": "The Local Guides",
+  "source": "Unknown Event",
+  "decision": "keep",
+  "reason": "Triggers on the first letter of the city you are physically in."
+ },
+ {
+  "name": "The Lorwyn Lizard",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays as a normal or design-experiment card without a joke in the rules."
+ },
+ {
+  "name": "The Madcap Jester",
+  "source": "Mystery Booster Commander Edition",
+  "decision": "drop",
+  "reason": "Plays as a normal or design-experiment card without a joke in the rules."
+ },
+ {
+  "name": "The Magic Bandit",
+  "source": "Unknown Event",
+  "decision": "keep",
+  "reason": "Bandit steals cards you don't own and copies them."
+ },
+ {
+  "name": "The Majestic Duo",
+  "source": "Unknown Event",
+  "decision": "keep",
+  "reason": "Offer them a high-five and earnestly say good luck."
+ },
+ {
+  "name": "The Marvelous Scientist",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays as a normal or design-experiment card without a joke in the rules."
+ },
+ {
+  "name": "The Massive Zatcatl",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays as a normal or design-experiment card without a joke in the rules."
+ },
+ {
+  "name": "The Master of Cuisine",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays as a normal or design-experiment card without a joke in the rules."
+ },
+ {
+  "name": "The Meld Hound",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Reads as an ordinary or design-experiment card, no joke in the rules."
+ },
+ {
+  "name": "The Milling Runner",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays like a normal or experimental card with no gag in the rules."
+ },
+ {
+  "name": "The Miniaturizer",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays as a normal or design-experiment card without a joke in the rules."
+ },
+ {
+  "name": "The Misty Stepper",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays as a normal or design-experiment card without a joke in the rules."
+ },
+ {
+  "name": "The Mox Painter",
+  "source": "Unknown Event",
+  "decision": "keep",
+  "reason": "Copies a random Mox, suggests rolling a d10."
+ },
+ {
+  "name": "The Muckslinger Gang",
+  "source": "Mystery Booster Commander Edition",
+  "decision": "drop",
+  "reason": "Plays like a normal or experimental card with no gag in the rules."
+ },
+ {
+  "name": "The Multifaceted Phyrexian",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays as a normal or design-experiment card without a joke in the rules."
+ },
+ {
+  "name": "The Multiplayer Nitpickers",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays like a normal or experimental card with no gag in the rules."
+ },
+ {
+  "name": "The Mystery Booster",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays as a normal or design-experiment card without a joke in the rules."
+ },
+ {
+  "name": "The No Mana Bard",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays as a normal or design-experiment card without a joke in the rules."
+ },
+ {
+  "name": "The Octopus Official",
+  "source": "Unknown Event",
+  "decision": "keep",
+  "reason": "Runs a tournament bracket of cards, octopus oracle parody."
+ },
+ {
+  "name": "The Paradise Bird",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays as a normal or commander-variant Magic card without a real joke."
+ },
+ {
+  "name": "The Playful Winners",
+  "source": "Unknown Event",
+  "decision": "keep",
+  "reason": "You put a tally mark on the physical card each time you win a game (reviewer override).",
+  "overridden": true
+ },
+ {
+  "name": "The Pleasant Taxer",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Reads as an ordinary or design-experiment card, no joke in the rules."
+ },
+ {
+  "name": "The Policy Maker",
+  "source": "Unknown Event",
+  "decision": "keep",
+  "reason": "Asks a player outside the game to propose a new rule, then everyone votes."
+ },
+ {
+  "name": "The Powerful Dragon",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Reads as an ordinary or design-experiment card, no joke in the rules."
+ },
+ {
+  "name": "The Queen of Wolves",
+  "source": "Unknown Event",
+  "decision": "keep",
+  "reason": "Copies a random Wolf card, with a note to use a search engine's random-card button."
+ },
+ {
+  "name": "The Radioactive Gravymaker",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays like a normal or experimental card with no gag in the rules."
+ },
+ {
+  "name": "The Rebellious Intelligence",
+  "source": "Unknown Event",
+  "decision": "keep",
+  "reason": "Pulls a random card from outside the game; asks you to pick a random Magic card in real life."
+ },
+ {
+  "name": "The Rhystic Friends",
+  "source": "Unknown Event",
+  "decision": "keep",
+  "reason": "Parenthetical 'C'mon, you know what it does' winks at Rhystic Study culture."
+ },
+ {
+  "name": "The Rhystic Storyteller",
+  "source": "Unknown Event",
+  "decision": "keep",
+  "reason": "Counts words of flavor text and bans sleeves."
+ },
+ {
+  "name": "The River Warlock",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays as a normal or commander-variant Magic card without a real joke."
+ },
+ {
+  "name": "The Roaming Guild Pack",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Reads as an ordinary or design-experiment card, no joke in the rules."
+ },
+ {
+  "name": "The Roaring Toeclaws",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays as a normal or design-experiment card without a joke in the rules."
+ },
+ {
+  "name": "The Sabertooth Wizard",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays as a normal or design-experiment card without a joke in the rules."
+ },
+ {
+  "name": "The Sad Creaturez",
+  "source": "Unknown Event",
+  "decision": "keep",
+  "reason": "Creatures must share their feelings before they can attack or block."
+ },
+ {
+  "name": "The Salubrious Philosopher",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Reads as an ordinary or design-experiment card, no joke in the rules."
+ },
+ {
+  "name": "The Sayer of Don't",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays as a normal or design-experiment card without a joke in the rules."
+ },
+ {
+  "name": "The Scholar of Seas",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Reads as an ordinary or design-experiment card, no joke in the rules."
+ },
+ {
+  "name": "The Sixth Seraph",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays as a normal or design-experiment card without a joke in the rules."
+ },
+ {
+  "name": "The Snapstone Wielder",
+  "source": "Unknown Event",
+  "decision": "keep",
+  "reason": "Casts a random card with random targets; 'you're on your own' quip."
+ },
+ {
+  "name": "The Spike Cactus",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays as a normal or design-experiment card without a joke in the rules."
+ },
+ {
+  "name": "The Sprinkler of Stardust",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays like a normal or experimental card with no gag in the rules."
+ },
+ {
+  "name": "The Strixhaven-Lorwyn Rover",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Reads as an ordinary or design-experiment card, no joke in the rules."
+ },
+ {
+  "name": "The Stylish Spellslayer",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Reads as an ordinary or design-experiment card, no joke in the rules."
+ },
+ {
+  "name": "The Swamp Kitten",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Reads as an ordinary or design-experiment card, no joke in the rules."
+ },
+ {
+  "name": "The Tokenator",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays as a normal or commander-variant Magic card without a real joke."
+ },
+ {
+  "name": "The Traveling Postman",
+  "source": "Unknown Event",
+  "decision": "keep",
+  "reason": "Picks a random card via a real search engine's random button."
+ },
+ {
+  "name": "The Trivia Mastermind",
+  "source": "Unknown Event",
+  "decision": "keep",
+  "reason": "Real trivia guessing game about card stats."
+ },
+ {
+  "name": "The Underworld Fantasy Queen",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays as a normal or commander-variant Magic card without a real joke."
+ },
+ {
+  "name": "The Unknown Wizard",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays as a normal or commander-variant Magic card without a real joke."
+ },
+ {
+  "name": "The Urza Finder",
+  "source": "Unknown Event",
+  "decision": "keep",
+  "reason": "Uses a search engine's random card button to find Urza cards."
+ },
+ {
+  "name": "The Value Knight",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays like a normal or experimental card with no gag in the rules."
+ },
+ {
+  "name": "The Vast Scrier",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays as a normal or design-experiment card without a joke in the rules."
+ },
+ {
+  "name": "The Water Maro",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays as a normal or design-experiment card without a joke in the rules."
+ },
+ {
+  "name": "The Weaver King",
+  "source": "Mystery Booster Commander Edition",
+  "decision": "drop",
+  "reason": "Plays as a normal or commander-variant Magic card without a real joke."
+ },
+ {
+  "name": "The Weekly Princess",
+  "source": "Unknown Event",
+  "decision": "keep",
+  "reason": "Day/night mocking reminder text: trust us, it's better this way."
+ },
+ {
+  "name": "The Wheeling Runner",
+  "source": "Unknown Event",
+  "decision": "keep",
+  "reason": "Random card feature and discarding your hand for four random cards."
+ },
+ {
+  "name": "The Whiteboarder",
+  "source": "Unknown Event",
+  "decision": "keep",
+  "reason": "White-bordered creatures; write abilities on a reusable surface."
+ },
+ {
+  "name": "The Wiley Speedster",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays as a normal or commander-variant Magic card without a real joke."
+ },
+ {
+  "name": "The Wise Sable",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Reads as an ordinary or design-experiment card, no joke in the rules."
+ },
+ {
+  "name": "The Wondrous Architect",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays as a normal or commander-variant Magic card without a real joke."
+ },
+ {
+  "name": "The Zabulous Cosplayer",
+  "source": "Unknown Event",
+  "decision": "keep",
+  "reason": "Becomes a random card from a real card search engine."
+ },
+ {
+  "name": "The Zassacre Zirl",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays as a normal or design-experiment card without a joke in the rules."
+ },
+ {
+  "name": "The Zonian Brawler",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays as a normal or commander-variant Magic card without a real joke."
+ },
+ {
+  "name": "Theopholos, Order Acolyte",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays like a normal or experimental card with no gag in the rules."
+ },
+ {
+  "name": "Tolabow, Loch Rascal",
+  "source": "Mystery Booster Commander Edition",
+  "decision": "drop",
+  "reason": "Plays like a normal or experimental card with no gag in the rules."
+ },
+ {
+  "name": "Tomik, Devoted to Chaos",
+  "source": "Prismatic Pride",
+  "decision": "drop",
+  "reason": "Plays as a normal or commander-variant Magic card without a real joke."
+ },
+ {
+  "name": "Toofer, Keeper of the Full Grip",
+  "source": "Mystery Booster 2",
+  "decision": "drop",
+  "reason": "Plays like a normal or experimental card with no gag in the rules."
+ },
+ {
+  "name": "Toothy and Zndrsplt",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays like a normal or experimental card with no gag in the rules."
+ },
+ {
+  "name": "Toralf's Disciple",
+  "source": "Mystery Booster 2",
+  "decision": "drop",
+  "reason": "Reads as an ordinary or design-experiment card, no joke in the rules."
+ },
+ {
+  "name": "Tragda, the Burner",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays as a normal or design-experiment card without a joke in the rules."
+ },
+ {
+  "name": "Trash Panda",
+  "source": "Unknown Event",
+  "decision": "keep",
+  "reason": "Trash Panda puts itself in the opponent's graveyard and gives them dredge."
+ },
+ {
+  "name": "Treizeci, Sun of Serra",
+  "source": "2022 Heroes of the Realm",
+  "decision": "drop",
+  "reason": "Plays as a normal or commander-variant Magic card without a real joke."
+ },
+ {
+  "name": "Tresserhorn's Lord, Returned",
+  "source": "Mystery Booster Commander Edition",
+  "decision": "drop",
+  "reason": "Plays as a normal or commander-variant Magic card without a real joke."
+ },
+ {
+  "name": "Tricky Mage",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays as a normal or design-experiment card without a joke in the rules."
+ },
+ {
+  "name": "Try-My-Deck Elemental",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays as a normal or commander-variant Magic card without a real joke."
+ },
+ {
+  "name": "Tsagan, Raider Warlord",
+  "source": "Mystery Booster Commander Edition",
+  "decision": "drop",
+  "reason": "Reads as an ordinary or design-experiment card, no joke in the rules."
+ },
+ {
+  "name": "Unclaimed Bird",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays as a normal or commander-variant Magic card without a real joke."
+ },
+ {
+  "name": "Unclaimed Cat",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Reads as an ordinary or design-experiment card, no joke in the rules."
+ },
+ {
+  "name": "Unclaimed Tanadon",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays like a normal or experimental card with no gag in the rules."
+ },
+ {
+  "name": "Underdark Beholder",
+  "source": "Mystery Booster Playtest Cards 2019",
+  "decision": "drop",
+  "reason": "Plays as a normal or commander-variant Magic card without a real joke."
+ },
+ {
+  "name": "Underdog Racer",
+  "source": "Unknown Event",
+  "decision": "keep",
+  "reason": "Schrodinger's scoreboard joke about whether your team is behind."
+ },
+ {
+  "name": "Unicycling Automaton",
+  "source": "Unknown Event",
+  "decision": "keep",
+  "reason": "Unicycling pun: basic landcycling and hand backup."
+ },
+ {
+  "name": "Uugguu, the Omniplasm",
+  "source": "Mystery Booster Commander Edition",
+  "decision": "drop",
+  "reason": "Reads as an ordinary or design-experiment card, no joke in the rules."
+ },
+ {
+  "name": "Valko Indorian",
+  "source": "Mystery Booster Commander Edition",
+  "decision": "drop",
+  "reason": "Reads as an ordinary or design-experiment card, no joke in the rules."
+ },
+ {
+  "name": "Valko Indorian, Researcher",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays as a normal or commander-variant Magic card without a real joke."
+ },
+ {
+  "name": "Vamping Vampire",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays like a normal or experimental card with no gag in the rules."
+ },
+ {
+  "name": "Vazal, the Compleat",
+  "source": "Mystery Booster Playtest Cards 2019",
+  "decision": "drop",
+  "reason": "Plays as a normal or commander-variant Magic card without a real joke."
+ },
+ {
+  "name": "Visitor from Planet Q",
+  "source": "Mystery Booster Playtest Cards 2019",
+  "decision": "drop",
+  "reason": "Plays as a normal or commander-variant Magic card without a real joke."
+ },
+ {
+  "name": "Vuzzle Spaceship",
+  "source": "Mystery Booster 2",
+  "decision": "drop",
+  "reason": "Plays as a normal or commander-variant Magic card without a real joke."
+ },
+ {
+  "name": "Weaponized Scrap",
+  "source": "Mystery Booster Playtest Cards 2019",
+  "decision": "drop",
+  "reason": "Plays as a normal or design-experiment card without a joke in the rules."
+ },
+ {
+  "name": "Werewhat",
+  "source": "Mystery Booster 2",
+  "decision": "drop",
+  "reason": "Plays like a normal or experimental card with no gag in the rules."
+ },
+ {
+  "name": "Whtz, the Bibliophile",
+  "source": "Mystery Booster Commander Edition",
+  "decision": "drop",
+  "reason": "Reads as an ordinary or design-experiment card, no joke in the rules."
+ },
+ {
+  "name": "Windy City Aven",
+  "source": "Unknown Event",
+  "decision": "keep",
+  "reason": "Ascend keyword for attending a real convention."
+ },
+ {
+  "name": "Windy City Elemental",
+  "source": "Unknown Event",
+  "decision": "keep",
+  "reason": "Ascend requires having attended a real event, MagicCon Chicago."
+ },
+ {
+  "name": "Winter's Demonmech",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays like a normal or experimental card with no gag in the rules."
+ },
+ {
+  "name": "Wistful Puppeteer",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Reads as an ordinary or design-experiment card, no joke in the rules."
+ },
+ {
+  "name": "Witty Demon",
+  "source": "Mystery Booster Playtest Cards 2019",
+  "decision": "drop",
+  "reason": "Plays like a normal or experimental card with no gag in the rules."
+ },
+ {
+  "name": "Wizened Arbiter",
+  "source": "Mystery Booster Playtest Cards 2019",
+  "decision": "drop",
+  "reason": "Plays as a normal or commander-variant Magic card without a real joke."
+ },
+ {
+  "name": "Wowzer, the Aspirational",
+  "source": "Mystery Booster 2",
+  "decision": "keep",
+  "reason": "Joke win-condition requiring every Magic mechanic at once, with a nonsense mana cost."
+ },
+ {
+  "name": "Wurmcoil Broodmother",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays as a normal or commander-variant Magic card without a real joke."
+ },
+ {
+  "name": "X, Mystery Racer",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays like a normal or experimental card with no gag in the rules."
+ },
+ {
+  "name": "Xantcha, Contains Multitudes",
+  "source": "Prismatic Pride",
+  "decision": "drop",
+  "reason": "Plays as a normal or design-experiment card without a joke in the rules."
+ },
+ {
+  "name": "Xerex Squire",
+  "source": "Unknown Event",
+  "decision": "keep",
+  "reason": "Calculate a hypotenuse, or just look up a calculator online."
+ },
+ {
+  "name": "Yahenni, Slayer",
+  "source": "Prismatic Pride",
+  "decision": "drop",
+  "reason": "Plays like a normal or experimental card with no gag in the rules."
+ },
+ {
+  "name": "You, Iterative Playtester",
+  "source": "Unknown Event",
+  "decision": "keep",
+  "reason": "Lets you change numbers on other playtest cards, a playtest-culture gag."
+ },
+ {
+  "name": "You, Magic Playtester",
+  "source": "Unknown Event",
+  "decision": "keep",
+  "reason": "You, the player, adjust numbers on playtest cards."
+ },
+ {
+  "name": "Your Favorite Character",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays as a normal or commander-variant Magic card without a real joke."
+ },
+ {
+  "name": "Your Favorite Missing Character",
+  "source": "Unknown Event",
+  "decision": "drop",
+  "reason": "Plays as a normal or commander-variant Magic card without a real joke."
+ },
+ {
+  "name": "Yule Ooze",
+  "source": "Happy Holidays",
+  "decision": "keep",
+  "reason": "Destroys random permanents and needs you to eat some food to regenerate."
+ },
+ {
+  "name": "Yuma, Plant Parent",
+  "source": "Prismatic Pride",
+  "decision": "drop",
+  "reason": "Reads as an ordinary or design-experiment card, no joke in the rules."
+ },
+ {
+  "name": "Yume, Chronicler of Valor",
+  "source": "Mystery Booster Commander Edition",
+  "decision": "drop",
+  "reason": "Reads as an ordinary or design-experiment card, no joke in the rules."
+ },
+ {
+  "name": "Zagorka, Mother of Sanctum",
+  "source": "Mystery Booster Commander Edition",
+  "decision": "drop",
+  "reason": "Reads as an ordinary or design-experiment card, no joke in the rules."
+ },
+ {
+  "name": "Zinnia, Born for the Stage",
+  "source": "Prismatic Pride",
+  "decision": "drop",
+  "reason": "Plays like a normal or experimental card with no gag in the rules."
+ },
+ {
+  "name": "Zyym, Mesmeric Lord",
+  "source": "Mystery Booster Playtest Cards 2019",
+  "decision": "keep",
+  "reason": "Opponent orders their hand and you say stop."
+ }
+]

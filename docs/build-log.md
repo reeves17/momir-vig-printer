@@ -184,6 +184,37 @@ Two follow-ups in the same session:
   rubric, prompts and raw outputs. `scripts/mv_ratings.py` reproduces every batch and the final
   ratings file byte for byte.
 
+### Doctor Strange, Master of Magic removed (same day)
+
+- **Why.** The user asked for it out of the funny pool as "not interesting": a 2/3 flier whose
+  other abilities need cast spells.
+- **How.** `momir/fixes.py` gained an `EXCLUDE` list, with a reason for each card. `momir
+  verify` fails if an excluded card comes back. There's a test for it.
+- **Rebuild.** MV 4 dropped from 4,116 to 4,115, so `verify` reported a shrink, which was
+  accepted. The funny pool is now 903 and the total is 18,979.
+
+```bash
+.venv/bin/momir build-data && .venv/bin/momir verify --update-snapshot
+```
+
+### Funny pool: only Un-sets and very silly cards (same day)
+
+- **Why.** The user wanted only Un-set cards and very silly cards; the playtest sets had plain or
+  overpowered ones like Maular.
+- **The classification.** Four Sonnet subagents classified the 565 funny cards without an Un-set
+  printing as keep or drop. The keep list was then reviewed by hand, with four overrides.
+- **The rule.** 136 cards are kept in `momir/silly_keep.json`. `fixes.funny_filter` keeps Un-set
+  cards and the listed ones, using Un-set printings found in `default_cards`. Details are in
+  [funny-review.md](funny-review.md).
+- **Rebuild.** Every MV shrank by its dropped cards, as intended, and the snapshot was accepted.
+  The funny pool went from 903 to 474 and the total to 18,550.
+- **Checks.** `verify` now requires Dairy Cow, Five Kids in a Trenchcoat, Fruitcake Elemental and
+  Noyd, and forbids Maular and Phyrexian Broodstar.
+
+```bash
+.venv/bin/momir build-data && .venv/bin/momir verify --update-snapshot
+```
+
 ## Updating the box (any time)
 
 ```bash

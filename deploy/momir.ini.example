@@ -43,9 +43,9 @@ start_mv = 3
 # Which cards to draw from at startup:
 #   both     every creature (default)
 #   serious  no funny cards
-#   funny    only funny cards: the Un-sets (Unglued, Unhinged, Unstable,
-#            Unsanctioned, Unfinity), Unknown Event and Mystery Booster playtest
-#            cards, and joke promos
+#   funny    only funny cards: every Un-set card (Unglued, Unhinged, Unstable,
+#            Unsanctioned, Unfinity) plus the very silly cards from other joke
+#            sets (momir/silly_keep.json)
 # You can also switch while playing: turn the knob below 0.
 pool = both
 # Seconds after a print before the button works again (stops accidental double prints).

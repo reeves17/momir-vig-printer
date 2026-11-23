@@ -19,6 +19,14 @@ card-by-card fixes:
 * Enolc, Perfect Clone copies a partner commander, which Momir doesn't have, so
   its note says it's a 0/0 that dies: a dud, like Walking Ballista at X = 0.
 
+Cards can also be left out of the pool on purpose (EXCLUDE), with the reason.
+
+The funny pool itself is limited (funny_filter): every Un-set card stays, but other
+funny cards (playtest sets, Mystery Booster, joke promos) stay only if they're on the
+reviewed "very silly" list in silly_keep.json. Plain or overpowered ones, like Maular,
+the Next Evolution, are left out (docs/funny-review.md, "Only Un-sets and very silly
+cards").
+
 Regular Momir already has dud rolls (0/0 X creatures, "when you cast" triggers,
 commander-only text), so cards that are merely weak as tokens are left alone.
 """
@@ -26,7 +34,23 @@ commander-only text), so cards that are merely weak as tokens are left alone.
 from __future__ import annotations
 
 import copy
-from typing import List
+import json
+from pathlib import Path
+from typing import List, Optional
+
+SILLY_KEEP_PATH = Path(__file__).with_name("silly_keep.json")
+
+
+def silly_keep() -> dict:
+    """name -> why it's very silly, for funny cards outside the Un-sets."""
+    return json.loads(SILLY_KEEP_PATH.read_text()) if SILLY_KEEP_PATH.exists() else {}
+
+
+def funny_filter(records: List[dict], un_ids: set, keep: Optional[dict] = None) -> List[dict]:
+    """Drop funny cards that are neither from an Un-set nor on the very-silly list."""
+    keep = silly_keep() if keep is None else keep
+    return [r for r in records
+            if not r["funny_set"] or r["oracle_id"].split("#")[0] in un_ids or r["name"] in keep]
 
 BFM = "B.F.M. (Big Furry Monster)"
 BFM_FACE = {
@@ -60,6 +84,13 @@ NOTES = {
 }
 MV = {"Awoken Nephilim": 5}
 
+# Left out of the pool entirely, by request; `momir verify` checks they stay out.
+EXCLUDE = {
+    # 2026-11-22: "not interesting". A 2/3 flier from Secret Lair Countdown whose other
+    # abilities need you to cast spells, which never happens in Momir.
+    "Doctor Strange, Master of Magic": "not interesting as a Momir token",
+}
+
 
 def merge_bfm(records: List[dict]) -> List[dict]:
     halves = [r for r in records if r["name"] == BFM]
@@ -87,8 +118,15 @@ def expand_curve_filler(records: List[dict]) -> List[dict]:
     return out
 
 
-def apply(records: List[dict]) -> List[dict]:
-    """Card-by-card fixes, after pool.to_record. Returns a new list."""
+def apply(records: List[dict], un_ids: Optional[set] = None) -> List[dict]:
+    """Card-by-card fixes, after pool.to_record. Returns a new list.
+
+    `un_ids` (oracle IDs with an Un-set printing) turns on funny_filter; without it the
+    funny pool isn't limited (unit tests that don't care about it).
+    """
+    records = [r for r in records if r["name"] not in EXCLUDE]
+    if un_ids is not None:
+        records = funny_filter(records, un_ids)
     records = merge_bfm(records)
     records = expand_curve_filler(records)
     out = []

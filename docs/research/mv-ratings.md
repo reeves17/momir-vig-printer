@@ -7,6 +7,8 @@ in several rounds and checked for consistency.
 
 ## Results
 
+*Note: these counts include the funny pool as it was before it was cut down to Un-sets and very silly cards later on 2026-11-22. The serious rows are unaffected.*
+
 | MV | Pool | Bad | Decent | Good | Total |
 |---|---|---|---|---|---|
 | **7** | **both** | **188 (29%)** | **243 (38%)** | **212 (33%)** | **643** |
