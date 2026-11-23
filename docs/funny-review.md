@@ -57,7 +57,7 @@ Card fixes, in `momir/fixes.py`:
 
 | Card | Problem | Fix |
 |---|---|---|
-| B.F.M. (Big Furry Monster) | One creature printed across two cards. Each half's text stops mid-sentence; the left half has no cost or P/T. | One slip: the full text, 15 black mana, 99/99, both halves of the painting side by side |
+| B.F.M. (Big Furry Monster) | One creature printed across two cards. Each half's text stops mid-sentence; the left half has no cost or P/T. | One slip: the full text, 15 black mana, 99/99, both halves of the painting side by side. A note says the token is the whole B.F.M., isn't cast, and has no other card to sacrifice, because those two sentences are about the real cards. Treating it as one creature is a house reading: read literally, each half is its own card, and the left half would be a 0/0. |
 | Common Curve Filler | Its number is chosen during deckbuilding, so the slip was a MV 0 `*/*` | One card at each MV 1–9 with that number as cost and P/T |
 | Awoken Nephilim | Copies a Guildpact Nephilim named during deckbuilding; was MV 0 `*/*` | Moved to MV 5 (every Guildpact Nephilim is MV 5), with a note to name one |
 | Inspirational Antelope, Built Bear, Your Favorite Missing Character, The Strixhaven-Lorwyn Rover, Convention Maro | Choices made before the game (Maro's text has literal `[CHOICE A]`) | A "Momir:" note: make the choice when the token is created |

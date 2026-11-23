@@ -155,6 +155,21 @@ Two follow-ups in the same session:
 .venv/bin/momir build-data && .venv/bin/momir render "Enolc, Perfect Clone"
 ```
 
+### B.F.M. note (same day)
+
+- **Why.** The user asked what happens when B.F.M. is rolled. As a token it's one 99/99 that
+  can only be blocked by three or more creatures. Two of its sentences ("you must cast both
+  B.F.M. cards…" and "sacrifice the other") are about the real two-card set, and do nothing
+  for a token that isn't cast.
+- **The odds at X = 15:** 1 in 5 in `both` (alongside Autochthon Wurm, Earthquake Dragon,
+  Shadow of Mortality and Emrakul, the Aeons Torn), always in `funny`, never in `serious`.
+- **The fix.** A note in `momir/fixes.py`: "this token is the whole B.F.M. It isn't cast, and
+  there's no other card to sacrifice." `verify` now also checks that B.F.M. has its note.
+
+```bash
+.venv/bin/momir build-data && .venv/bin/momir render "B.F.M. (Big Furry Monster)"
+```
+
 ## Updating the box (any time)
 
 ```bash

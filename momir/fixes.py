@@ -8,7 +8,8 @@ card-by-card fixes:
 
 * B.F.M. (Big Furry Monster) is one creature printed across two cards. Scryfall has
   each half as its own card, and each half's text stops mid-sentence. They become
-  one slip: full text, 15 black mana, 99/99, both halves of the painting.
+  one slip: full text, 15 black mana, 99/99, both halves of the painting, and a
+  note that the "cast both" and "sacrifice the other" sentences don't apply.
 * Common Curve Filler has its number chosen during deckbuilding. It becomes one
   card at each MV 1-9 with that number as its cost, power and toughness.
 * Awoken Nephilim copies a Guildpact Nephilim chosen during deckbuilding; every
@@ -42,6 +43,8 @@ BFM_FACE = {
 CURVE_FILLER = "Common Curve Filler"
 
 NOTES = {
+    # The merged slip keeps both halves' text; two sentences of it are about the real cards.
+    BFM: "this token is the whole B.F.M. It isn't cast, and there's no other card to sacrifice.",
     "Inspirational Antelope": "choose the keyword or ability word when this token is created.",
     "Built Bear": "spend its 1 free point when this token is created.",
     "Your Favorite Missing Character": "make its deckbuilding choices when this token is created.",

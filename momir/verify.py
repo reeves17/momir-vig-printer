@@ -104,9 +104,9 @@ def check_invariants(db: CardDB) -> List[str]:
         elif (card["mv"], card["funny_set"]) != (mv, 1):
             errors.append(f"{name}: MV {card['mv']} funny {card['funny_set']}, expected MV {mv} funny 1")
     # Card-by-card fixes (fixes.py) still applied.
-    bfm = db.con.execute("SELECT mv, faces FROM cards WHERE name = 'B.F.M. (Big Furry Monster)'").fetchall()
-    if len(bfm) != 1 or bfm[0][0] != 15 or '"mana_cost": "{B}{B}' not in bfm[0][1]:
-        errors.append(f"B.F.M. should be one MV 15 card with its cost, got {len(bfm)} rows")
+    bfm = db.con.execute("SELECT mv, faces, note FROM cards WHERE name = 'B.F.M. (Big Furry Monster)'").fetchall()
+    if len(bfm) != 1 or bfm[0][0] != 15 or '"mana_cost": "{B}{B}' not in bfm[0][1] or not bfm[0][2]:
+        errors.append(f"B.F.M. should be one MV 15 card with its cost and Momir note, got {len(bfm)} rows")
     curve = sorted(r[0] for r in db.con.execute("SELECT mv FROM cards WHERE name = 'Common Curve Filler'"))
     if curve and curve != list(range(1, 10)):
         errors.append(f"Common Curve Filler should be at MV 1-9, got {curve}")

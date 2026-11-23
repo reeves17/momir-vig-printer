@@ -23,6 +23,7 @@ def test_bfm_halves_become_one_slip():
     assert face["mana_cost"] == "{B}" * 15 and (face["power"], face["toughness"]) == ("99", "99")
     assert "B.F.M. onto the battlefield. If one B.F.M. card leaves the battlefield" in face["oracle_text"]
     assert bfm[0]["art_url"] == "https://img/left.jpg https://img/right.jpg"   # painting, left then right
+    assert bfm[0]["note"].startswith("this token is the whole B.F.M.")
 
 
 def test_curve_filler_at_every_mv_1_to_9():
