@@ -1,0 +1,541 @@
+[
+ {
+  "name": "Coliseum Behemoth",
+  "oracle_id": "076cf4f1-b3d4-4175-b976-938ad851cc0e",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "7/7 = 2N is decent; trample minor and the ETB (artifact/enchantment kill or land draw) is marginal; pass 1 over-rated it."
+ },
+ {
+  "name": "Sword Coast Serpent // Capsizing Wave",
+  "oracle_id": "d60e14b4-f750-40cc-85b5-17c87ae8a584",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "6/6 = 2N-2 is decent; the unblockable condition needs a cast noncreature spell so never applies; pass 1 misread the body band."
+ },
+ {
+  "name": "Maelstrom Colossus",
+  "oracle_id": "06fc3eb1-7a48-42a0-8a5c-d61bd5aacfff",
+  "mv": 8,
+  "rating": "decent",
+  "reason": "7/7 at MV 8 = 2N-2 is decent; cascade needs a cast; pass 1 wrongly called 7/7 undersized."
+ },
+ {
+  "name": "Colossus of Akros",
+  "oracle_id": "96d508a6-ecd2-4a97-8802-df099a372084",
+  "mv": 8,
+  "rating": "decent",
+  "reason": "10/10 is a good body, indestructible caps at good, then defender (10 mana to shed) is a real drawback down one; pass 1 ignored the huge body."
+ },
+ {
+  "name": "Vish Kal, Blood Arbiter",
+  "oracle_id": "ba3bfe0c-2bd6-469c-802c-440b7caf7fb5",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "5/5 bad body; flying is significant (lifelink minor) so decent; sacrifice abilities need fodder; pass 1 over-rated."
+ },
+ {
+  "name": "Bringer of the Red Dawn",
+  "oracle_id": "2ac11645-1290-4026-af19-e47e59c277b2",
+  "mv": 9,
+  "rating": "decent",
+  "reason": "5/5 at MV 9 is a bad body; upkeep steal-and-untap of a creature is a repeatable board swing so one level up; pass 1 over-rated, though pass 2 reached the same result."
+ },
+ {
+  "name": "Fangorn, Tree Shepherd",
+  "oracle_id": "04166d20-88c9-4c89-be9d-3e422f90959a",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "4/10 = 14 = 2N is decent (both passes misread the body: pass 1 called it bad, pass 2 used 4/7); abilities are marginal ramp so it stays decent."
+ },
+ {
+  "name": "Garza Zol, Plague Queen",
+  "oracle_id": "5b48e926-fc0e-403c-a47b-1f1d96e2eaf7",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "5/5 bad body; flying+haste count as one significant ability so decent; pass 1 over-rated."
+ },
+ {
+  "name": "Ruin Processor",
+  "oracle_id": "1cf82e44-99dd-48d3-a272-8df9835ebc0d",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "7/8 = 15 is decent; cast trigger never happens; pass 1 over-rated."
+ },
+ {
+  "name": "Kami of the Honored Dead",
+  "oracle_id": "be6d78c7-b7fb-46a9-99ea-f10d21c3da58",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "3/5 = 8 is bad body; flying moves it to decent; soulshift/lifegain irrelevant."
+ },
+ {
+  "name": "Witch-king, Sky Scourge",
+  "oracle_id": "84137013-7a23-4bc8-b855-04889373fdae",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "5/5 bad body; flying up to decent; undying does not work for a token; pass 1 over-rated."
+ },
+ {
+  "name": "Grizzlegom, Hurloon Hero",
+  "oracle_id": "3f5db55a-8bae-4e97-86bd-f2a2dacf07a4",
+  "mv": 7,
+  "rating": "good",
+  "reason": "4/4 bad body; with about 1-2 of each basic per side (clarification) the attack trigger makes several Soldiers and adds counters each attack, two significant abilities, so good; pass 2 wrongly assumed land counts of 0."
+ },
+ {
+  "name": "Piru, the Volatile",
+  "oracle_id": "dcd13eab-7ed7-4e95-bdae-d140c1ff84df",
+  "mv": 8,
+  "rating": "decent",
+  "reason": "7/7 = 2N-1 decent; flying up, hard RWB upkeep down (and a death wipe that hits own creatures) so decent; pass 1 too harsh."
+ },
+ {
+  "name": "Omega, Heartless Evolution",
+  "oracle_id": "3173ca98-d46a-4de3-a95e-3eaad28d4017",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "8/8 = 2N is decent; ETB just taps one permanent (X=0 nonbasic lands) which is minor."
+ },
+ {
+  "name": "Guardian Naga // Banishing Coils",
+  "oracle_id": "67dec976-bcf5-4995-8da1-cd570862d3cf",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "5/6 = 11 is 2N-3 so bad body; damage prevention on your turn makes it a safe attacker, one significant ability so decent; pass 2 dismissed it."
+ },
+ {
+  "name": "Terror Ballista",
+  "oracle_id": "3044a00d-7f88-47e8-9110-2e898b20416c",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "5/3 = 8 bad body; attack-trigger sacrifice-removal moves it up one (menace minor); costs a creature but still decent."
+ },
+ {
+  "name": "Thundercloud Elemental",
+  "oracle_id": "24b44a35-496a-48e9-91ee-98b327d867e4",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "3/4 bad body; flying up to decent; the 4-mana abilities add little."
+ },
+ {
+  "name": "Purple Worm",
+  "oracle_id": "179cc807-5150-4513-88b2-73cb05009b7d",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "8/7 = 15 is decent; ward is minor and a single minor keyword does not move it; pass 1 over-rated."
+ },
+ {
+  "name": "Borborygmos Enraged",
+  "oracle_id": "b7505737-1fc8-4ee8-8b1d-5dde73b6a76d",
+  "mv": 8,
+  "rating": "decent",
+  "reason": "7/6 = 13 is 2N-3 so bad body; discard-a-land for 3 damage is repeatable removal, up one to decent; pass 1 over-rated."
+ },
+ {
+  "name": "Inkwell Leviathan",
+  "oracle_id": "dbdd0963-b395-4cb8-ad9a-ed85a3e9f2e5",
+  "mv": 9,
+  "rating": "good",
+  "reason": "18 = 2N decent, shroud significant up to good; calibration case."
+ },
+ {
+  "name": "Leatherhead, Iron Gator",
+  "oracle_id": "1e9679e8-bef1-495c-8251-0d87d971e32a",
+  "mv": 7,
+  "rating": "good",
+  "reason": "5/5 bad body; trample+haste is one significant ability and the attack trigger putting two +1/+1 counters on every creature is a second, so good; pass 2 under-counted."
+ },
+ {
+  "name": "Vaevictis Asmadi",
+  "oracle_id": "4d2cc2a8-e08a-420a-8922-c63e39129e23",
+  "mv": 8,
+  "rating": "decent",
+  "reason": "7/7 = 2N-2 decent; flying up, hard BRG upkeep down so decent; pass 1 too harsh."
+ },
+ {
+  "name": "Agent of Treachery",
+  "oracle_id": "4cd82c7a-86df-4d29-b578-c009208c0d4b",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "2/3 bad body; ETB steal any permanent (best creature) moves it up one to decent; extra draw is lands only."
+ },
+ {
+  "name": "Living Inferno",
+  "oracle_id": "6783c46d-e4e5-4b43-9d97-6eae8aab4cb9",
+  "mv": 8,
+  "rating": "decent",
+  "reason": "8/5 = 13 is 2N-3 so bad body; repeatable tap damage split is a board-swinging effect, up to decent."
+ },
+ {
+  "name": "Maelstrom Wanderer",
+  "oracle_id": "ad9b7fbc-61c8-43ee-a65c-99206fd1e4df",
+  "mv": 8,
+  "rating": "bad",
+  "reason": "7/5 = 12 is 2N-4 so bad body; team haste is not a listed significant ability and cascade never happens; pass 2 right."
+ },
+ {
+  "name": "Flight of Equenauts",
+  "oracle_id": "5212e707-b487-46b6-aa51-cea3be8cbe00",
+  "mv": 8,
+  "rating": "decent",
+  "reason": "4/5 = 9 bad body; flying up to decent; convoke irrelevant."
+ },
+ {
+  "name": "Chorus of the Conclave",
+  "oracle_id": "e4e6ffab-3f0c-43f8-b1c3-b59c7fcb095d",
+  "mv": 8,
+  "rating": "decent",
+  "reason": "3/8 = 11 is 2N-5 bad body; forestwalk is effectively unblockable since the opponent has Forests (clarification), one significant ability so decent; both passes called it a minor keyword."
+ },
+ {
+  "name": "Trained Orgg",
+  "oracle_id": "da67de0f-6b0d-4100-9260-334f8c235c59",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "6/6 vanilla = 2N-2 decent; pass 1 misread the band."
+ },
+ {
+  "name": "Magma Giant",
+  "oracle_id": "f71d8073-d265-4387-8d08-0b9815fd2242",
+  "mv": 7,
+  "rating": "bad",
+  "reason": "5/5 = 10 bad body; ETB 2 damage to every creature and player is a symmetric sweep that hits you, drawback cancels any gain; pass 1 over-rated."
+ },
+ {
+  "name": "Tlincalli Hunter // Retrieve Prey",
+  "oracle_id": "79b69b38-c01d-499a-a865-8c1cecf9fae0",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "7/7 = 2N decent; trample minor, exile-cast clause irrelevant; pass 1 over-rated."
+ },
+ {
+  "name": "Marjhan",
+  "oracle_id": "3fdee2ab-7ec6-4fc6-ad99-f04571f94583",
+  "mv": 7,
+  "rating": "bad",
+  "reason": "8/8 decent body but it never untaps (UU+sacrifice only in upkeep) and is sacrificed if you control no Islands, real drawbacks take it to bad; pass 2's assumption of no Islands was wrong but the result holds."
+ },
+ {
+  "name": "Emeria Shepherd",
+  "oracle_id": "473da1b6-232b-4428-a66d-30262246b47a",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "4/4 bad body; flying up to decent; landfall recursion has nothing to return."
+ },
+ {
+  "name": "Excruciator",
+  "oracle_id": "9911c2f8-fafb-4979-898e-e86b726e3538",
+  "mv": 8,
+  "rating": "decent",
+  "reason": "7/7 at MV 8 = 2N-2 decent; damage-can't-be-prevented is trivial; pass 1 misread the band."
+ },
+ {
+  "name": "Nyxbloom Ancient",
+  "oracle_id": "8b610f8f-c8dd-4eeb-bc6e-3bc706d5f63e",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "5/5 bad body; tripling your mana is a significant ability (funds token abilities and Momir), trample minor, so decent; pass 1 over-rated."
+ },
+ {
+  "name": "Havoc Eater",
+  "oracle_id": "769c511c-37ce-4a9d-85f8-1ba91c2daf82",
+  "mv": 7,
+  "rating": "good",
+  "reason": "3/3 bad body; flying up; goad counters add the goaded creature's power (typically big) as a second significant effect, so good; pass 1 under-rated."
+ },
+ {
+  "name": "Wretched Gryff",
+  "oracle_id": "83d0c4bc-aab9-4c14-a7dc-a344fcce4fea",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "3/4 bad body; flying up to decent; cast draw never happens."
+ },
+ {
+  "name": "Threefold Thunderhulk",
+  "oracle_id": "b8020a8b-557b-465d-865d-b59fecd7abc1",
+  "mv": 7,
+  "rating": "good",
+  "reason": "Enters as 3/3 (bad body) but makes about three Gnomes on ETB and more on every attack with artifact-sac growth, repeatable bodies plus scaling stack to good; pass 2 counted only one level."
+ },
+ {
+  "name": "The Squadron Sinister",
+  "oracle_id": "3b7352e6-6508-491c-9935-426a6eebb429",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "5/5 bad body; flying+haste is one significant ability so decent; pass 1 over-rated."
+ },
+ {
+  "name": "Sisters of Stone Death",
+  "oracle_id": "38e64b15-47c0-4453-a51e-a53c1aebc8d0",
+  "mv": 8,
+  "rating": "decent",
+  "reason": "7/5 = 12 is 2N-4 bad body; repeatable exile of a blocked/blocking creature is removal on attack, up to decent; the reanimate clause fails for tokens."
+ },
+ {
+  "name": "Slipstream Serpent",
+  "oracle_id": "aa1152cb-255f-43fa-81f5-430304ce4d98",
+  "mv": 8,
+  "rating": "bad",
+  "reason": "6/6 = 12 is 2N-4 bad body and it has attack and survival conditions tied to Islands; nothing moves it up."
+ },
+ {
+  "name": "Colossal Skyturtle",
+  "oracle_id": "871e4c4e-8105-4cb9-b1cd-53c5f8e64494",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "6/5 = 11 is 2N-3 bad body; flying up, ward minor, channel irrelevant, so decent; pass 2 double-counted ward."
+ },
+ {
+  "name": "Angel of Deliverance",
+  "oracle_id": "f888f3ba-8316-4c10-bf97-873731f7d364",
+  "mv": 8,
+  "rating": "decent",
+  "reason": "6/6 = 12 is 2N-4 so bad body (pass 2 called it decent wrongly); flying up to decent; delirium impossible with only lands in graveyard."
+ },
+ {
+  "name": "Pursued Whale",
+  "oracle_id": "6de2d53c-06e3-4c56-a5cf-c9cb2db42527",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "8/8 = 16 decent; opponent gets a free forced-attacker 1/1 and all their creatures must attack, roughly a wash; pass 1 over-rated."
+ },
+ {
+  "name": "Riders of the Mark",
+  "oracle_id": "c7031047-5109-482f-b2e9-14800b9279bf",
+  "mv": 7,
+  "rating": "bad",
+  "reason": "7/4 = 11 bad body; trample+haste does not offset that it bounces itself after attacking (it vanishes, leaving four 1/1s); pass 1 over-rated."
+ },
+ {
+  "name": "Hulking Metamorph",
+  "oracle_id": "b2b09dc3-8239-4f3b-91d2-e7cbbdc062f7",
+  "mv": 9,
+  "rating": "decent",
+  "reason": "7/7 at MV 9 = 2N-4 bad body; entering as a copy of your best creature to inherit its abilities is a significant effect when you have a creature, so decent; pass 2 under-rated."
+ },
+ {
+  "name": "West Wind Avatar",
+  "oracle_id": "92e45a8f-c582-45e1-9b7f-def219023ebf",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "7/7 = 2N decent; trample and the 3-life sacrifice trigger are minor; pass 1 over-rated."
+ },
+ {
+  "name": "Iron Giant",
+  "oracle_id": "325b4288-fe1b-4e29-ae13-72924b4db3dd",
+  "mv": 7,
+  "rating": "good",
+  "reason": "6/6 = 2N-2 decent; reach+vigilance+trample are multiple minors counting as one significant ability, so good; pass 1 missed the stacking rule."
+ },
+ {
+  "name": "Bringer of the Green Dawn",
+  "oracle_id": "f0548af1-d1cc-44d1-b5a0-f013563f29de",
+  "mv": 9,
+  "rating": "decent",
+  "reason": "5/5 at MV 9 bad body; a free 3/3 every upkeep is a repeatable source of bodies so decent; pass 1 over-rated."
+ },
+ {
+  "name": "Craterclaw Colossus",
+  "oracle_id": "71355b51-e70e-47b0-8460-933af3567141",
+  "mv": 7,
+  "rating": "bad",
+  "reason": "5/5 bad body; haste alone is not significant and the ETB pump needs artifacts (about none); pass 1 over-rated."
+ },
+ {
+  "name": "Gloom Sower",
+  "oracle_id": "e5cc1492-c9cc-48f0-8c11-02ead883675c",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "8/6 = 14 decent; drain on being blocked is minor; pass 1 over-rated."
+ },
+ {
+  "name": "Ignition Team",
+  "oracle_id": "9edaadc9-6bbd-4727-9884-1c6b13c778bb",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "Enters with counters equal to tapped lands (at least the X lands tapped to make it), about 7/7+, decent; pass 1 misread the 0/0."
+ },
+ {
+  "name": "Iron-Craw Crusher",
+  "oracle_id": "b04f45de-cb35-45a4-b039-0bf008c3ca56",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "4/6 = 10 bad body; attack trigger can double its own power each attack, a modest repeatable pump bringing it to par offensively; close call vs pass 2."
+ },
+ {
+  "name": "The Walls of Ba Sing Se",
+  "oracle_id": "af7d7da5-aff5-48e1-901a-f81257a85f71",
+  "mv": 8,
+  "rating": "good",
+  "reason": "0/30 is a massive body and giving all your other permanents indestructible is a significant team ability; defender is mostly irrelevant for a wall; pass 1 misread."
+ },
+ {
+  "name": "Elder Spawn",
+  "oracle_id": "363b2213-4c70-4cb0-b895-81393c1082a7",
+  "mv": 7,
+  "rating": "bad",
+  "reason": "6/6 = 12 decent but the upkeep (sacrifice an Island or sacrifice itself and take 6) is a real, hard-to-sustain drawback that takes it down; evasion vs red minor."
+ },
+ {
+  "name": "Sphinx Ambassador",
+  "oracle_id": "69e1a166-02f7-43f8-b099-dbb01034370c",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "5/5 bad body; flying up to decent; the library-search trigger finds only lands."
+ },
+ {
+  "name": "Infernal Denizen",
+  "oracle_id": "2f33aced-c737-4b3c-ba25-aff7b340c2d7",
+  "mv": 8,
+  "rating": "bad",
+  "reason": "5/7 = 12 is 2N-4 bad body; repeatable steal moves it up but the two-Swamp upkeep (likely unpayable, handing the opponent a creature) moves it back to bad."
+ },
+ {
+  "name": "Bounteous Kirin",
+  "oracle_id": "31d572b8-2c5e-4819-b2a6-e7ef90872d9e",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "4/4 bad body; flying up to decent; cast trigger never happens."
+ },
+ {
+  "name": "Razia, Boros Archangel",
+  "oracle_id": "d830a136-6fb9-42e7-81f1-97e1d713ee82",
+  "mv": 8,
+  "rating": "decent",
+  "reason": "6/3 = 9 bad body; flying+haste one significant ability (vigilance minor) so decent; pass 2 double-counted."
+ },
+ {
+  "name": "Rimefeather Owl",
+  "oracle_id": "3c0f7c4d-ac93-4a58-a87f-bf694c709624",
+  "mv": 7,
+  "rating": "bad",
+  "reason": "Snow count is only the Owl itself (it is a snow creature), so it is a 1/1 flier with an unusable snow ability; bad body even with flying."
+ },
+ {
+  "name": "Furnace Dragon",
+  "oracle_id": "13d92af9-a6e2-4847-b2e9-179fe0cc840e",
+  "mv": 9,
+  "rating": "decent",
+  "reason": "5/5 at MV 9 bad body; flying up to decent; affinity and ETB need a cast."
+ },
+ {
+  "name": "Triskelavus",
+  "oracle_id": "e958f7bf-3011-4175-b467-ca225a9b7ad2",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "1/1 with three counters = 4/4 flying at MV 7 bad body; flying up to decent; converting counters into pingable flyers is only a trade of body for bodies; pass 2 double-counted."
+ },
+ {
+  "name": "Sandstone Oracle",
+  "oracle_id": "850e2dbd-b904-41b9-8ffe-0aa562837bde",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "4/4 bad body; flying up to decent; ETB draws lands only."
+ },
+ {
+  "name": "Sailors' Bane",
+  "oracle_id": "5d22ab00-b454-4407-93d7-65b47f56cbaa",
+  "mv": 9,
+  "rating": "bad",
+  "reason": "7/7 at MV 9 = 2N-4 is a bad body; ward is minor and a single minor does not move it; both passes misread the body band."
+ },
+ {
+  "name": "Thought Monitor",
+  "oracle_id": "9deded8b-cec4-4ede-a50b-131404d456d4",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "2/2 bad body; flying up to decent per the rubric; ETB draw is lands only; weak decent."
+ },
+ {
+  "name": "Woodfall Primus",
+  "oracle_id": "2f70f1bb-29fa-4abb-afc2-653acd0a08b9",
+  "mv": 8,
+  "rating": "decent",
+  "reason": "6/6 = 12 is 2N-4 bad body; ETB destroy noncreature permanent (a land or artifact) is ETB removal, up to decent; persist fails for a token and pass 1 over-rated."
+ },
+ {
+  "name": "Mister Negative",
+  "oracle_id": "c8da3262-826d-4ea8-bb22-06374bebefe5",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "5/5 bad body; vigilance+lifelink are two minors = one significant, so decent; life swap is situational."
+ },
+ {
+  "name": "Battering Wurm",
+  "oracle_id": "fdcfa49a-70ed-48a4-b424-527a1698fd85",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "4/3 = 7 bad body; creatures with lesser power can't block it is conditional evasion, up to decent; bloodthirst usually fails; weak decent."
+ },
+ {
+  "name": "Count Nefaria",
+  "oracle_id": "5ec4f81e-ede4-4d45-b768-16583f6f5b8d",
+  "mv": 7,
+  "rating": "good",
+  "reason": "6/6 = 2N-2 decent; flying up to good; pass 2 right."
+ },
+ {
+  "name": "Island Fish Jasconius",
+  "oracle_id": "bb217f12-532f-4833-a27a-99e290aa47d0",
+  "mv": 7,
+  "rating": "bad",
+  "reason": "6/8 = 14 decent but it never untaps without UUU each upkeep and is sacrificed with no Islands, real drawbacks take it to bad."
+ },
+ {
+  "name": "Venerable Lammasu",
+  "oracle_id": "359c6272-fcb5-4d3f-a4b5-4209e354a044",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "5/4 = 9 bad body; flying up to decent."
+ },
+ {
+  "name": "Chiss-Goria, Forge Tyrant",
+  "oracle_id": "3f4d1ae1-d5c6-4afb-94c8-8e0ae4891501",
+  "mv": 9,
+  "rating": "decent",
+  "reason": "5/4 at MV 9 bad body; flying+haste one significant ability so decent; attack trigger finds nothing castable."
+ },
+ {
+  "name": "Windreader Sphinx",
+  "oracle_id": "5e038a3a-fbab-46c2-8773-1327d953da16",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "3/7 = 10 bad body; flying up to decent; draws lands only."
+ },
+ {
+  "name": "Gandalf, Shadow's Foe",
+  "oracle_id": "6760d7d1-098e-4131-8824-53e5427d047b",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "3/4 bad body; ETB flicker of up to three lands plus landfall counters each land drop makes it grow to about 6/7 and beyond, one significant growth ability so decent."
+ },
+ {
+  "name": "Raph & Mikey, Troublemakers",
+  "oracle_id": "82563a5f-cae4-4ece-876c-0df245d2dc58",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "7/7 = 2N decent; trample+haste has no evasion so it does not move, and the creature-reveal finds no creature in an all-land library; pass 1 over-rated."
+ },
+ {
+  "name": "Boulderbranch Golem",
+  "oracle_id": "82caf3e2-da42-4851-b4db-546e2403c4bf",
+  "mv": 7,
+  "rating": "bad",
+  "reason": "6/5 = 11 is 2N-3 bad body; ETB lifegain minor; pass 1 misread the band."
+ },
+ {
+  "name": "Rimescale Dragon",
+  "oracle_id": "3f8182e5-4df5-4beb-a3b7-387ed1e86c99",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "5/5 bad body; flying up to decent; the snow ability is unusable."
+ },
+ {
+  "name": "Seraph",
+  "oracle_id": "a1c50bd1-120d-44ac-af20-13a90fc991e6",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "4/4 bad body; flying up to decent; the steal-dying-creature clause fails for tokens."
+ }
+]

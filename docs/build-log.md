@@ -170,6 +170,20 @@ Two follow-ups in the same session:
 .venv/bin/momir build-data && .venv/bin/momir render "B.F.M. (Big Furry Monster)"
 ```
 
+### MV 7-9 card ratings (research, no code change to the box)
+
+- **The ask.** The user asked for Sonnet agents to rate every creature at MV 7, 8 and 9 as
+  bad, decent or good, anchored on "an 8 mana 8/8 is decent".
+- **The rounds:**
+  1. pass 1, eight agents;
+  2. a tightened rubric and pass 2, eight agents;
+  3. tie-breaks, four agents;
+  4. a holistic check of small-bodied cards, two agents;
+  5. a hand spot-check.
+- **The results** are in [research/mv-ratings.md](research/mv-ratings.md), with the method,
+  rubric, prompts and raw outputs. `scripts/mv_ratings.py` reproduces every batch and the final
+  ratings file byte for byte.
+
 ## Updating the box (any time)
 
 ```bash

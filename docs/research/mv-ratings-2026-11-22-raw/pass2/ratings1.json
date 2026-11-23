@@ -1,0 +1,994 @@
+[
+ {
+  "name": "Hazezon Tamar",
+  "oracle_id": "d298df4e-7b60-4495-9773-cc81954b7dd9",
+  "mv": 7,
+  "body": "bad",
+  "rating": "decent",
+  "reason": "2/4 is bad; several Sand Warrior bodies move it up one."
+ },
+ {
+  "name": "Tangle Golem",
+  "oracle_id": "733c6e30-3c0c-41f0-b1e9-4c2eb76f7b82",
+  "mv": 7,
+  "body": "bad",
+  "rating": "bad",
+  "reason": "5/4 is bad; vanilla."
+ },
+ {
+  "name": "Phyrexian Colossus",
+  "oracle_id": "caab555c-7852-418a-bdc3-f908af7e0932",
+  "mv": 7,
+  "body": "decent",
+  "rating": "decent",
+  "reason": "8/8 is decent; can't be blocked except by 3+ moves it up but never untapping costs it a level."
+ },
+ {
+  "name": "Avatar Kyoshi, Earthbender",
+  "oracle_id": "fd751ed4-4002-4cae-9d1d-1fe0f1fd4965",
+  "mv": 8,
+  "body": "decent",
+  "rating": "good",
+  "reason": "6/6 is decent; earthbend 8 every combat is a repeatable huge hasty body."
+ },
+ {
+  "name": "Riftburst Hellion",
+  "oracle_id": "e121f9cb-ed25-4be1-9822-b68cce2f2623",
+  "mv": 7,
+  "body": "decent",
+  "rating": "decent",
+  "reason": "6/7 is decent; reach alone is minor."
+ },
+ {
+  "name": "Breaker of Armies",
+  "oracle_id": "0be1ace3-2b3d-4465-b63a-be523f73df36",
+  "mv": 8,
+  "body": "decent",
+  "rating": "decent",
+  "reason": "10/8 is decent; forced blocking is not enough to move it."
+ },
+ {
+  "name": "Cityscape Leveler",
+  "oracle_id": "d4d65797-2b92-4265-9169-133120c86c7f",
+  "mv": 8,
+  "body": "decent",
+  "rating": "good",
+  "reason": "8/8 is decent; attack trigger destroys a nonland permanent."
+ },
+ {
+  "name": "Trained Orgg",
+  "oracle_id": "da67de0f-6b0d-4100-9260-334f8c235c59",
+  "mv": 7,
+  "body": "decent",
+  "rating": "decent",
+  "reason": "6/6 is decent; vanilla."
+ },
+ {
+  "name": "Thriss, Nantuko Primus",
+  "oracle_id": "19ed8616-5d27-4f21-88a9-2af7cf5034ca",
+  "mv": 7,
+  "body": "bad",
+  "rating": "decent",
+  "reason": "5/5 is bad; repeatable +5/+5 pump moves it up one."
+ },
+ {
+  "name": "Memnarch",
+  "oracle_id": "52d8e70b-7e94-4e17-811f-70afe39ff9bd",
+  "mv": 7,
+  "body": "bad",
+  "rating": "decent",
+  "reason": "4/5 is bad; repeatable artifact steal (turn anything into an artifact) moves it up."
+ },
+ {
+  "name": "Angel of Deliverance",
+  "oracle_id": "f888f3ba-8316-4c10-bf97-873731f7d364",
+  "mv": 8,
+  "body": "decent",
+  "rating": "good",
+  "reason": "6/6 is decent; flying moves it up."
+ },
+ {
+  "name": "Havenwood Wurm",
+  "oracle_id": "a4ddff34-d0ae-481f-870b-b911b249250f",
+  "mv": 7,
+  "body": "bad",
+  "rating": "bad",
+  "reason": "5/6 is bad; trample alone is minor."
+ },
+ {
+  "name": "Tyrant's Familiar",
+  "oracle_id": "63394e24-a456-4cc6-9885-8c62447b050a",
+  "mv": 7,
+  "body": "bad",
+  "rating": "decent",
+  "reason": "5/5 is bad; flying plus haste together move it up one."
+ },
+ {
+  "name": "Elesh Norn, Grand Cenobite",
+  "oracle_id": "958d71ff-c9f7-46f0-96ca-79e7f4d65a16",
+  "mv": 7,
+  "body": "bad",
+  "rating": "good",
+  "reason": "4/7 is bad; -2/-2 to enemies and +2/+2 to mine are two board-swinging effects."
+ },
+ {
+  "name": "Shadow Puppeteers",
+  "oracle_id": "0a570fdb-2104-4592-b158-5b5d88f1d087",
+  "mv": 7,
+  "body": "bad",
+  "rating": "good",
+  "reason": "4/4 is bad; flying, ward and two flying bodies move it up twice."
+ },
+ {
+  "name": "Polyraptor",
+  "oracle_id": "e47e3a40-f51f-41ed-8e7c-06200a2abc22",
+  "mv": 8,
+  "body": "bad",
+  "rating": "decent",
+  "reason": "5/5 is bad; enrage copies are a repeatable source of bodies."
+ },
+ {
+  "name": "Razorfield Thresher",
+  "oracle_id": "a8b9e29d-e757-4758-8c5e-7013853e2e92",
+  "mv": 7,
+  "body": "bad",
+  "rating": "bad",
+  "reason": "6/4 is bad; vanilla."
+ },
+ {
+  "name": "Ancient Silver Dragon",
+  "oracle_id": "939556c8-e363-4453-a624-ca52b151467e",
+  "mv": 8,
+  "body": "decent",
+  "rating": "good",
+  "reason": "8/8 is decent; flying moves it up (the draw is lands only)."
+ },
+ {
+  "name": "Ulamog's Crusher",
+  "oracle_id": "597bce51-af89-4d13-9a97-667b4f4f4694",
+  "mv": 8,
+  "body": "decent",
+  "rating": "good",
+  "reason": "8/8 is decent; annihilator 2 moves it up."
+ },
+ {
+  "name": "Glacier Godmaw",
+  "oracle_id": "300e48df-7f7f-47ff-b450-8ba7bd1b1c67",
+  "mv": 7,
+  "body": "decent",
+  "rating": "decent",
+  "reason": "6/6 is decent; trample, lander and landfall are minor."
+ },
+ {
+  "name": "Triplicate Titan",
+  "oracle_id": "56e05b17-aa1d-483d-857c-4cab4f12aa8a",
+  "mv": 9,
+  "body": "decent",
+  "rating": "good",
+  "reason": "9/9 is decent; flying and a death trigger of three 3/3s move it up."
+ },
+ {
+  "name": "Sailors' Bane",
+  "oracle_id": "5d22ab00-b454-4407-93d7-65b47f56cbaa",
+  "mv": 9,
+  "body": "decent",
+  "rating": "good",
+  "reason": "7/7 is decent; ward 4 is significant protection."
+ },
+ {
+  "name": "Avenger of Zendikar",
+  "oracle_id": "4ba5b3f6-503b-43e6-b66e-4f8c55cffed7",
+  "mv": 7,
+  "body": "bad",
+  "rating": "good",
+  "reason": "5/5 is bad; a plant per land plus landfall growth are two significant abilities."
+ },
+ {
+  "name": "Verdant Sun's Avatar",
+  "oracle_id": "6ee71432-a44d-495e-86ea-d495d891c331",
+  "mv": 7,
+  "body": "bad",
+  "rating": "bad",
+  "reason": "5/5 is bad; lifegain is minor."
+ },
+ {
+  "name": "Silent Sentinel",
+  "oracle_id": "26396b80-e5b7-44f5-916c-56a9215a7a49",
+  "mv": 7,
+  "body": "bad",
+  "rating": "decent",
+  "reason": "4/6 is bad; flying moves it up."
+ },
+ {
+  "name": "Vaultborn Tyrant",
+  "oracle_id": "e8d0accc-b320-4c07-8a71-a09db860351e",
+  "mv": 7,
+  "body": "decent",
+  "rating": "decent",
+  "reason": "6/6 is decent; trample and lands-only draw are minor and the dies-copy needs a nontoken."
+ },
+ {
+  "name": "Chiss-Goria, Forge Tyrant",
+  "oracle_id": "3f4d1ae1-d5c6-4afb-94c8-8e0ae4891501",
+  "mv": 9,
+  "body": "bad",
+  "rating": "decent",
+  "reason": "5/4 is bad against 2N=18; flying with haste moves it up one."
+ },
+ {
+  "name": "Dream Pillager",
+  "oracle_id": "504cc26d-3fd5-4391-9d30-f0614e5c8bbc",
+  "mv": 7,
+  "body": "bad",
+  "rating": "decent",
+  "reason": "4/4 is bad; flying moves it up (the attack trigger does nothing)."
+ },
+ {
+  "name": "Umbra Stalker",
+  "oracle_id": "51afd09d-7eee-41c9-bc42-f3f61a176479",
+  "mv": 7,
+  "body": "bad",
+  "rating": "bad",
+  "reason": "*/* counts black symbols in a graveyard of lands, so 0/0 and it dies."
+ },
+ {
+  "name": "Molten Monstrosity",
+  "oracle_id": "ea55886c-48a1-4339-81fd-03dbaa116c28",
+  "mv": 8,
+  "body": "bad",
+  "rating": "bad",
+  "reason": "5/5 is bad; trample alone is minor."
+ },
+ {
+  "name": "Axebane Stag",
+  "oracle_id": "a45d7135-c042-40d9-818c-74fa1c7af8ad",
+  "mv": 7,
+  "body": "decent",
+  "rating": "decent",
+  "reason": "6/7 is decent; vanilla."
+ },
+ {
+  "name": "Engulfing Slagwurm",
+  "oracle_id": "0340cfcb-fc96-40d2-8175-31a0093615bb",
+  "mv": 7,
+  "body": "decent",
+  "rating": "good",
+  "reason": "7/7 is decent; it destroys any creature that blocks or is blocked by it."
+ },
+ {
+  "name": "Veldrane of Sengir",
+  "oracle_id": "39322103-c40e-4d05-8e87-a92d1cbc7b68",
+  "mv": 7,
+  "body": "bad",
+  "rating": "bad",
+  "reason": "5/5 is bad; a forestwalk trick is minor."
+ },
+ {
+  "name": "Impulsivity",
+  "oracle_id": "02b6900b-219f-4832-8f93-6ef27ee76c0c",
+  "mv": 7,
+  "body": "decent",
+  "rating": "decent",
+  "reason": "7/5 is decent; the ETB needs a spell in a graveyard and does nothing."
+ },
+ {
+  "name": "Phyrexian Fleshgorger",
+  "oracle_id": "d3a5a830-cd14-49da-9412-c50049c74c92",
+  "mv": 7,
+  "body": "decent",
+  "rating": "good",
+  "reason": "7/5 is decent; menace+lifelink count as one ability and ward-pay-life is another."
+ },
+ {
+  "name": "Ghastbark Twins",
+  "oracle_id": "bdd0d01d-b9f2-4c3f-9b3b-04e122013de5",
+  "mv": 7,
+  "body": "decent",
+  "rating": "decent",
+  "reason": "7/7 is decent; trample and extra blocking are minor."
+ },
+ {
+  "name": "Eddymurk Crab",
+  "oracle_id": "3c345e24-1726-45ac-91ca-e348d1e7acfe",
+  "mv": 7,
+  "body": "bad",
+  "rating": "bad",
+  "reason": "5/5 is bad; tapping two creatures on entry is a minor effect."
+ },
+ {
+  "name": "The Ur-Dragon",
+  "oracle_id": "87b22b09-4f6d-4bc5-9cfc-663e4c7c6981",
+  "mv": 9,
+  "body": "decent",
+  "rating": "good",
+  "reason": "10/10 is decent against 2N=18; flying moves it up."
+ },
+ {
+  "name": "Kraken of the Straits",
+  "oracle_id": "c282581f-3d77-47ce-ac92-ed6217754e38",
+  "mv": 7,
+  "body": "decent",
+  "rating": "good",
+  "reason": "6/6 is decent; evasion against smaller creatures moves it up."
+ },
+ {
+  "name": "Blaster Hulk",
+  "oracle_id": "4b8ca7fd-3c8e-44fe-ab0a-0ddc2f2b047c",
+  "mv": 8,
+  "body": "decent",
+  "rating": "decent",
+  "reason": "8/8 is decent; haste is minor and 8 energy takes four attacks."
+ },
+ {
+  "name": "Spotter Thopter",
+  "oracle_id": "ccf13531-60bd-4ebd-9a5b-68e2d05ce620",
+  "mv": 8,
+  "body": "bad",
+  "rating": "decent",
+  "reason": "4/5 is bad; flying moves it up."
+ },
+ {
+  "name": "Gandalf, Shadow's Foe",
+  "oracle_id": "6760d7d1-098e-4131-8824-53e5427d047b",
+  "mv": 7,
+  "body": "bad",
+  "rating": "decent",
+  "reason": "3/4 is bad but the ETB flicker and landfall counters make it about 6/7 and growing."
+ },
+ {
+  "name": "Gul Dukat, Colonial Prefect",
+  "oracle_id": "f41f0290-0f9d-4c51-935e-f69d2120e4a7",
+  "mv": 7,
+  "body": "decent",
+  "rating": "good",
+  "reason": "6/6 is decent; menace is minor but the end-step life-loss doubling swings the race."
+ },
+ {
+  "name": "Twins of Discord",
+  "oracle_id": "4a8f2104-57ec-4b23-9857-f26afa5cbcfe",
+  "mv": 7,
+  "body": "decent",
+  "rating": "good",
+  "reason": "8/6 is decent; each attack makes odd or even creatures unable to block."
+ },
+ {
+  "name": "Excruciator",
+  "oracle_id": "9911c2f8-fafb-4979-898e-e86b726e3538",
+  "mv": 8,
+  "body": "decent",
+  "rating": "decent",
+  "reason": "7/7 is decent; damage that can't be prevented is minor."
+ },
+ {
+  "name": "Goblin Dynamo",
+  "oracle_id": "381fdb36-2467-421c-8b89-419d14955175",
+  "mv": 7,
+  "body": "bad",
+  "rating": "decent",
+  "reason": "4/4 is bad; a repeatable ping moves it up."
+ },
+ {
+  "name": "Displaced Dinosaurs",
+  "oracle_id": "bc0daba2-c51c-44b0-a4a3-806f2acd9aa6",
+  "mv": 7,
+  "body": "decent",
+  "rating": "decent",
+  "reason": "7/7 is decent; vanilla in play."
+ },
+ {
+  "name": "Hellkite Overlord",
+  "oracle_id": "1d05e441-84d4-482f-95a8-7842e776cad2",
+  "mv": 8,
+  "body": "decent",
+  "rating": "good",
+  "reason": "8/8 is decent; flying, trample and haste plus regenerate move it up."
+ },
+ {
+  "name": "Myojin of Blooming Dawn",
+  "oracle_id": "bfb75b28-0e51-4829-b104-f1679e63c126",
+  "mv": 8,
+  "body": "bad",
+  "rating": "bad",
+  "reason": "4/6 is bad; it enters without an indestructible counter since it is never cast."
+ },
+ {
+  "name": "Fleet Swallower",
+  "oracle_id": "52d349e7-4bd2-468a-ab26-df8cd262f6f6",
+  "mv": 7,
+  "body": "decent",
+  "rating": "good",
+  "reason": "6/6 is decent; each attack mills half the library of a land-only deck, which wins."
+ },
+ {
+  "name": "Sphinx of the Steel Wind",
+  "oracle_id": "1c96772b-463c-4655-836b-cf6e9dc6319f",
+  "mv": 8,
+  "body": "decent",
+  "rating": "good",
+  "reason": "6/6 is decent; flying, first strike, vigilance, lifelink and protection move it up."
+ },
+ {
+  "name": "Fleshpulper Giant",
+  "oracle_id": "7cdeecb5-354a-4a6c-989f-d8c9554befb7",
+  "mv": 7,
+  "body": "bad",
+  "rating": "decent",
+  "reason": "4/4 is bad; the ETB destroys a small creature."
+ },
+ {
+  "name": "Dawnglade Regent",
+  "oracle_id": "bb1c6266-5e25-4a5b-b15a-faeda3ce04dc",
+  "mv": 7,
+  "body": "decent",
+  "rating": "good",
+  "reason": "8/8 is decent; monarch gives all your permanents hexproof."
+ },
+ {
+  "name": "Rot Hulk",
+  "oracle_id": "36117e99-a2bc-46f9-8e17-bd2e2a9c31f4",
+  "mv": 7,
+  "body": "bad",
+  "rating": "bad",
+  "reason": "5/5 is bad; menace is minor and no Zombie cards return."
+ },
+ {
+  "name": "Ureni, the Song Unending",
+  "oracle_id": "1c995c80-3301-409b-822b-9297aa260823",
+  "mv": 8,
+  "body": "good",
+  "rating": "good",
+  "reason": "10/10 is good; flying and the ETB damage keep it good."
+ },
+ {
+  "name": "The Wondrous Architect",
+  "oracle_id": "dec02f68-8094-4d02-92fa-d3470277a348",
+  "mv": 7,
+  "body": "bad",
+  "rating": "decent",
+  "reason": "2/2 is bad; it makes a random artifact copy on enter and attack, including Sol Ring."
+ },
+ {
+  "name": "Windreader Sphinx",
+  "oracle_id": "5e038a3a-fbab-46c2-8773-1327d953da16",
+  "mv": 7,
+  "body": "bad",
+  "rating": "decent",
+  "reason": "3/7 is bad; flying moves it up."
+ },
+ {
+  "name": "Akroma, Vision of Ixidor",
+  "oracle_id": "b9be5ce9-08bb-4361-940c-9031e429ba86",
+  "mv": 7,
+  "body": "decent",
+  "rating": "good",
+  "reason": "6/6 is decent; four evasion keywords and a combat buff move it up."
+ },
+ {
+  "name": "Lady Caleria",
+  "oracle_id": "74284bbc-b011-4e16-b8d5-7ddacc77f9d7",
+  "mv": 7,
+  "body": "bad",
+  "rating": "decent",
+  "reason": "3/6 is bad; repeatable 3 damage to attackers and blockers moves it up."
+ },
+ {
+  "name": "Mossbridge Troll",
+  "oracle_id": "87aa466e-7985-40ff-bef6-dcae35fe0106",
+  "mv": 7,
+  "body": "bad",
+  "rating": "decent",
+  "reason": "5/5 is bad; regeneration moves it up."
+ },
+ {
+  "name": "Duskdale Wurm",
+  "oracle_id": "aba4e290-b597-4c93-b3dd-745ca45ad72d",
+  "mv": 7,
+  "body": "decent",
+  "rating": "decent",
+  "reason": "7/7 trample is decent; calibration."
+ },
+ {
+  "name": "Lord of the Pit",
+  "oracle_id": "ea152809-85a2-4fde-8251-3b1f267e4443",
+  "mv": 7,
+  "body": "decent",
+  "rating": "bad",
+  "reason": "7/7 flying trample is decent; the sacrifice-or-take-7 upkeep makes it bad."
+ },
+ {
+  "name": "Writhing Necromass",
+  "oracle_id": "7f6505a1-ab8b-468b-a5de-33451598b464",
+  "mv": 7,
+  "body": "bad",
+  "rating": "bad",
+  "reason": "5/5 is bad; deathtouch alone is minor."
+ },
+ {
+  "name": "The Dalek Emperor",
+  "oracle_id": "07799012-7051-400e-adde-b54b41b80c70",
+  "mv": 7,
+  "body": "decent",
+  "rating": "good",
+  "reason": "6/6 is decent; each combat it forces a sacrifice or makes a 3/3 menace token."
+ },
+ {
+  "name": "Tolarian Terror",
+  "oracle_id": "b9d0f2e1-62c2-44fd-ad38-471daf17bb0a",
+  "mv": 7,
+  "body": "bad",
+  "rating": "bad",
+  "reason": "5/5 is bad; ward 2 is minor."
+ },
+ {
+  "name": "Gearseeker Serpent",
+  "oracle_id": "fdbd8a95-1dc8-4df2-bab0-a93d1941a405",
+  "mv": 7,
+  "body": "bad",
+  "rating": "bad",
+  "reason": "5/6 is bad; the unblockable ability costs 6."
+ },
+ {
+  "name": "Flaming Tyrannosaurus",
+  "oracle_id": "89505f24-6c96-4062-8171-1851f7e7395b",
+  "mv": 7,
+  "body": "bad",
+  "rating": "bad",
+  "reason": "5/5 is bad; menace is minor and the paradox trigger never fires."
+ },
+ {
+  "name": "The Terror of Serpent's Pass",
+  "oracle_id": "771bf51d-cb32-4240-936c-f9d1e0c90cf0",
+  "mv": 7,
+  "body": "decent",
+  "rating": "good",
+  "reason": "8/8 is decent; hexproof moves it up."
+ },
+ {
+  "name": "Storvald, Frost Giant Jarl",
+  "oracle_id": "5d7802a7-df6e-47fb-9065-c7461ea24a19",
+  "mv": 7,
+  "body": "decent",
+  "rating": "good",
+  "reason": "7/7 is decent; ward 3 and a repeatable shrink-to-1/1 effect move it up."
+ },
+ {
+  "name": "Bedlam Reveler",
+  "oracle_id": "01a7e0ce-c98f-4cf2-aba3-360aa0a9b9a7",
+  "mv": 8,
+  "body": "bad",
+  "rating": "bad",
+  "reason": "3/4 is bad; nothing relevant."
+ },
+ {
+  "name": "Captain Marvel, Apex Avenger",
+  "oracle_id": "6d86d783-7116-4426-8c0f-718c2d904887",
+  "mv": 7,
+  "body": "bad",
+  "rating": "good",
+  "reason": "4/4 is bad; flying, double strike and indestructible move it up twice."
+ },
+ {
+  "name": "Craterclaw Colossus",
+  "oracle_id": "71355b51-e70e-47b0-8460-933af3567141",
+  "mv": 7,
+  "body": "bad",
+  "rating": "bad",
+  "reason": "5/5 is bad; haste is minor."
+ },
+ {
+  "name": "Pus Kami",
+  "oracle_id": "9b2471d4-2821-4220-becc-94bebfdc456f",
+  "mv": 7,
+  "body": "bad",
+  "rating": "decent",
+  "reason": "3/3 is bad; sacrifice for B to destroy a nonblack creature moves it up."
+ },
+ {
+  "name": "Koma and Toski, Compleated",
+  "oracle_id": "b57f9ed0-db4e-46dd-9fe6-956958ce6434",
+  "mv": 8,
+  "body": "decent",
+  "rating": "good",
+  "reason": "7/7 is decent; a 1/1 token every upkeep is a repeatable source of bodies."
+ },
+ {
+  "name": "Gargantuan Gorilla",
+  "oracle_id": "8314bdf5-1539-4215-949e-f46584cb43bb",
+  "mv": 7,
+  "body": "decent",
+  "rating": "decent",
+  "reason": "7/7 is decent; the Forest-sacrifice upkeep costs a level and the repeatable fight earns it back."
+ },
+ {
+  "name": "Tlincalli Hunter // Retrieve Prey",
+  "oracle_id": "79b69b38-c01d-499a-a865-8c1cecf9fae0",
+  "mv": 7,
+  "body": "decent",
+  "rating": "decent",
+  "reason": "7/7 trample is decent; the rest is irrelevant."
+ },
+ {
+  "name": "Su-Chi Cave Guard",
+  "oracle_id": "28264920-9d14-4661-83b8-56f950fbff39",
+  "mv": 8,
+  "body": "decent",
+  "rating": "good",
+  "reason": "8/8 is decent; vigilance, ward 4 and a death mana burst move it up."
+ },
+ {
+  "name": "Ith, High Arcanist",
+  "oracle_id": "eb933723-b879-44c8-bbc8-d8c84ce5ab12",
+  "mv": 7,
+  "body": "bad",
+  "rating": "bad",
+  "reason": "3/5 is bad; the untap-and-prevent trick is defensive and minor."
+ },
+ {
+  "name": "Archfiend of Spite",
+  "oracle_id": "6beec974-891f-4354-8621-ac403c07509a",
+  "mv": 7,
+  "body": "decent",
+  "rating": "good",
+  "reason": "6/6 is decent; flying moves it up."
+ },
+ {
+  "name": "Sundering Titan",
+  "oracle_id": "d17d071d-dbee-4d65-8435-137f35cd89ca",
+  "mv": 8,
+  "body": "decent",
+  "rating": "good",
+  "reason": "7/10 is decent; its ETB and leave triggers destroy lands of every basic type."
+ },
+ {
+  "name": "Lord of the Void",
+  "oracle_id": "626b85f8-8889-46e6-9659-460bac79ae9b",
+  "mv": 7,
+  "body": "decent",
+  "rating": "good",
+  "reason": "7/7 is decent; flying moves it up."
+ },
+ {
+  "name": "Brine Giant",
+  "oracle_id": "4ecbaf6a-aa03-45c8-a09e-6c7fc598ab9e",
+  "mv": 7,
+  "body": "bad",
+  "rating": "bad",
+  "reason": "5/6 is bad; vanilla."
+ },
+ {
+  "name": "Angelic Arbiter",
+  "oracle_id": "34dd789c-4d80-4ccc-a4f7-2e5388a9689d",
+  "mv": 7,
+  "body": "bad",
+  "rating": "decent",
+  "reason": "5/6 is bad; flying moves it up."
+ },
+ {
+  "name": "Themberchaud",
+  "oracle_id": "a422a5b0-1aff-4d07-bcc5-edfbda09dc44",
+  "mv": 7,
+  "body": "bad",
+  "rating": "decent",
+  "reason": "5/5 is bad; the ETB sweeper, with flying on exert, is a swing but it also hits you."
+ },
+ {
+  "name": "Bearer of the Heavens",
+  "oracle_id": "54e86bc8-ff48-49be-902c-4923d59901a7",
+  "mv": 8,
+  "body": "good",
+  "rating": "decent",
+  "reason": "10/10 is good; the death trigger destroys all permanents including yours, so it drops a level."
+ },
+ {
+  "name": "Eye of Duskmantle",
+  "oracle_id": "04e7f739-fe50-440d-aa3d-e547295044a8",
+  "mv": 7,
+  "body": "bad",
+  "rating": "decent",
+  "reason": "3/8 is bad; flying moves it up and lifelink is minor."
+ },
+ {
+  "name": "Butcher Orgg",
+  "oracle_id": "6656d47a-9490-46ee-a6ed-7cbcab7539c8",
+  "mv": 7,
+  "body": "decent",
+  "rating": "decent",
+  "reason": "6/6 is decent; the divided damage is minor."
+ },
+ {
+  "name": "Leatherhead, Iron Gator",
+  "oracle_id": "1e9679e8-bef1-495c-8251-0d87d971e32a",
+  "mv": 7,
+  "body": "bad",
+  "rating": "decent",
+  "reason": "5/5 is bad; attack trigger puts two +1/+1 counters on each creature."
+ },
+ {
+  "name": "Glint Weaver",
+  "oracle_id": "eebe3fd6-afd0-4bb3-9e8f-c737497dae33",
+  "mv": 7,
+  "body": "bad",
+  "rating": "decent",
+  "reason": "3/3 is bad but the ETB gives it three counters, effectively 6/6."
+ },
+ {
+  "name": "Koma, Cosmos Serpent",
+  "oracle_id": "6ba0656f-e0d2-4735-9c66-3a00afa9fc23",
+  "mv": 7,
+  "body": "decent",
+  "rating": "good",
+  "reason": "6/6 is decent; a 3/3 token every upkeep and indestructible move it up."
+ },
+ {
+  "name": "Rimescale Dragon",
+  "oracle_id": "3f8182e5-4df5-4beb-a3b7-387ed1e86c99",
+  "mv": 7,
+  "body": "bad",
+  "rating": "decent",
+  "reason": "5/5 is bad; flying moves it up and the snow ability is unusable."
+ },
+ {
+  "name": "Ancient Brontodon",
+  "oracle_id": "745be03c-69dc-4239-a5e7-38587b56eac0",
+  "mv": 8,
+  "body": "decent",
+  "rating": "decent",
+  "reason": "9/9 is decent; calibration."
+ },
+ {
+  "name": "Sphinx of the Guildpact",
+  "oracle_id": "5b410473-1df9-4d16-9b4d-c3ca8e4635b7",
+  "mv": 7,
+  "body": "bad",
+  "rating": "good",
+  "reason": "5/5 is bad; flying plus hexproof from monocolored move it up twice."
+ },
+ {
+  "name": "Phage the Untouchable",
+  "oracle_id": "09d01406-b529-4c3b-900e-d8c889a4c400",
+  "mv": 7,
+  "body": "bad",
+  "rating": "bad",
+  "reason": "You lose the game when it enters uncast."
+ },
+ {
+  "name": "Filigree Angel",
+  "oracle_id": "4a261c42-825d-4965-8ea7-80d50c43474e",
+  "mv": 8,
+  "body": "bad",
+  "rating": "decent",
+  "reason": "4/4 is bad; flying moves it up."
+ },
+ {
+  "name": "Magmatic Force",
+  "oracle_id": "ea73153b-1ecb-4593-a9ec-ce4f54e69824",
+  "mv": 8,
+  "body": "decent",
+  "rating": "good",
+  "reason": "7/7 is decent; 3 damage to any target every upkeep is repeatable."
+ },
+ {
+  "name": "Drowner of Truth // Drowned Jungle",
+  "oracle_id": "db19a27a-ee22-4931-ae3c-0ce21f456ea6",
+  "mv": 7,
+  "body": "decent",
+  "rating": "decent",
+  "reason": "7/6 is decent; the Spawn trigger is a cast trigger and does not happen."
+ },
+ {
+  "name": "Cybermen Squadron",
+  "oracle_id": "8d035688-089f-4d5c-bcad-9140a6c1681b",
+  "mv": 7,
+  "body": "bad",
+  "rating": "bad",
+  "reason": "5/5 is bad; myriad needs several opponents."
+ },
+ {
+  "name": "Combat Thresher",
+  "oracle_id": "0c460bdd-460b-4312-9ed2-32f3809a7d36",
+  "mv": 7,
+  "body": "bad",
+  "rating": "bad",
+  "reason": "3/3 is bad; double strike alone is minor."
+ },
+ {
+  "name": "Phyrexian Ingester",
+  "oracle_id": "ec9c35f2-6a68-45e7-a86e-9f5af9fe28fc",
+  "mv": 7,
+  "body": "bad",
+  "rating": "bad",
+  "reason": "3/3 is bad; the imprint needs a nontoken creature and none exist."
+ },
+ {
+  "name": "Djinn Illuminatus",
+  "oracle_id": "d7dcf1be-2779-419d-8c90-03800f9e7ea2",
+  "mv": 7,
+  "body": "bad",
+  "rating": "decent",
+  "reason": "3/5 is bad; flying moves it up."
+ },
+ {
+  "name": "Flora Colossus",
+  "oracle_id": "04dce348-be42-443a-a88d-c47436ba2ec4",
+  "mv": 7,
+  "body": "bad",
+  "rating": "decent",
+  "reason": "Body is the land count (about 5 to 7), bad; hexproof moves it up."
+ },
+ {
+  "name": "Inkwell Leviathan",
+  "oracle_id": "dbdd0963-b395-4cb8-ad9a-ed85a3e9f2e5",
+  "mv": 9,
+  "body": "decent",
+  "rating": "good",
+  "reason": "7/11 is decent; shroud moves it up (calibration)."
+ },
+ {
+  "name": "Valkyrie Aerial Unit",
+  "oracle_id": "1333d690-a6dc-4ef8-8c57-2ba16727c0a5",
+  "mv": 7,
+  "body": "bad",
+  "rating": "decent",
+  "reason": "5/4 is bad; flying moves it up."
+ },
+ {
+  "name": "Kevin, Questing Dragon",
+  "oracle_id": "5eecbb84-0481-45c9-a138-c7faed6846ad",
+  "mv": 8,
+  "body": "decent",
+  "rating": "good",
+  "reason": "8/8 is decent; flying and stealing a land on hit move it up."
+ },
+ {
+  "name": "Dread Linnorm // Scale Deflection",
+  "oracle_id": "1bf04a2a-7f96-412c-9d91-034bef26e1b6",
+  "mv": 7,
+  "body": "decent",
+  "rating": "good",
+  "reason": "7/6 is decent; can't be blocked by power 3 or less moves it up."
+ },
+ {
+  "name": "Hand of Emrakul",
+  "oracle_id": "b206d3bc-1203-4f00-997e-5da706346a24",
+  "mv": 9,
+  "body": "bad",
+  "rating": "decent",
+  "reason": "7/7 is bad against 2N=18; annihilator 1 moves it up."
+ },
+ {
+  "name": "Pentavus",
+  "oracle_id": "1c0d4f28-2494-45b0-acb8-921fee602c01",
+  "mv": 7,
+  "body": "bad",
+  "rating": "decent",
+  "reason": "0/0 with five counters is 5/5, bad; making flying 1/1s repeatably moves it up."
+ },
+ {
+  "name": "Morophon, the Boundless",
+  "oracle_id": "bf418a2f-e639-4e52-9cad-5a0713a1829b",
+  "mv": 7,
+  "body": "decent",
+  "rating": "decent",
+  "reason": "6/6 is decent; the type bonuses are minor."
+ },
+ {
+  "name": "Sphinx of Uthuun",
+  "oracle_id": "4b4f268d-34ae-416d-a412-66f4fe37659c",
+  "mv": 7,
+  "body": "bad",
+  "rating": "decent",
+  "reason": "5/6 is bad; flying moves it up."
+ },
+ {
+  "name": "Tri-Sentinel, Act of Vengeance",
+  "oracle_id": "d9cc9fc9-522e-4598-9a09-c95824d77acd",
+  "mv": 7,
+  "body": "decent",
+  "rating": "good",
+  "reason": "7/7 is decent; flying and menace/trample plus an ETB 3 damage move it up."
+ },
+ {
+  "name": "Hollowborn Barghest",
+  "oracle_id": "6b08f344-1ff5-4d04-a435-d3a1c5e4211b",
+  "mv": 7,
+  "body": "decent",
+  "rating": "decent",
+  "reason": "7/6 is decent; the no-hand life loss is symmetric and minor."
+ },
+ {
+  "name": "Shauku, Endbringer",
+  "oracle_id": "49478593-29ff-4e5a-b1e8-6462c2d6176d",
+  "mv": 7,
+  "body": "bad",
+  "rating": "decent",
+  "reason": "5/5 is bad; flying and repeatable exile up, but it can't attack with other creatures and costs 3 life per upkeep."
+ },
+ {
+  "name": "Seraph of the Masses",
+  "oracle_id": "5d6f75f1-dd9c-4d94-aea8-3bdec41eaa29",
+  "mv": 7,
+  "body": "bad",
+  "rating": "bad",
+  "reason": "*/* equals your creature count, usually small, so bad even with flying."
+ },
+ {
+  "name": "Rampaging Brontodon",
+  "oracle_id": "bfea2229-a1ca-40c1-aaad-5f97add3f079",
+  "mv": 7,
+  "body": "decent",
+  "rating": "good",
+  "reason": "7/7 is decent; trample and a big attack pump of +1/+1 per land move it up."
+ },
+ {
+  "name": "Transcendent Archaic",
+  "oracle_id": "fdd4b3a9-83ce-41bf-82e2-7808657e2c09",
+  "mv": 7,
+  "body": "decent",
+  "rating": "decent",
+  "reason": "6/6 is decent; vigilance is minor and the draw is lands only."
+ },
+ {
+  "name": "Karador, Ghost Chieftain",
+  "oracle_id": "304c194f-fa0b-42e5-93ca-8c587181d33c",
+  "mv": 8,
+  "body": "bad",
+  "rating": "bad",
+  "reason": "3/4 is bad; nothing relevant."
+ },
+ {
+  "name": "Angel of Glory's Rise",
+  "oracle_id": "c6a606af-ea08-4cd9-bfd9-60d76e232e85",
+  "mv": 7,
+  "body": "bad",
+  "rating": "decent",
+  "reason": "4/6 is bad; flying moves it up."
+ },
+ {
+  "name": "Djinn of the Lamp",
+  "oracle_id": "72b42c63-fe4d-4823-9692-30fb5bab384a",
+  "mv": 7,
+  "body": "bad",
+  "rating": "decent",
+  "reason": "5/6 is bad; flying moves it up."
+ },
+ {
+  "name": "Altanak, the Thrice-Called",
+  "oracle_id": "6591f243-f94c-4a83-bb16-1fb838d9eb14",
+  "mv": 7,
+  "body": "good",
+  "rating": "good",
+  "reason": "9/9 is good against 2N=14."
+ },
+ {
+  "name": "Sifter Wurm",
+  "oracle_id": "ed36b1f6-2922-46a9-b48d-b9ebedb9a142",
+  "mv": 7,
+  "body": "decent",
+  "rating": "decent",
+  "reason": "7/7 is decent; trample is minor."
+ },
+ {
+  "name": "Sauron, Lord of the Rings",
+  "oracle_id": "69c674c7-48a5-49c8-b0be-3f2b5c6a548c",
+  "mv": 8,
+  "body": "decent",
+  "rating": "decent",
+  "reason": "9/9 is decent against 2N=16; trample is minor and the cast trigger doesn't happen."
+ },
+ {
+  "name": "Atarka, World Render",
+  "oracle_id": "c0b3bbce-977c-42a9-afcb-dabdfc717c97",
+  "mv": 7,
+  "body": "bad",
+  "rating": "good",
+  "reason": "6/4 is bad; flying, trample and double strike (to itself) move it up twice."
+ },
+ {
+  "name": "Foe-Razer Regent",
+  "oracle_id": "e7dd3e2c-34a5-4097-b6d1-2ccd097fe57f",
+  "mv": 7,
+  "body": "bad",
+  "rating": "good",
+  "reason": "4/5 is bad; flying and an ETB fight with counters move it up twice."
+ }
+]

@@ -1,0 +1,485 @@
+[
+ {
+  "name": "Trostani's Summoner",
+  "oracle_id": "874e0b54-bc24-4887-abe1-1ecfd3a3abae",
+  "mv": 7,
+  "rating": "good",
+  "reason": "Three extra bodies (2/2, 3/3, 4/4 trample) plus a 1/1 is far more board than one 7/7."
+ },
+ {
+  "name": "Bogardan Hellkite",
+  "oracle_id": "699bc130-2f1f-4bc8-a25f-9329e40efbb1",
+  "mv": 8,
+  "rating": "good",
+  "reason": "A 5/5 flier that also deals 5 divided damage clears blockers or kills their best, beating a vanilla 8/8."
+ },
+ {
+  "name": "Ignition Team",
+  "oracle_id": "9edaadc9-6bbd-4727-9884-1c6b13c778bb",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "Enters as roughly a 7/7 or bigger, about even with a vanilla 7/7 with a minor land-animating ability."
+ },
+ {
+  "name": "Errant Ephemeron",
+  "oracle_id": "c77b89ec-4514-4e62-a508-2012f38a3e15",
+  "mv": 7,
+  "rating": "bad",
+  "reason": "A 4/4 flier with nothing else is worse than a 7/7 that blocks and trades with big ground tokens."
+ },
+ {
+  "name": "Tombstalker",
+  "oracle_id": "944735ad-3f17-421a-b8fa-40f3bb8456f2",
+  "mv": 8,
+  "rating": "bad",
+  "reason": "A 5/5 flier with no relevant ability is worse than an 8/8."
+ },
+ {
+  "name": "Kazarov, Sengir Pureblood",
+  "oracle_id": "3067c653-ac29-4f1d-822f-7e2e5bb38a62",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "A 4/4 flier that grows when their creatures are damaged and can ping, but the ping costs four mana, roughly even with a 7/7."
+ },
+ {
+  "name": "Agent of Treachery",
+  "oracle_id": "4cd82c7a-86df-4d29-b578-c009208c0d4b",
+  "mv": 7,
+  "rating": "good",
+  "reason": "Steals their best permanent, a huge swing that beats a vanilla 7/7."
+ },
+ {
+  "name": "Chromescale Drake",
+  "oracle_id": "534eb5bd-1eb0-4a12-8e98-e964495aa7e9",
+  "mv": 9,
+  "rating": "bad",
+  "reason": "A 3/4 flier is clearly worse than a vanilla 9/9."
+ },
+ {
+  "name": "Spirit of the Night",
+  "oracle_id": "73016220-2436-4072-96dd-65c0cb05fff4",
+  "mv": 9,
+  "rating": "decent",
+  "reason": "A 6/5 flying haste trampler hits for 6 right away but a 9/9 is far sturdier, roughly even."
+ },
+ {
+  "name": "Platinum Angel",
+  "oracle_id": "b148578c-c0bf-4785-b97c-4b6f83028008",
+  "mv": 7,
+  "rating": "good",
+  "reason": "A 4/4 flier that means the opponent cannot win while it lives is nearly a win condition, far better than a 7/7."
+ },
+ {
+  "name": "Sky-Blessed Samurai",
+  "oracle_id": "dad767d4-e7d4-4fe0-8a18-bb434c5268eb",
+  "mv": 7,
+  "rating": "bad",
+  "reason": "A 4/4 flier with nothing else is worse than a 7/7."
+ },
+ {
+  "name": "Threefold Thunderhulk",
+  "oracle_id": "b8020a8b-557b-465d-865d-b59fecd7abc1",
+  "mv": 7,
+  "rating": "good",
+  "reason": "Makes about three Gnomes on entering and more on every attack, much more board than a 7/7."
+ },
+ {
+  "name": "Herigast, Erupting Nullkite",
+  "oracle_id": "76243b38-cab1-465f-aa7d-5bc617541753",
+  "mv": 9,
+  "rating": "decent",
+  "reason": "A 6/6 flier is smaller than a 9/9 but evades, and its other text does nothing, roughly even."
+ },
+ {
+  "name": "Fire Dragon",
+  "oracle_id": "349d8ef9-e07a-416f-a5b1-2c2be6bb322d",
+  "mv": 9,
+  "rating": "decent",
+  "reason": "A 6/6 flier with a small Mountain-count damage ETB is roughly even with a 9/9."
+ },
+ {
+  "name": "Soul of Migration",
+  "oracle_id": "f90ebf35-08f9-4277-92d9-75165f32a84e",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "Three fliers (2/4 and two 1/1s) give evasive pressure and chump blockers, roughly even with a vanilla 7/7."
+ },
+ {
+  "name": "Baron Sengir",
+  "oracle_id": "fc728cd7-2b5b-45f3-896a-a45648bcb61d",
+  "mv": 8,
+  "rating": "decent",
+  "reason": "A 5/5 flier that grows when its damage kills things is roughly even with an 8/8, though the growth is slow."
+ },
+ {
+  "name": "Teysa, Envoy of Ghosts",
+  "oracle_id": "98b283dc-96a6-45a3-8a3f-11458497f358",
+  "mv": 7,
+  "rating": "good",
+  "reason": "Protection from creatures makes it unblockable and undamageable by creatures, and it punishes damage to you, far better than a 7/7."
+ },
+ {
+  "name": "Polyraptor",
+  "oracle_id": "e47e3a40-f51f-41ed-8e7c-06200a2abc22",
+  "mv": 8,
+  "rating": "good",
+  "reason": "Every point of damage to it makes another 5/5 copy that also copies itself, snowballing past any vanilla 8/8."
+ },
+ {
+  "name": "Hazezon Tamar",
+  "oracle_id": "d298df4e-7b60-4495-9773-cc81954b7dd9",
+  "mv": 7,
+  "rating": "good",
+  "reason": "Makes about eight 1/1 Sand Warriors next upkeep plus a 2/4, much more board than a 7/7."
+ },
+ {
+  "name": "Terror Ballista",
+  "oracle_id": "3044a00d-7f88-47e8-9110-2e898b20416c",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "A 5/3 menace body with sacrifice-removal on attack costs a creature and is fragile, roughly even with a 7/7."
+ },
+ {
+  "name": "Greater Morphling",
+  "oracle_id": "772bcee1-ab91-4fd6-afb1-1125620c74a8",
+  "mv": 8,
+  "rating": "decent",
+  "reason": "A 5/5 with mana-sink abilities (double strike, flying, pump) is roughly even with an 8/8 but taxes your mana."
+ },
+ {
+  "name": "Nullstone Gargoyle",
+  "oracle_id": "7b175a33-a05c-49fa-802a-36f7013c892a",
+  "mv": 9,
+  "rating": "bad",
+  "reason": "A 4/5 flier with an irrelevant counter ability is worse than a 9/9."
+ },
+ {
+  "name": "Nebula Dragon",
+  "oracle_id": "724b4a59-9c69-4f2b-a436-72183c62f1ff",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "A 4/4 flier with a 3-damage ETB is a useful 2-for-1 but a 7/7 is still sturdier, roughly even."
+ },
+ {
+  "name": "Flight of Equenauts",
+  "oracle_id": "5212e707-b487-46b6-aa51-cea3be8cbe00",
+  "mv": 8,
+  "rating": "bad",
+  "reason": "A 4/5 flier is clearly worse than an 8/8."
+ },
+ {
+  "name": "The Borg Queen",
+  "oracle_id": "b03d6bc2-d9f1-4d03-b1b3-77993bec6547",
+  "mv": 7,
+  "rating": "good",
+  "reason": "Exiles their whole land-only library so they lose at their next draw, and it is also a 6/6 artifact, far better than a 7/7."
+ },
+ {
+  "name": "Furnace Dragon",
+  "oracle_id": "13d92af9-a6e2-4847-b2e9-179fe0cc840e",
+  "mv": 9,
+  "rating": "bad",
+  "reason": "A 5/5 flier whose cast-only ETB never happens is worse than a 9/9."
+ },
+ {
+  "name": "Knight of the Last Breath",
+  "oracle_id": "67791323-bf21-4c72-bf57-32197d3d5775",
+  "mv": 7,
+  "rating": "bad",
+  "reason": "A 4/4 whose afterlife only pays off on death is clearly weaker than a 7/7 and its sacrifice ability has no nontoken fodder."
+ },
+ {
+  "name": "Leonardo, Worldly Warrior",
+  "oracle_id": "94dcbcc0-6941-4e8c-8741-4b47ae231eba",
+  "mv": 8,
+  "rating": "decent",
+  "reason": "A 5/5 double striker deals 10 and kills most blockers first, roughly even with an 8/8."
+ },
+ {
+  "name": "Konda, Lord of Eiganjo",
+  "oracle_id": "efea2342-bb24-472a-acfb-1b9e012af91b",
+  "mv": 7,
+  "rating": "good",
+  "reason": "A 3/3 vigilance indestructible with bushido 5 is effectively an 8/8 in combat that can't die to damage, better than a 7/7."
+ },
+ {
+  "name": "Ith, High Arcanist",
+  "oracle_id": "eb933723-b879-44c8-bbc8-d8c84ce5ab12",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "A 3/5 vigilance whose tap neutralizes an attacker each turn is a strong defender but a weak body, roughly even with a 7/7."
+ },
+ {
+  "name": "The Wondrous Architect",
+  "oracle_id": "dec02f68-8094-4d02-92fa-d3470277a348",
+  "mv": 7,
+  "rating": "bad",
+  "reason": "A 2/2 whose random artifact is mostly junk is clearly worse than a 7/7."
+ },
+ {
+  "name": "Black Dragon",
+  "oracle_id": "ad804712-18ba-49d7-9af2-4361edaa6cf8",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "A 4/4 flier with a -3/-3 ETB picks off a small creature but is still smaller than a 7/7, roughly even."
+ },
+ {
+  "name": "Gigantomancer",
+  "oracle_id": "c4b5567a-f195-4638-94b5-0b933dba1850",
+  "mv": 8,
+  "rating": "decent",
+  "reason": "A 1/1 that makes any creature a 7/7 for one mana is flexible and fragile, roughly even with an 8/8."
+ },
+ {
+  "name": "Vision, Spectral Synthezoid",
+  "oracle_id": "1a44261a-2b6a-45dc-91a4-b2eb219ba6fb",
+  "mv": 8,
+  "rating": "bad",
+  "reason": "A 2/5 flier with a useless cast ability is far worse than an 8/8."
+ },
+ {
+  "name": "Captain Marvel, Apex Avenger",
+  "oracle_id": "6d86d783-7116-4426-8c0f-718c2d904887",
+  "mv": 7,
+  "rating": "good",
+  "reason": "A 4/4 flying double striker with indestructible deals 8 in the air each turn and cannot die to damage, far better than a 7/7."
+ },
+ {
+  "name": "Pentavus",
+  "oracle_id": "1c0d4f28-2494-45b0-acb8-921fee602c01",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "A 5/5 that can spend mana to split into flying 1/1s is flexible, roughly even with a 7/7."
+ },
+ {
+  "name": "Ore-Scale Guardian",
+  "oracle_id": "c4224ae5-4807-45cb-bd4b-70f2c0d9d9f4",
+  "mv": 7,
+  "rating": "bad",
+  "reason": "A 4/4 flier with haste is mostly just an evasive 4/4, worse than a 7/7."
+ },
+ {
+  "name": "Emeria Shepherd",
+  "oracle_id": "473da1b6-232b-4428-a66d-30262246b47a",
+  "mv": 7,
+  "rating": "bad",
+  "reason": "A 4/4 flier whose landfall recursion has nothing to return is worse than a 7/7."
+ },
+ {
+  "name": "Tidespout Tyrant",
+  "oracle_id": "331b44e4-cf08-44f4-8afd-a7374e5dc5ed",
+  "mv": 8,
+  "rating": "bad",
+  "reason": "A 5/5 flier whose cast trigger never fires is worse than an 8/8."
+ },
+ {
+  "name": "Shadow Puppeteers",
+  "oracle_id": "0a570fdb-2104-4592-b158-5b5d88f1d087",
+  "mv": 7,
+  "rating": "good",
+  "reason": "Three evasive bodies that attack as 4/4 Dragons (12 flying damage) plus ward beat a vanilla 7/7."
+ },
+ {
+  "name": "Battering Wurm",
+  "oracle_id": "fdcfa49a-70ed-48a4-b424-527a1698fd85",
+  "mv": 7,
+  "rating": "bad",
+  "reason": "A 4/3 whose evasion only stops smaller creatures is clearly worse than a 7/7."
+ },
+ {
+  "name": "Licia, Sanguine Tribune",
+  "oracle_id": "57170e91-6ebe-4b14-bf56-96d8cf6a4d03",
+  "mv": 8,
+  "rating": "good",
+  "reason": "A 4/4 first strike lifelinker that becomes 7/7 for 5 life and keeps growing each turn beats a vanilla 8/8."
+ },
+ {
+  "name": "Monet, Sensei of the Sewers",
+  "oracle_id": "29690252-2136-4990-af75-8393eaff72cb",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "A 4/4 plus four 1/1 turtles is a wide board but small individual bodies, roughly even with a 7/7."
+ },
+ {
+  "name": "Thought Monitor",
+  "oracle_id": "9deded8b-cec4-4ede-a50b-131404d456d4",
+  "mv": 7,
+  "rating": "bad",
+  "reason": "A 2/2 flier whose draw is only lands is clearly worse than a 7/7."
+ },
+ {
+  "name": "Hearthcage Giant",
+  "oracle_id": "7e523d42-c7d8-47d1-8874-230920f03345",
+  "mv": 8,
+  "rating": "decent",
+  "reason": "A 5/5 plus two 3/1 Elementals is more total power but fragile, roughly even with an 8/8."
+ },
+ {
+  "name": "Puresteel Angel",
+  "oracle_id": "be58eb0f-97c9-4b16-af86-d76bf85996d8",
+  "mv": 8,
+  "rating": "good",
+  "reason": "A 4/4 flying indestructible blocks all day and hits in the air, plus an extra-life emblem, better than an 8/8."
+ },
+ {
+  "name": "Blast-Furnace Hellkite",
+  "oracle_id": "c13079d5-6749-43e5-a8ee-ef3af31ff679",
+  "mv": 9,
+  "rating": "good",
+  "reason": "A 5/5 flying double striker that gives all your attackers double strike beats a vanilla 9/9."
+ },
+ {
+  "name": "Gabriel Angelfire",
+  "oracle_id": "e8521fdf-0896-4747-8c66-ea3bb69eb876",
+  "mv": 7,
+  "rating": "bad",
+  "reason": "A 4/4 that picks flying or first strike each turn is still just a 4/4 with a keyword, worse than a 7/7."
+ },
+ {
+  "name": "Triskelavus",
+  "oracle_id": "e958f7bf-3011-4175-b467-ca225a9b7ad2",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "A 4/4 flier whose counters convert into flying pingers is flexible but small, roughly even with a 7/7."
+ },
+ {
+  "name": "Pus Kami",
+  "oracle_id": "9b2471d4-2821-4220-becc-94bebfdc456f",
+  "mv": 7,
+  "rating": "good",
+  "reason": "A 3/3 that can destroy a nonblack creature for B at instant speed answers their best creature, better than a 7/7."
+ },
+ {
+  "name": "Gandalf, Shadow's Foe",
+  "oracle_id": "6760d7d1-098e-4131-8824-53e5427d047b",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "Starts around 6/7 vigilance from flickering lands and grows with every land drop, roughly even with a 7/7."
+ },
+ {
+  "name": "Filigree Angel",
+  "oracle_id": "4a261c42-825d-4965-8ea7-80d50c43474e",
+  "mv": 8,
+  "rating": "bad",
+  "reason": "A 4/4 flier with only minor lifegain is clearly worse than an 8/8."
+ },
+ {
+  "name": "Primoc Escapee",
+  "oracle_id": "28a1e053-eb14-4fbf-afd1-bfb6117a839a",
+  "mv": 7,
+  "rating": "bad",
+  "reason": "A 4/4 flier with only an irrelevant cycling ability is worse than a 7/7."
+ },
+ {
+  "name": "Bladewing the Risen",
+  "oracle_id": "c22cc70a-9533-4bfc-b3ce-b2d43a73f0c1",
+  "mv": 7,
+  "rating": "bad",
+  "reason": "A 4/4 flier whose ETB and pump are mostly irrelevant is worse than a 7/7."
+ },
+ {
+  "name": "Havoc Eater",
+  "oracle_id": "769c511c-37ce-4a9d-85f8-1ba91c2daf82",
+  "mv": 7,
+  "rating": "good",
+  "reason": "A 3/3 flier that gets counters equal to the goaded creature's power becomes a huge flier, far better than a 7/7."
+ },
+ {
+  "name": "Hornet Queen",
+  "oracle_id": "3b1f8108-6911-49e9-8f78-f950bb58cb6c",
+  "mv": 7,
+  "rating": "good",
+  "reason": "Five flying deathtouch bodies hold off or kill any big creature, far better than a 7/7."
+ },
+ {
+  "name": "Tarkiran Towelsbane",
+  "oracle_id": "a02b97ea-7bb9-45af-84d1-bbe9a62bb253",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "A 2/2 plus five 1/1 Rebels gives a wide board and lifegain but small bodies, roughly even with a 7/7."
+ },
+ {
+  "name": "Sandstone Oracle",
+  "oracle_id": "850e2dbd-b904-41b9-8ffe-0aa562837bde",
+  "mv": 7,
+  "rating": "bad",
+  "reason": "A 4/4 flier with lands-only card draw is worse than a 7/7."
+ },
+ {
+  "name": "Sunderflock",
+  "oracle_id": "c01b221f-3993-43ab-8cde-b42fb344e2a7",
+  "mv": 9,
+  "rating": "bad",
+  "reason": "A 5/5 flier whose bounce ETB needs a cast is worse than a 9/9."
+ },
+ {
+  "name": "Angrath's Marauders",
+  "oracle_id": "2d4976d4-649c-4d42-ac5a-ada4b46a480c",
+  "mv": 7,
+  "rating": "good",
+  "reason": "Doubles all damage from every source you control, so every creature hits twice as hard, better than a 7/7."
+ },
+ {
+  "name": "Hollow Marauder",
+  "oracle_id": "1a4075f3-6c18-4cbe-99e0-f403dd78a7b0",
+  "mv": 7,
+  "rating": "bad",
+  "reason": "A 4/2 flier with a lands-only ETB is clearly worse than a 7/7."
+ },
+ {
+  "name": "Shattered Seraph",
+  "oracle_id": "92eae6af-b915-4eb8-93c4-527f732bb712",
+  "mv": 7,
+  "rating": "bad",
+  "reason": "A 4/4 flier with minor lifegain is worse than a 7/7."
+ },
+ {
+  "name": "Kylox, Visionary Inventor",
+  "oracle_id": "37f6bbb8-2136-4f03-966c-85d72180e71f",
+  "mv": 7,
+  "rating": "bad",
+  "reason": "A 4/4 menace haste body whose attack trigger finds only lands is worse than a 7/7."
+ },
+ {
+  "name": "Emergent Woodwurm",
+  "oracle_id": "a74e41b4-6284-453c-a586-d575735dca65",
+  "mv": 7,
+  "rating": "good",
+  "reason": "Enters as a 7/7 that puts a free land onto the battlefield with each attack, better than a vanilla 7/7."
+ },
+ {
+  "name": "Iridescent Angel",
+  "oracle_id": "28fa9211-96bb-4fef-81bf-8f58114a8df7",
+  "mv": 7,
+  "rating": "good",
+  "reason": "A 4/4 flier with protection from each color is nearly untouchable and unblockable by colored creatures, far better than a 7/7."
+ },
+ {
+  "name": "Kamahl, Heart of Krosa",
+  "oracle_id": "343fd080-c2c2-4dcd-84dd-c065addbaebe",
+  "mv": 8,
+  "rating": "good",
+  "reason": "Gives the whole team +3/+3 and trample every combat, far better than an 8/8."
+ },
+ {
+  "name": "Seraph of the Suns",
+  "oracle_id": "8354b70e-43fc-4581-bb53-b913335bf460",
+  "mv": 7,
+  "rating": "good",
+  "reason": "A 4/4 flying indestructible attacker and blocker that cannot die to damage beats a vanilla 7/7."
+ },
+ {
+  "name": "Phantom Nishoba",
+  "oracle_id": "e43e06fb-52b7-4f38-8fac-f31973b043f7",
+  "mv": 7,
+  "rating": "good",
+  "reason": "A 7/7 trampler that gains life on all damage and only loses one counter per damage instance beats a vanilla 7/7."
+ },
+ {
+  "name": "Cavern-Hoard Dragon",
+  "oracle_id": "939e8448-013a-4aef-9a92-7c883a77a1a0",
+  "mv": 9,
+  "rating": "decent",
+  "reason": "A 6/6 flying trample haste hits right away for 6 but is smaller than a 9/9, roughly even."
+ }
+]

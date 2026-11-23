@@ -1,0 +1,994 @@
+[
+ {
+  "name": "Avatar of Woe",
+  "oracle_id": "2da5aa33-3794-4f83-936c-9d8640833d86",
+  "mv": 8,
+  "body": "bad",
+  "rating": "good",
+  "reason": "Body 6/5=11 vs 16 is bad; fear and repeatable tap-destroy each move it up"
+ },
+ {
+  "name": "Drogskol Reaver",
+  "oracle_id": "68175b49-f1e6-4b34-aad9-20d61a43d427",
+  "mv": 7,
+  "body": "bad",
+  "rating": "good",
+  "reason": "Body 3/5=8 vs 14 is bad; flying plus double strike/lifelink move it up twice"
+ },
+ {
+  "name": "Ulamog's Crusher",
+  "oracle_id": "597bce51-af89-4d13-9a97-667b4f4f4694",
+  "mv": 8,
+  "body": "decent",
+  "rating": "good",
+  "reason": "Body 8/8 is decent; annihilator 2 moves it up"
+ },
+ {
+  "name": "Craterhoof Behemoth",
+  "oracle_id": "8c52bd39-0586-48ca-b263-17210cf9feb6",
+  "mv": 8,
+  "body": "bad",
+  "rating": "decent",
+  "reason": "Body 5/5=10 vs 16 is bad; haste plus ETB team pump moves it up one"
+ },
+ {
+  "name": "Arcbound Overseer",
+  "oracle_id": "d57eb294-9707-4f93-82ad-b22d5f68c6c9",
+  "mv": 8,
+  "body": "bad",
+  "rating": "decent",
+  "reason": "Modular 6 makes it 6/6=12 vs 16, bad; upkeep self-growth moves it up"
+ },
+ {
+  "name": "Nurturing Bristleback",
+  "oracle_id": "d33509d6-9d0c-4248-bb6d-0a9b7712f3a0",
+  "mv": 7,
+  "body": "bad",
+  "rating": "bad",
+  "reason": "Body 5/5=10 vs 14 is bad; one extra 3/3 is not several bodies"
+ },
+ {
+  "name": "Scion of Darkness",
+  "oracle_id": "bd940cab-d23a-44bf-ab96-8aa1dcd3f0ff",
+  "mv": 8,
+  "body": "bad",
+  "rating": "bad",
+  "reason": "Body 6/6=12 vs 16 is bad; reanimation only sees land graveyards"
+ },
+ {
+  "name": "Hoverguard Sweepers",
+  "oracle_id": "853ef032-a2f7-4e6b-a210-03e96855d062",
+  "mv": 8,
+  "body": "bad",
+  "rating": "good",
+  "reason": "Body 5/6=11 vs 16 is bad; flying and ETB bounce of two tokens (removal) move it up twice"
+ },
+ {
+  "name": "Nebula Dragon",
+  "oracle_id": "724b4a59-9c69-4f2b-a436-72183c62f1ff",
+  "mv": 7,
+  "body": "bad",
+  "rating": "good",
+  "reason": "Body 4/4=8 vs 14 is bad; flying and ETB 3 damage move it up twice"
+ },
+ {
+  "name": "Rootbreaker Wurm",
+  "oracle_id": "d3edbb47-6892-4853-badc-cc01499d4e55",
+  "mv": 7,
+  "body": "decent",
+  "rating": "decent",
+  "reason": "Body 6/6=12 vs 14 is decent; trample is one minor keyword"
+ },
+ {
+  "name": "Archfiend of Despair",
+  "oracle_id": "9c36760b-57c5-488b-afc9-ef141942c6ab",
+  "mv": 8,
+  "body": "bad",
+  "rating": "good",
+  "reason": "Body 6/6=12 vs 16 is bad; flying and the life-loss doubling engine move it up twice"
+ },
+ {
+  "name": "Aetherwind Basker",
+  "oracle_id": "d9ec9a4f-0644-47c5-bc09-1201d5251bde",
+  "mv": 7,
+  "body": "decent",
+  "rating": "decent",
+  "reason": "Body 7/7=14 is decent; trample and energy pump are minor"
+ },
+ {
+  "name": "Chromium, the Mutable",
+  "oracle_id": "58d8ff36-4a4d-40e0-b812-3d23b2c7606a",
+  "mv": 7,
+  "body": "decent",
+  "rating": "good",
+  "reason": "Body 7/7=14 is decent; flying moves it up and the discard-for-hexproof ability adds more"
+ },
+ {
+  "name": "Chaos Maw",
+  "oracle_id": "04f0c489-3d1e-4ee4-a0ab-7983ae643ecb",
+  "mv": 7,
+  "body": "decent",
+  "rating": "decent",
+  "reason": "Body 6/6=12 vs 14 is decent; ETB 3 damage sweep hits your side too, offsetting its upside"
+ },
+ {
+  "name": "Molderhulk",
+  "oracle_id": "a6fa840a-817c-4e84-9dd3-d28a011f2214",
+  "mv": 9,
+  "body": "bad",
+  "rating": "bad",
+  "reason": "Body 6/6=12 vs 18 is bad; land-return ETB is minor"
+ },
+ {
+  "name": "Shard of the Nightbringer",
+  "oracle_id": "eedd5a17-d0fe-4a13-8f2c-f343bfa43f92",
+  "mv": 8,
+  "body": "decent",
+  "rating": "good",
+  "reason": "Body 8/8=16 is decent; flying moves it up and the drain needs a cast"
+ },
+ {
+  "name": "Aven Fateshaper",
+  "oracle_id": "739d93c4-8d7b-4a54-bb6e-1d283e333392",
+  "mv": 7,
+  "body": "bad",
+  "rating": "decent",
+  "reason": "Body 4/5=9 vs 14 is bad; flying moves it up"
+ },
+ {
+  "name": "Giant Ankheg",
+  "oracle_id": "ca905672-50c2-4e19-9d08-2d3f8e3debfd",
+  "mv": 8,
+  "body": "decent",
+  "rating": "good",
+  "reason": "Body 8/8=16 is decent; ward 2 plus team trample/ward moves it up"
+ },
+ {
+  "name": "Hyperion, Supreme Hero",
+  "oracle_id": "4f4a5966-3713-45c7-acc2-9ddb4ff73eab",
+  "mv": 7,
+  "body": "decent",
+  "rating": "good",
+  "reason": "Body 7/7=14 is decent; flying and damage prevention move it up"
+ },
+ {
+  "name": "Hatchery Spider",
+  "oracle_id": "d1950094-2cc9-48ce-ae1a-0ae78ba252c1",
+  "mv": 7,
+  "body": "decent",
+  "rating": "decent",
+  "reason": "Body 5/7=12 vs 14 is decent; reach is minor and the cast trigger never happens"
+ },
+ {
+  "name": "Boulderbranch Golem",
+  "oracle_id": "82caf3e2-da42-4851-b4db-546e2403c4bf",
+  "mv": 7,
+  "body": "bad",
+  "rating": "bad",
+  "reason": "Body 6/5=11 vs 14 is bad; lifegain ETB is minor"
+ },
+ {
+  "name": "Angel of the Ruins",
+  "oracle_id": "14878a5f-7983-4133-a1a7-9d539531e092",
+  "mv": 7,
+  "body": "decent",
+  "rating": "good",
+  "reason": "Body 5/7=12 is decent; flying and ETB exile of artifacts move it up"
+ },
+ {
+  "name": "Myr Enforcer",
+  "oracle_id": "2d8e1054-654f-42e8-8c29-12c3cf13a3eb",
+  "mv": 7,
+  "body": "bad",
+  "rating": "bad",
+  "reason": "Body 4/4=8 vs 14 is bad; no meaningful ability"
+ },
+ {
+  "name": "Shard of the Void Dragon",
+  "oracle_id": "d04d2434-121e-4420-abfc-fa21ad5577c3",
+  "mv": 7,
+  "body": "decent",
+  "rating": "good",
+  "reason": "Body 7/7=14 is decent; flying and attack-trigger edict move it up"
+ },
+ {
+  "name": "Bloodfire Colossus",
+  "oracle_id": "cc59e28a-eda3-468c-a31b-73e4b615f953",
+  "mv": 8,
+  "body": "bad",
+  "rating": "decent",
+  "reason": "Body 6/6=12 vs 16 is bad; optional sacrifice sweep for 6 moves it up"
+ },
+ {
+  "name": "Duskdale Wurm",
+  "oracle_id": "aba4e290-b597-4c93-b3dd-745ca45ad72d",
+  "mv": 7,
+  "body": "decent",
+  "rating": "decent",
+  "reason": "Body 7/7=14 is decent; only trample"
+ },
+ {
+  "name": "Delraich",
+  "oracle_id": "38f9e766-a2ad-437b-a38c-d6f3ffd261fb",
+  "mv": 7,
+  "body": "decent",
+  "rating": "decent",
+  "reason": "Body 6/6=12 vs 14 is decent; trample is minor"
+ },
+ {
+  "name": "Gigantomancer",
+  "oracle_id": "c4b5567a-f195-4638-94b5-0b933dba1850",
+  "mv": 8,
+  "body": "bad",
+  "rating": "decent",
+  "reason": "Body 1/1 is bad; repeatable cheap set-to-7/7 ability moves it up"
+ },
+ {
+  "name": "Celestial Force",
+  "oracle_id": "8add6996-6c5c-4aa2-93d4-a39efcfd22b2",
+  "mv": 8,
+  "body": "decent",
+  "rating": "decent",
+  "reason": "Body 7/7=14 vs 16 is decent; lifegain is minor"
+ },
+ {
+  "name": "Ancient Brontodon",
+  "oracle_id": "745be03c-69dc-4239-a5e7-38587b56eac0",
+  "mv": 8,
+  "body": "decent",
+  "rating": "decent",
+  "reason": "Body 9/9=18 is decent; vanilla"
+ },
+ {
+  "name": "Silverclad Ferocidons",
+  "oracle_id": "b3aa5889-0d98-4a8c-a8b1-ada1e9b169e1",
+  "mv": 7,
+  "body": "decent",
+  "rating": "good",
+  "reason": "Body 8/5=13 is decent; enrage forces an edict whenever it is damaged"
+ },
+ {
+  "name": "Angel of Despair",
+  "oracle_id": "02520741-d7f0-46e6-acbe-010b65fc24c0",
+  "mv": 7,
+  "body": "bad",
+  "rating": "good",
+  "reason": "Body 5/5=10 vs 14 is bad; flying and ETB destroy permanent move it up twice"
+ },
+ {
+  "name": "Accomplished Automaton",
+  "oracle_id": "f5af0d1b-531e-4053-848a-5e0fa1022f9a",
+  "mv": 7,
+  "body": "decent",
+  "rating": "decent",
+  "reason": "Body 5/7=12 vs 14 is decent; fabricate 1 is minor"
+ },
+ {
+  "name": "Koma, World-Eater",
+  "oracle_id": "1ebf2142-f171-40cd-8143-15f50084b707",
+  "mv": 7,
+  "body": "good",
+  "rating": "good",
+  "reason": "Body 8/12=20 vs 14 is good; already at the cap"
+ },
+ {
+  "name": "Benthic Anomaly",
+  "oracle_id": "c12e2563-4ad4-4637-b9ae-72f23cca31d8",
+  "mv": 7,
+  "body": "decent",
+  "rating": "decent",
+  "reason": "Body 7/8=15 vs 14 is decent; cast trigger never happens"
+ },
+ {
+  "name": "Pursued Whale",
+  "oracle_id": "6de2d53c-06e3-4c56-a5cf-c9cb2db42527",
+  "mv": 7,
+  "body": "decent",
+  "rating": "decent",
+  "reason": "Body 8/8=16 vs 14 is decent; the opponent's forced-attacking 1/1 roughly offsets"
+ },
+ {
+  "name": "Karrthus, Tyrant of Jund",
+  "oracle_id": "242dfae4-504c-45d4-9a49-f7ab515fd23a",
+  "mv": 7,
+  "body": "decent",
+  "rating": "good",
+  "reason": "Body 7/7=14 is decent; flying with haste and steal-all-Dragons ETB move it up"
+ },
+ {
+  "name": "Quarry Colossus",
+  "oracle_id": "ad5e2208-df68-4119-b225-a7c133b70359",
+  "mv": 7,
+  "body": "bad",
+  "rating": "decent",
+  "reason": "Body 5/6=11 vs 14 is bad; ETB tuck of a creature is removal and moves it up"
+ },
+ {
+  "name": "Battle Myrsphere",
+  "oracle_id": "d058d075-9b5e-4ff5-b95f-cc8ab315d90d",
+  "mv": 7,
+  "body": "bad",
+  "rating": "bad",
+  "reason": "Body 4/7=11 vs 14 is bad; battle ETB does nothing useful"
+ },
+ {
+  "name": "Charnelhoard Wurm",
+  "oracle_id": "4a430fa3-e693-424b-9981-d7d8193445e3",
+  "mv": 7,
+  "body": "decent",
+  "rating": "decent",
+  "reason": "Body 6/6=12 vs 14 is decent; trample and land graveyard return are minor"
+ },
+ {
+  "name": "Body of Jukai",
+  "oracle_id": "90d33e75-17bd-4fc9-82f5-eff254135df5",
+  "mv": 9,
+  "body": "bad",
+  "rating": "bad",
+  "reason": "Body 8/5=13 vs 18 is bad; trample and soulshift are minor"
+ },
+ {
+  "name": "Ultra Magnus, Tactician // Ultra Magnus, Armored Carrier",
+  "oracle_id": "48e913c0-efeb-47f5-9dcb-b795751e6b6d",
+  "mv": 7,
+  "body": "decent",
+  "rating": "decent",
+  "reason": "Body 7/7=14 is decent; ward 2 is marginal and the hand-cheat trigger finds only lands"
+ },
+ {
+  "name": "Phage the Untouchable",
+  "oracle_id": "09d01406-b529-4c3b-900e-d8c889a4c400",
+  "mv": 7,
+  "body": "bad",
+  "rating": "bad",
+  "reason": "Phage: you lose the game when it enters not cast from hand"
+ },
+ {
+  "name": "Hamletback Goliath",
+  "oracle_id": "ae45b04e-c52d-45e1-a752-0b76f64d7c8d",
+  "mv": 7,
+  "body": "decent",
+  "rating": "good",
+  "reason": "Body 6/6=12 vs 14 is decent; grows by the power of every creature that enters"
+ },
+ {
+  "name": "Darksteel Splicer",
+  "oracle_id": "63a0f0a2-bafc-4cd0-a4ed-42ce58cd3e9b",
+  "mv": 7,
+  "body": "bad",
+  "rating": "bad",
+  "reason": "Body 1/1 is bad; a single indestructible 3/3 golem is not several bodies"
+ },
+ {
+  "name": "Cavern-Hoard Dragon",
+  "oracle_id": "939e8448-013a-4aef-9a92-7c883a77a1a0",
+  "mv": 9,
+  "body": "bad",
+  "rating": "decent",
+  "reason": "Body 6/6=12 vs 18 is bad; flying plus haste evasion moves it up one"
+ },
+ {
+  "name": "Khalni Hydra",
+  "oracle_id": "d4649dd8-9a30-4f7e-8b9d-8edee8b2dbd7",
+  "mv": 8,
+  "body": "decent",
+  "rating": "decent",
+  "reason": "Body 8/8=16 vs 16 is decent; only trample"
+ },
+ {
+  "name": "The Balrog, Durin's Bane",
+  "oracle_id": "d113af33-d75d-44e4-a8dc-31f8984edc42",
+  "mv": 7,
+  "body": "decent",
+  "rating": "good",
+  "reason": "Body 7/5=12 vs 14 is decent; haste with legendary-only blocking moves it up and dies-trigger removal adds"
+ },
+ {
+  "name": "Ghalta the Unstoppable",
+  "oracle_id": "8e5ea773-a60b-4502-9db5-ce93fa61cc89",
+  "mv": 9,
+  "body": "decent",
+  "rating": "decent",
+  "reason": "Body 8/8=16 vs 18 is decent; trample and team trample are minor"
+ },
+ {
+  "name": "Caller of the Pack",
+  "oracle_id": "3b6cbd2a-02ba-4afb-a081-0f25d830a8ee",
+  "mv": 7,
+  "body": "decent",
+  "rating": "decent",
+  "reason": "Body 8/6=14 is decent; trample is minor and myriad needs extra opponents"
+ },
+ {
+  "name": "Gargadon",
+  "oracle_id": "73f808f0-3d56-46c9-967b-d452bb3611af",
+  "mv": 7,
+  "body": "decent",
+  "rating": "decent",
+  "reason": "Body 7/5=12 vs 14 is decent; trample only, suspend irrelevant"
+ },
+ {
+  "name": "Sphinx of the Steel Wind",
+  "oracle_id": "1c96772b-463c-4655-836b-cf6e9dc6319f",
+  "mv": 8,
+  "body": "bad",
+  "rating": "good",
+  "reason": "Body 6/6=12 vs 16 is bad; flying, first strike, vigilance, lifelink and protection move it up"
+ },
+ {
+  "name": "Tsabo Tavoc",
+  "oracle_id": "f98f1f71-99ec-4ffb-9d8e-acbab173f972",
+  "mv": 7,
+  "body": "bad",
+  "rating": "bad",
+  "reason": "Body 7/4=11 vs 14 is bad; legendary-only protection and removal rarely matter"
+ },
+ {
+  "name": "Benthicore",
+  "oracle_id": "68eb3566-c74d-42a6-89a6-b468677fc485",
+  "mv": 7,
+  "body": "bad",
+  "rating": "decent",
+  "reason": "Body 5/5=10 vs 14 is bad; two extra 1/1 bodies and shroud untap move it up"
+ },
+ {
+  "name": "Roving Keep",
+  "oracle_id": "6a88784c-d3be-4076-83eb-895cc1b50947",
+  "mv": 7,
+  "body": "decent",
+  "rating": "bad",
+  "reason": "Body 5/7=12 is decent; defender needing 7 mana to attack sends it to bad"
+ },
+ {
+  "name": "Graaz, Unstoppable Juggernaut",
+  "oracle_id": "aebfdcc0-c5b9-4737-8498-764a5021b087",
+  "mv": 8,
+  "body": "bad",
+  "rating": "bad",
+  "reason": "Body 7/5=12 vs 16 is bad; forcing your other creatures to 5/3 attackers is net negative"
+ },
+ {
+  "name": "Thing from the Deep",
+  "oracle_id": "9542bd7f-bb99-4b59-a4e3-b88ed9f798bf",
+  "mv": 9,
+  "body": "decent",
+  "rating": "bad",
+  "reason": "Body 9/9=18 is decent; attacking costs an Island sacrifice, a real drawback"
+ },
+ {
+  "name": "Stonehoof Chieftain",
+  "oracle_id": "241d00bf-3301-4385-b559-d50565603dcc",
+  "mv": 8,
+  "body": "decent",
+  "rating": "good",
+  "reason": "Body 8/8=16 is decent; trample plus indestructible and team grant move it up"
+ },
+ {
+  "name": "Gargantuan Leech",
+  "oracle_id": "073f12d1-eaa1-4d08-bc1d-b216a3dc0c67",
+  "mv": 8,
+  "body": "bad",
+  "rating": "bad",
+  "reason": "Body 5/5=10 vs 16 is bad; lifelink is one minor keyword"
+ },
+ {
+  "name": "Sphinx of the Second Sun",
+  "oracle_id": "516101be-be39-4d84-8fee-d8a79930dd0a",
+  "mv": 8,
+  "body": "bad",
+  "rating": "decent",
+  "reason": "Body 6/6=12 vs 16 is bad; flying moves it up and the extra phase is marginal"
+ },
+ {
+  "name": "Inspired Sphinx",
+  "oracle_id": "61cceb14-9568-4a5e-9b56-07afa6407df2",
+  "mv": 7,
+  "body": "bad",
+  "rating": "good",
+  "reason": "Body 5/5=10 vs 14 is bad; flying and repeatable thopter making move it up twice"
+ },
+ {
+  "name": "Depthshaker Titan",
+  "oracle_id": "23bf0648-7097-41df-a539-1d36ac42cf9c",
+  "mv": 7,
+  "body": "bad",
+  "rating": "decent",
+  "reason": "Body 5/5=10 vs 14 is bad; haste, trample and melee together move it up one"
+ },
+ {
+  "name": "Vine Kami",
+  "oracle_id": "e77923b9-7c72-4cc3-96dd-084908593a98",
+  "mv": 7,
+  "body": "bad",
+  "rating": "bad",
+  "reason": "Body 4/4=8 vs 14 is bad; menace is one minor keyword"
+ },
+ {
+  "name": "Skitterbeam Battalion",
+  "oracle_id": "ff1dd9c1-d1e5-49dd-b8b2-df3e4a41d3e5",
+  "mv": 9,
+  "body": "bad",
+  "rating": "decent",
+  "reason": "Body 4/4=8 vs 18 is bad; trample plus haste together move it up one"
+ },
+ {
+  "name": "Common Curve Filler",
+  "oracle_id": "acd0151b-bbf4-4f40-82d1-2fcdb0c09749#8",
+  "mv": 8,
+  "body": "decent",
+  "rating": "decent",
+  "reason": "Body 8/8=16 is decent; vanilla"
+ },
+ {
+  "name": "Thousand-legged Kami",
+  "oracle_id": "2f3bd1fc-387e-41b7-b19b-62dd9fbe2d10",
+  "mv": 8,
+  "body": "bad",
+  "rating": "bad",
+  "reason": "Body 6/6=12 vs 16 is bad; soulshift finds nothing"
+ },
+ {
+  "name": "Crowd Favorites",
+  "oracle_id": "1ead750f-14a6-4f25-9eb8-9472c2fdac35",
+  "mv": 7,
+  "body": "bad",
+  "rating": "decent",
+  "reason": "Body 4/4=8 vs 14 is bad; repeatable tap effect moves it up"
+ },
+ {
+  "name": "Chancellor of the Mulligan",
+  "oracle_id": "1260e17d-0a78-47e3-b1a6-5c1abe2a456a",
+  "mv": 7,
+  "body": "decent",
+  "rating": "decent",
+  "reason": "Body 7/7=14 is decent; menace is minor and drawing/mulligan only touch lands"
+ },
+ {
+  "name": "Inferno Project",
+  "oracle_id": "36d641d4-d3f5-4394-81d7-3209955a1628",
+  "mv": 7,
+  "body": "bad",
+  "rating": "bad",
+  "reason": "Enters with 0 counters (no instants/sorceries in graveyard) so it dies as a 0/0"
+ },
+ {
+  "name": "Lotleth Giant",
+  "oracle_id": "5e0bd136-e7e9-49f0-910b-a9fb0b9c481a",
+  "mv": 7,
+  "body": "bad",
+  "rating": "bad",
+  "reason": "Body 6/5=11 vs 14 is bad; its damage ETB counts zero creature cards"
+ },
+ {
+  "name": "Pearl Lake Ancient",
+  "oracle_id": "b7ae125c-955b-4cfd-9aeb-e6572c0d4d3d",
+  "mv": 7,
+  "body": "decent",
+  "rating": "decent",
+  "reason": "Body 6/7=13 vs 14 is decent; prowess and flash irrelevant"
+ },
+ {
+  "name": "Ridge Rannet",
+  "oracle_id": "562aaf81-e70a-401d-a638-bb7ce4f40626",
+  "mv": 7,
+  "body": "bad",
+  "rating": "bad",
+  "reason": "Body 6/4=10 vs 14 is bad; cycling does nothing"
+ },
+ {
+  "name": "Goliath Sphinx",
+  "oracle_id": "73115500-4468-43b3-9151-13e3da9050c5",
+  "mv": 7,
+  "body": "decent",
+  "rating": "good",
+  "reason": "Body 8/7=15 is decent; flying moves it up"
+ },
+ {
+  "name": "Silent-Blade Oni",
+  "oracle_id": "4f515250-0f1f-4fb7-aa75-b703b81ccd4a",
+  "mv": 7,
+  "body": "bad",
+  "rating": "bad",
+  "reason": "Body 6/5=11 vs 14 is bad; ninjutsu and spell-casting trigger find only lands"
+ },
+ {
+  "name": "Rhino, Barreling Brute",
+  "oracle_id": "9a6bf8a3-7640-4890-ac62-d5028f41978b",
+  "mv": 7,
+  "body": "decent",
+  "rating": "good",
+  "reason": "Body 6/7=13 is decent; vigilance, trample and haste together move it up"
+ },
+ {
+  "name": "Soul of Eternity",
+  "oracle_id": "4d211447-9f18-4d23-8f19-cdf6ad3c68ba",
+  "mv": 7,
+  "body": "good",
+  "rating": "good",
+  "reason": "Power and toughness equal your life total, typically about 20/20"
+ },
+ {
+  "name": "Lunar Avenger",
+  "oracle_id": "ab42fb8b-c463-45db-b71d-ed847c9abf1f",
+  "mv": 7,
+  "body": "bad",
+  "rating": "bad",
+  "reason": "Sunburst gives no counters when never cast, leaving a 2/2"
+ },
+ {
+  "name": "Plated Slagwurm",
+  "oracle_id": "4aec7624-e406-45a4-b2b6-2e8d29f6268a",
+  "mv": 7,
+  "body": "decent",
+  "rating": "good",
+  "reason": "Body 8/8=16 is decent; hexproof moves it up"
+ },
+ {
+  "name": "Shefet Archfiend",
+  "oracle_id": "06355d3f-a82d-4f12-a399-016a12824795",
+  "mv": 7,
+  "body": "bad",
+  "rating": "decent",
+  "reason": "Body 5/5=10 vs 14 is bad; flying moves it up, symmetric -2/-2 sweep offsets"
+ },
+ {
+  "name": "Skyshroud Behemoth",
+  "oracle_id": "77bee041-6f96-44e3-a18c-b52e508b9bdf",
+  "mv": 7,
+  "body": "good",
+  "rating": "decent",
+  "reason": "Body 10/10=20 is good; fading 2 kills it in a few turns, a real drawback"
+ },
+ {
+  "name": "Ebon Dragon",
+  "oracle_id": "12e4d2bd-83e9-4120-a2e8-0645c0ed2387",
+  "mv": 7,
+  "body": "bad",
+  "rating": "decent",
+  "reason": "Body 5/4=9 vs 14 is bad; flying moves it up and the land discard is minor"
+ },
+ {
+  "name": "Butcher of Malakir",
+  "oracle_id": "a85197ab-dc94-4b72-9716-8dbdbbe90ff8",
+  "mv": 7,
+  "body": "bad",
+  "rating": "good",
+  "reason": "Body 5/4=9 vs 14 is bad; flying and repeatable death-trigger edicts move it up twice"
+ },
+ {
+  "name": "Avacyn and Griselbrand",
+  "oracle_id": "9fddede8-927c-4dbc-a0fe-d47194c55e1a",
+  "mv": 8,
+  "body": "decent",
+  "rating": "good",
+  "reason": "Body 8/8=16 is decent; flying, vigilance, lifelink move it up"
+ },
+ {
+  "name": "V'Ger, the Intruder",
+  "oracle_id": "f50ec16b-13f5-4e20-ae09-9c7dee9d223b",
+  "mv": 7,
+  "body": "decent",
+  "rating": "good",
+  "reason": "Body 5/7=12 is decent; flying and repeatable -1/-0 or hand-look move it up"
+ },
+ {
+  "name": "Fallaji Dragon Engine",
+  "oracle_id": "dc8cca38-df2a-4cef-973c-a482505be66f",
+  "mv": 8,
+  "body": "bad",
+  "rating": "decent",
+  "reason": "Body 5/5=10 vs 16 is bad; flying moves it up, firebreathing is a mana sink"
+ },
+ {
+  "name": "Sky-Blessed Samurai",
+  "oracle_id": "dad767d4-e7d4-4fe0-8a18-bb434c5268eb",
+  "mv": 7,
+  "body": "bad",
+  "rating": "decent",
+  "reason": "Body 4/4=8 vs 14 is bad; flying moves it up"
+ },
+ {
+  "name": "Colossal Dreadmaw and Storm Crow",
+  "oracle_id": "6886e39a-4044-4c33-a94d-8144a6d1e624",
+  "mv": 7,
+  "body": "decent",
+  "rating": "good",
+  "reason": "Body 7/8=15 is decent; flying and trample move it up"
+ },
+ {
+  "name": "Common Curve Filler",
+  "oracle_id": "acd0151b-bbf4-4f40-82d1-2fcdb0c09749#9",
+  "mv": 9,
+  "body": "decent",
+  "rating": "decent",
+  "reason": "Body 9/9=18 is decent; vanilla"
+ },
+ {
+  "name": "Dusk Mangler",
+  "oracle_id": "74de3356-9779-40f9-9881-fe795a1d5bbd",
+  "mv": 7,
+  "body": "bad",
+  "rating": "decent",
+  "reason": "Body 5/4=9 vs 14 is bad; ETB edict, discard and 4 life loss move it up"
+ },
+ {
+  "name": "Murktide Regent",
+  "oracle_id": "7f993ac7-c2cd-413c-a106-2c051a77ebf6",
+  "mv": 7,
+  "body": "bad",
+  "rating": "decent",
+  "reason": "No counters from delve, so a 3/3; flying moves it up"
+ },
+ {
+  "name": "The Octopus Official",
+  "oracle_id": "3b110c44-aa85-48d6-b5cd-10b07ada43ac",
+  "mv": 8,
+  "body": "decent",
+  "rating": "good",
+  "reason": "Body 8/8=16 is decent; hexproof moves it up"
+ },
+ {
+  "name": "Ur-Drago",
+  "oracle_id": "537162d5-a2c2-4ad4-9fae-d2ec7a269dcc",
+  "mv": 7,
+  "body": "bad",
+  "rating": "bad",
+  "reason": "Body 4/4=8 vs 14 is bad; first strike is one minor keyword"
+ },
+ {
+  "name": "Ethersworn Sphinx",
+  "oracle_id": "71366469-04ea-4526-bf24-7abc02fdc5ab",
+  "mv": 9,
+  "body": "bad",
+  "rating": "decent",
+  "reason": "Body 4/4=8 vs 18 is bad; flying moves it up and cascade never happens"
+ },
+ {
+  "name": "Chancellor of the Forge",
+  "oracle_id": "0aedf049-db6b-420e-80e7-591ed38d4fba",
+  "mv": 7,
+  "body": "bad",
+  "rating": "decent",
+  "reason": "Body 5/5=10 vs 14 is bad; ETB goblin tokens (several bodies) move it up"
+ },
+ {
+  "name": "Ancient Brass Dragon",
+  "oracle_id": "7d79fb4e-2ca0-404a-9663-1f5abce6e733",
+  "mv": 7,
+  "body": "decent",
+  "rating": "good",
+  "reason": "Body 7/6=13 is decent; flying moves it up"
+ },
+ {
+  "name": "Ignition Team",
+  "oracle_id": "9edaadc9-6bbd-4727-9884-1c6b13c778bb",
+  "mv": 7,
+  "body": "decent",
+  "rating": "decent",
+  "reason": "Enters with counters equal to tapped lands (at least the 7 paid), about 7/7 or bigger"
+ },
+ {
+  "name": "Inkwell Leviathan",
+  "oracle_id": "dbdd0963-b395-4cb8-ad9a-ed85a3e9f2e5",
+  "mv": 9,
+  "body": "decent",
+  "rating": "good",
+  "reason": "Calibration: body 18 decent; shroud moves it up"
+ },
+ {
+  "name": "Fell Shepherd",
+  "oracle_id": "5fd78088-53db-453b-90a3-b8426b0a8269",
+  "mv": 7,
+  "body": "decent",
+  "rating": "decent",
+  "reason": "Body 8/6=14 is decent; sac-for-shrink ability is marginal and graveyard return finds nothing"
+ },
+ {
+  "name": "Blood Tyrant",
+  "oracle_id": "ac74bd52-a450-486f-8161-816fd8d966d0",
+  "mv": 7,
+  "body": "bad",
+  "rating": "good",
+  "reason": "Body 5/5=10 vs 14 is bad; flying plus a growing, life-draining engine move it up twice"
+ },
+ {
+  "name": "Avacyn, Angel of Hope",
+  "oracle_id": "216cb26e-8da9-478b-bfbc-8030f7adee72",
+  "mv": 8,
+  "body": "decent",
+  "rating": "good",
+  "reason": "Body 8/8=16 is decent; flying, indestructible and team indestructible move it up"
+ },
+ {
+  "name": "Sylvan Primordial",
+  "oracle_id": "52b88034-bf0f-4d29-b776-40ce421f1107",
+  "mv": 7,
+  "body": "decent",
+  "rating": "good",
+  "reason": "Body 6/8=14 is decent; ETB land destruction plus ramping moves it up"
+ },
+ {
+  "name": "Avenger of Zendikar",
+  "oracle_id": "4ba5b3f6-503b-43e6-b66e-4f8c55cffed7",
+  "mv": 7,
+  "body": "bad",
+  "rating": "good",
+  "reason": "Body 5/5=10 vs 14 is bad; many 0/1 plants that grow with landfall move it up twice"
+ },
+ {
+  "name": "Drakuseth, Maw of Flames",
+  "oracle_id": "060deaff-44d6-4f03-9568-bcb7add80255",
+  "mv": 7,
+  "body": "decent",
+  "rating": "good",
+  "reason": "Body 7/7=14 is decent; flying and attack-trigger 10 damage move it up"
+ },
+ {
+  "name": "Star Whale",
+  "oracle_id": "3e84d719-bb76-43a4-b61a-fee30c3aac68",
+  "mv": 8,
+  "body": "decent",
+  "rating": "good",
+  "reason": "Body 8/8=16 is decent; flying, vigilance and team ward move it up"
+ },
+ {
+  "name": "Dread Defiler",
+  "oracle_id": "ebdd0027-3340-459e-a598-dd416e76744f",
+  "mv": 7,
+  "body": "decent",
+  "rating": "decent",
+  "reason": "Body 6/8=14 is decent; graveyard-dependent ability does nothing"
+ },
+ {
+  "name": "Hellkite Igniter",
+  "oracle_id": "12aba1d4-477f-4d36-96bb-c3c7bbd51b75",
+  "mv": 7,
+  "body": "bad",
+  "rating": "decent",
+  "reason": "Body 5/5=10 vs 14 is bad; flying plus haste evasion moves it up one"
+ },
+ {
+  "name": "Gorex, the Tombshell",
+  "oracle_id": "04238d49-941e-4298-8ef6-8e8e723f4034",
+  "mv": 8,
+  "body": "bad",
+  "rating": "bad",
+  "reason": "Body 4/4=8 vs 16 is bad; deathtouch is minor and its exile card is never filled"
+ },
+ {
+  "name": "Platinum Angel",
+  "oracle_id": "b148578c-c0bf-4785-b97c-4b6f83028008",
+  "mv": 7,
+  "body": "bad",
+  "rating": "good",
+  "reason": "Body 4/4=8 vs 14 is bad; flying plus the can't-lose effect move it up twice"
+ },
+ {
+  "name": "Trolls of Tel-Jilad",
+  "oracle_id": "4478e843-fd25-4ad1-93f8-2dee605386fc",
+  "mv": 7,
+  "body": "bad",
+  "rating": "decent",
+  "reason": "Body 5/6=11 vs 14 is bad; repeatable regeneration for 2 moves it up"
+ },
+ {
+  "name": "Wolf Pack",
+  "oracle_id": "ec58a82f-8c78-4f88-90d5-e32d83be7a48",
+  "mv": 8,
+  "body": "bad",
+  "rating": "bad",
+  "reason": "Body 7/6=13 vs 16 is bad; damage-as-unblocked is one minor effect"
+ },
+ {
+  "name": "Overseer of the Damned",
+  "oracle_id": "c1f085ce-5b52-45b3-aef0-f77f36b3da36",
+  "mv": 7,
+  "body": "bad",
+  "rating": "good",
+  "reason": "Body 5/5=10 vs 14 is bad; flying and ETB destroy move it up twice"
+ },
+ {
+  "name": "Avatar of Will",
+  "oracle_id": "13aa88a0-4b47-4012-ba50-002e51e637cf",
+  "mv": 8,
+  "body": "bad",
+  "rating": "decent",
+  "reason": "Body 5/6=11 vs 16 is bad; flying moves it up"
+ },
+ {
+  "name": "Grim Poppet",
+  "oracle_id": "43e0dbaf-3c81-47e2-b0c2-364f7ac7295f",
+  "mv": 7,
+  "body": "bad",
+  "rating": "decent",
+  "reason": "Body 4/4 with three counters is a 1/1, bad; shrinking up to three creatures moves it up"
+ },
+ {
+  "name": "Ashen Rider",
+  "oracle_id": "455f66eb-3e33-4b51-9ec1-32288bdd3a68",
+  "mv": 8,
+  "body": "bad",
+  "rating": "good",
+  "reason": "Body 5/5=10 vs 16 is bad; flying and ETB/dies exile move it up twice"
+ },
+ {
+  "name": "Infernal Denizen",
+  "oracle_id": "2f33aced-c737-4b3c-ba25-aff7b340c2d7",
+  "mv": 8,
+  "body": "bad",
+  "rating": "bad",
+  "reason": "Body 5/7=12 vs 16 is bad; upkeep sacrifice of two Swamps is a hard cost and the steal ability only offsets it"
+ },
+ {
+  "name": "Chromescale Drake",
+  "oracle_id": "534eb5bd-1eb0-4a12-8e98-e964495aa7e9",
+  "mv": 9,
+  "body": "bad",
+  "rating": "decent",
+  "reason": "Body 3/4=7 vs 18 is bad; flying moves it up"
+ },
+ {
+  "name": "Cultivator Colossus",
+  "oracle_id": "4d8505d3-c8a1-4850-95d4-5ddb8ad49770",
+  "mv": 7,
+  "body": "good",
+  "rating": "good",
+  "reason": "Power and toughness equal your lands, large; ETB can chain-drop every land from hand"
+ },
+ {
+  "name": "Lord of the Pit",
+  "oracle_id": "ea152809-85a2-4fde-8251-3b1f267e4443",
+  "mv": 7,
+  "body": "decent",
+  "rating": "bad",
+  "reason": "Calibration: severe drawback, sacrifice a creature or take 7 each upkeep"
+ },
+ {
+  "name": "Bringer of the Green Dawn",
+  "oracle_id": "f0548af1-d1cc-44d1-b5a0-f013563f29de",
+  "mv": 9,
+  "body": "bad",
+  "rating": "decent",
+  "reason": "Body 5/5=10 vs 18 is bad; repeatable optional 3/3 beast making moves it up"
+ },
+ {
+  "name": "The Ur-Sphinx",
+  "oracle_id": "4a3fdb8e-4699-4bd9-84e6-3cc7fea0e1ef",
+  "mv": 9,
+  "body": "decent",
+  "rating": "good",
+  "reason": "Body 10/10=20 vs 18 is decent; flying moves it up"
+ },
+ {
+  "name": "It of the Horrid Swarm",
+  "oracle_id": "f4ad190a-6c82-4923-af54-b4cce8d6465f",
+  "mv": 8,
+  "body": "bad",
+  "rating": "bad",
+  "reason": "Body 4/4=8 vs 16 is bad; cast trigger never happens"
+ },
+ {
+  "name": "Famished Worldsire",
+  "oracle_id": "e7f53928-a4cc-41ed-877d-b72d786e77d9",
+  "mv": 8,
+  "body": "bad",
+  "rating": "good",
+  "reason": "0/0 body but devour lets you sacrifice lands for counters and the ETB fetches lands back; ward 3 moves it up"
+ },
+ {
+  "name": "Myojin of Cleansing Fire",
+  "oracle_id": "c7b088d6-031b-4e50-aa07-69f4fd26df79",
+  "mv": 8,
+  "body": "bad",
+  "rating": "bad",
+  "reason": "Body 4/6=10 vs 16 is bad; no divinity counter since it was not cast"
+ },
+ {
+  "name": "Fire Dragon",
+  "oracle_id": "349d8ef9-e07a-416f-a5b1-2c2be6bb322d",
+  "mv": 9,
+  "body": "bad",
+  "rating": "good",
+  "reason": "Body 6/6=12 vs 18 is bad; flying and ETB damage equal to Mountains move it up twice"
+ }
+]

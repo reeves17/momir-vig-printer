@@ -1,0 +1,800 @@
+[
+{
+"name": "Korvold, Gleeful Glutton",
+"oracle_id": "99e89098-bc55-4297-9407-ab9256b609da",
+"mv": 8,
+"rating": "decent",
+"reason": "4/4 flying trample haste, grows, but small for 8"
+},
+{
+"name": "Krang, Master Mind",
+"oracle_id": "52562194-4a97-40d2-aa73-7827f7834f2f",
+"mv": 8,
+"rating": "bad",
+"reason": "1/4 body needs artifacts"
+},
+{
+"name": "Lashweed Lurker",
+"oracle_id": "a7dd75bf-ecda-406c-baa2-8c051f138809",
+"mv": 8,
+"rating": "bad",
+"reason": "5/4 vanilla at MV8"
+},
+{
+"name": "Leonardo, Worldly Warrior",
+"oracle_id": "94dcbcc0-6941-4e8c-8741-4b47ae231eba",
+"mv": 8,
+"rating": "decent",
+"reason": "5/5 double strike roughly matches anchor"
+},
+{
+"name": "Licia, Sanguine Tribune",
+"oracle_id": "57170e91-6ebe-4b14-bf56-96d8cf6a4d03",
+"mv": 8,
+"rating": "decent",
+"reason": "4/4 first strike lifelink that can grow by paying life"
+},
+{
+"name": "Liege of the Pit",
+"oracle_id": "fd775874-0182-46b1-8624-267bdc4e8075",
+"mv": 8,
+"rating": "bad",
+"reason": "must sacrifice a creature each upkeep or take 7"
+},
+{
+"name": "Ancient Brontodon",
+"oracle_id": "745be03c-69dc-4239-a5e7-38587b56eac0",
+"mv": 8,
+"rating": "decent",
+"reason": "9/9 vanilla slightly above anchor"
+},
+{
+"name": "Liege of the Tangle",
+"oracle_id": "a85b845c-a196-43db-b740-6ce191345097",
+"mv": 8,
+"rating": "good",
+"reason": "8/8 trampler that animates lands"
+},
+{
+"name": "Living Hive",
+"oracle_id": "1aa5df06-a61d-47e8-b12d-34009854d088",
+"mv": 8,
+"rating": "decent",
+"reason": "6/6 trample making insects, undersized"
+},
+{
+"name": "Inkwell Leviathan",
+"oracle_id": "dbdd0963-b395-4cb8-ad9a-ed85a3e9f2e5",
+"mv": 9,
+"rating": "good",
+"reason": "7/11 trample shroud islandwalk"
+},
+{
+"name": "Living Inferno",
+"oracle_id": "6783c46d-e4e5-4b43-9d97-6eae8aab4cb9",
+"mv": 8,
+"rating": "good",
+"reason": "repeatable damage split removal"
+},
+{
+"name": "Lorthos, Tentacled Terror",
+"oracle_id": "eb2e1d45-31de-4b4a-995e-2663b5e4a85b",
+"mv": 8,
+"rating": "good",
+"reason": "8/8 that taps all opposing permanents on attack"
+},
+{
+"name": "Lorthos, the Tidemaker",
+"oracle_id": "d9fd4ff3-5ada-40f4-b949-6fe65624a0c4",
+"mv": 8,
+"rating": "decent",
+"reason": "8/8 body, attack ability costs 8"
+},
+{
+"name": "Maelstrom Colossus",
+"oracle_id": "06fc3eb1-7a48-42a0-8a5c-d61bd5aacfff",
+"mv": 8,
+"rating": "bad",
+"reason": "7/7 undersized; cascade never happens"
+},
+{
+"name": "Maelstrom Djinn",
+"oracle_id": "351988f0-59c6-492d-8a39-efa0329e1447",
+"mv": 8,
+"rating": "decent",
+"reason": "5/6 flier, undersized but evasive"
+},
+{
+"name": "Maelstrom Wanderer",
+"oracle_id": "ad9b7fbc-61c8-43ee-a65c-99206fd1e4df",
+"mv": 8,
+"rating": "decent",
+"reason": "7/5 with team haste; cascade lost"
+},
+{
+"name": "Magmatic Force",
+"oracle_id": "ea73153b-1ecb-4593-a9ec-ce4f54e69824",
+"mv": 8,
+"rating": "good",
+"reason": "7/7 deals 3 damage every upkeep"
+},
+{
+"name": "Marut",
+"oracle_id": "4ba37a9e-6b80-4099-bd79-736123d0554b",
+"mv": 8,
+"rating": "decent",
+"reason": "7/7 trample, near anchor"
+},
+{
+"name": "Mindleech Mass",
+"oracle_id": "facc2d6f-3f28-4b87-b643-44fdf939a2b5",
+"mv": 8,
+"rating": "bad",
+"reason": "6/6 trample, hand is only lands"
+},
+{
+"name": "Molten Monstrosity",
+"oracle_id": "ea55886c-48a1-4339-81fd-03dbaa116c28",
+"mv": 8,
+"rating": "bad",
+"reason": "5/5 trample undersized"
+},
+{
+"name": "Moonshaker Cavalry",
+"oracle_id": "b3f16f34-d78c-4b61-821b-05fc6bd0da37",
+"mv": 8,
+"rating": "good",
+"reason": "6/6 flier with ETB team flying and pump"
+},
+{
+"name": "Phage the Untouchable",
+"oracle_id": "09d01406-b529-4c3b-900e-d8c889a4c400",
+"mv": 7,
+"rating": "bad",
+"reason": "loses the game when it enters uncast"
+},
+{
+"name": "Myojin of Blooming Dawn",
+"oracle_id": "bfb75b28-0e51-4829-b104-f1679e63c126",
+"mv": 8,
+"rating": "bad",
+"reason": "4/6 and no indestructible counter"
+},
+{
+"name": "Myojin of Cleansing Fire",
+"oracle_id": "c7b088d6-031b-4e50-aa07-69f4fd26df79",
+"mv": 8,
+"rating": "bad",
+"reason": "4/6 and no divinity counter"
+},
+{
+"name": "Myojin of Cryptic Dreams",
+"oracle_id": "34da0b06-565f-4964-b8bc-dd106278e086",
+"mv": 8,
+"rating": "bad",
+"reason": "3/3 with dead ability"
+},
+{
+"name": "Myojin of Grim Betrayal",
+"oracle_id": "896fc91a-1f57-45e2-b135-37bc9c2c80a7",
+"mv": 8,
+"rating": "bad",
+"reason": "5/2 with dead ability"
+},
+{
+"name": "Myojin of Night's Reach",
+"oracle_id": "5ac65688-0a74-4dc4-b6cb-12bdf8aed01e",
+"mv": 8,
+"rating": "bad",
+"reason": "5/2 with dead ability"
+},
+{
+"name": "Myojin of Night's Reach and Grim Betrayal",
+"oracle_id": "46376bc5-a18c-4986-99d7-b3707c516c23",
+"mv": 8,
+"rating": "decent",
+"reason": "10/4 big body, abilities dead"
+},
+{
+"name": "Myojin of Roaring Blades",
+"oracle_id": "20d20254-0f77-429a-a74e-0aec08d18f2d",
+"mv": 8,
+"rating": "bad",
+"reason": "7/4 with dead ability"
+},
+{
+"name": "Myojin of Towering Might",
+"oracle_id": "1cb42cf5-ae69-46c5-b2ff-d2c1cd60099b",
+"mv": 8,
+"rating": "decent",
+"reason": "8/8 body, counter ability dead"
+},
+{
+"name": "Naya Soulbeast",
+"oracle_id": "5ea0c608-2c56-4889-a5d3-d435df515950",
+"mv": 8,
+"rating": "bad",
+"reason": "0/0 without cast trigger dies at once"
+},
+{
+"name": "Nicol Bolas",
+"oracle_id": "e26bf6a9-b31c-4bc0-b55b-c01f2f69be6b",
+"mv": 8,
+"rating": "bad",
+"reason": "upkeep costs three colors"
+},
+{
+"name": "Order of Sacred Dusk",
+"oracle_id": "0cb41c3f-5e6a-4c63-80b5-c9ab84b4e4bf",
+"mv": 8,
+"rating": "good",
+"reason": "5/5 flying lifelink haste exalted"
+},
+{
+"name": "Palladia-Mors",
+"oracle_id": "d7121ac7-e425-46cd-b006-1af391d97f87",
+"mv": 8,
+"rating": "bad",
+"reason": "upkeep costs three colors"
+},
+{
+"name": "Patron of the Orochi",
+"oracle_id": "e245f2f6-2b5b-41bc-88b3-5b41ca813c5e",
+"mv": 8,
+"rating": "decent",
+"reason": "7/7 with minor untap ability"
+},
+{
+"name": "Pestilence Demon",
+"oracle_id": "2572add6-c0b1-44bd-8713-1e94e3fe69d6",
+"mv": 8,
+"rating": "good",
+"reason": "7/6 flier with repeatable sweeper"
+},
+{
+"name": "Petradon",
+"oracle_id": "ef2e711f-7362-4eed-8f91-f3d653e7f434",
+"mv": 8,
+"rating": "bad",
+"reason": "5/6 whose ETB mostly hurts own lands"
+},
+{
+"name": "Phyrexian Broodstar",
+"oracle_id": "00268072-af77-40d2-8d2d-c02426575ee1",
+"mv": 8,
+"rating": "bad",
+"reason": "1/1 flier alone"
+},
+{
+"name": "Piru, the Volatile",
+"oracle_id": "dcd13eab-7ed7-4e95-bdae-d140c1ff84df",
+"mv": 8,
+"rating": "bad",
+"reason": "upkeep cost; dies hurts own creatures"
+},
+{
+"name": "Planet Killer",
+"oracle_id": "4c2c8cc6-bb90-468a-867b-db56f4eb7e59",
+"mv": 8,
+"rating": "good",
+"reason": "9/9 flying indestructible"
+},
+{
+"name": "Platinum Emperion",
+"oracle_id": "bcd2f70c-36c2-44b2-9d4b-1000e9bb62b6",
+"mv": 8,
+"rating": "good",
+"reason": "8/8 and you can't lose life"
+},
+{
+"name": "Polyraptor",
+"oracle_id": "e47e3a40-f51f-41ed-8e7c-06200a2abc22",
+"mv": 8,
+"rating": "good",
+"reason": "enrage copies itself"
+},
+{
+"name": "Prince of Thralls",
+"oracle_id": "e7f3b4bb-ebf5-4e59-8f0b-aa26f78e9edc",
+"mv": 8,
+"rating": "decent",
+"reason": "7/7 with steal ability on lands"
+},
+{
+"name": "Puresteel Angel",
+"oracle_id": "be58eb0f-97c9-4b16-af86-d76bf85996d8",
+"mv": 8,
+"rating": "decent",
+"reason": "4/4 flying indestructible"
+},
+{
+"name": "Duskdale Wurm",
+"oracle_id": "aba4e290-b597-4c93-b3dd-745ca45ad72d",
+"mv": 7,
+"rating": "decent",
+"reason": "7/7 trample on curve"
+},
+{
+"name": "Qumulox",
+"oracle_id": "cec11318-4578-4c66-a9be-1704df0c296c",
+"mv": 8,
+"rating": "bad",
+"reason": "5/4 flier undersized"
+},
+{
+"name": "Razaketh, the Foulblooded",
+"oracle_id": "136c9ecb-59b4-4ef6-bcb2-7b8d3df3ee75",
+"mv": 8,
+"rating": "good",
+"reason": "8/8 flying trample"
+},
+{
+"name": "Razia, Boros Archangel",
+"oracle_id": "d830a136-6fb9-42e7-81f1-97e1d713ee82",
+"mv": 8,
+"rating": "decent",
+"reason": "6/3 flying vigilance haste"
+},
+{
+"name": "Reiver Demon",
+"oracle_id": "7dcb95a9-c114-4333-8b45-4380f92d9695",
+"mv": 8,
+"rating": "decent",
+"reason": "6/6 flier, ETB needs cast"
+},
+{
+"name": "Salvation Colossus",
+"oracle_id": "8b5c6754-36bd-44ac-b0c0-5a3cd2d9f2c3",
+"mv": 8,
+"rating": "good",
+"reason": "9/9 flying vigilance trample team buff"
+},
+{
+"name": "Sanguine Praetor",
+"oracle_id": "af6124cf-e8c5-44f3-964a-4ac0caa6f22b",
+"mv": 8,
+"rating": "decent",
+"reason": "7/5 with sac wipe ability"
+},
+{
+"name": "Sauron, Lord of the Rings",
+"oracle_id": "69c674c7-48a5-49c8-b0be-3f2b5c6a548c",
+"mv": 8,
+"rating": "decent",
+"reason": "9/9 trample, cast trigger lost"
+},
+{
+"name": "Avenger of Zendikar",
+"oracle_id": "4ba5b3f6-503b-43e6-b66e-4f8c55cffed7",
+"mv": 7,
+"rating": "good",
+"reason": "ETB makes a plant per land"
+},
+{
+"name": "Scaled Wurm",
+"oracle_id": "009a8e38-74d0-4b4a-b8ca-62c9f3183531",
+"mv": 8,
+"rating": "bad",
+"reason": "7/6 vanilla undersized"
+},
+{
+"name": "Scion of Darkness",
+"oracle_id": "bd940cab-d23a-44bf-ab96-8aa1dcd3f0ff",
+"mv": 8,
+"rating": "bad",
+"reason": "6/6 reanimation hits only lands"
+},
+{
+"name": "Scornful Egotist",
+"oracle_id": "455cbf35-f340-4f1f-a331-5b082c9034ec",
+"mv": 8,
+"rating": "bad",
+"reason": "1/1 body"
+},
+{
+"name": "Scourge of Kher Ridges",
+"oracle_id": "a3ced75d-eb1b-4a56-bbe0-49e8b906f729",
+"mv": 8,
+"rating": "good",
+"reason": "6/6 flier with sweeper abilities"
+},
+{
+"name": "Sekki, Seasons' Guide",
+"oracle_id": "1b92501c-80fe-4ae7-834e-72f57ba41a6a",
+"mv": 8,
+"rating": "good",
+"reason": "8/8 that turns damage into spirit tokens"
+},
+{
+"name": "Shambling Attendants",
+"oracle_id": "cd17bd00-90b1-4b89-9368-2d8735159e47",
+"mv": 8,
+"rating": "bad",
+"reason": "3/5 body"
+},
+{
+"name": "Shard of the Nightbringer",
+"oracle_id": "eedd5a17-d0fe-4a13-8f2c-f343bfa43f92",
+"mv": 8,
+"rating": "good",
+"reason": "8/8 flier"
+},
+{
+"name": "Silver Seraph",
+"oracle_id": "bcc7e32a-9cf9-4fdf-a0a4-e90ae42f1353",
+"mv": 8,
+"rating": "decent",
+"reason": "6/6 flier, threshold unlikely"
+},
+{
+"name": "Sisters of Stone Death",
+"oracle_id": "38e64b15-47c0-4453-a51e-a53c1aebc8d0",
+"mv": 8,
+"rating": "good",
+"reason": "7/5 with forced block and exile abilities"
+},
+{
+"name": "Skarrg Goliath",
+"oracle_id": "72350461-8231-4737-a57f-f20fb5d179a3",
+"mv": 8,
+"rating": "good",
+"reason": "9/9 trample"
+},
+{
+"name": "Skeletal Wurm",
+"oracle_id": "d988ed15-2927-421b-9a6e-01f0261272c2",
+"mv": 8,
+"rating": "decent",
+"reason": "7/6 regenerating"
+},
+{
+"name": "Slinn Voda, the Rising Deep",
+"oracle_id": "753d98d3-d534-42c1-b728-a4f14c7f29ec",
+"mv": 8,
+"rating": "decent",
+"reason": "8/8 vanilla effectively"
+},
+{
+"name": "Slipstream Serpent",
+"oracle_id": "aa1152cb-255f-43fa-81f5-430304ce4d98",
+"mv": 8,
+"rating": "bad",
+"reason": "can't attack and sacrificed without Islands"
+},
+{
+"name": "Sphinx Sovereign",
+"oracle_id": "41907508-9ffc-4e01-969a-4f9c35cdf548",
+"mv": 8,
+"rating": "decent",
+"reason": "6/6 flier with drain/gain"
+},
+{
+"name": "Sphinx of the Second Sun",
+"oracle_id": "516101be-be39-4d84-8fee-d8a79930dd0a",
+"mv": 8,
+"rating": "decent",
+"reason": "6/6 flier with extra untap phases"
+},
+{
+"name": "Sphinx of the Steel Wind",
+"oracle_id": "1c96772b-463c-4655-836b-cf6e9dc6319f",
+"mv": 8,
+"rating": "good",
+"reason": "6/6 flying first strike lifelink protection"
+},
+{
+"name": "Spotter Thopter",
+"oracle_id": "ccf13531-60bd-4ebd-9a5b-68e2d05ce620",
+"mv": 8,
+"rating": "bad",
+"reason": "4/5 flier undersized"
+},
+{
+"name": "Star Whale",
+"oracle_id": "3e84d719-bb76-43a4-b61a-fee30c3aac68",
+"mv": 8,
+"rating": "good",
+"reason": "8/8 flying vigilance"
+},
+{
+"name": "Stonehoof Chieftain",
+"oracle_id": "241d00bf-3301-4385-b559-d50565603dcc",
+"mv": 8,
+"rating": "good",
+"reason": "8/8 trample indestructible"
+},
+{
+"name": "Stormtide Leviathan",
+"oracle_id": "131a7475-0b9e-46eb-9ade-fef1b9820184",
+"mv": 8,
+"rating": "good",
+"reason": "8/8 islandwalk, opponents' ground can't attack"
+},
+{
+"name": "Su-Chi Cave Guard",
+"oracle_id": "28264920-9d14-4661-83b8-56f950fbff39",
+"mv": 8,
+"rating": "good",
+"reason": "8/8 vigilance ward 4"
+},
+{
+"name": "Summon: Knights of Round",
+"oracle_id": "73122880-d7f4-422f-a336-18773bcb7bfe",
+"mv": 8,
+"rating": "good",
+"reason": "creates three knights each turn"
+},
+{
+"name": "Sundering Titan",
+"oracle_id": "d17d071d-dbee-4d65-8435-137f35cd89ca",
+"mv": 8,
+"rating": "decent",
+"reason": "7/10 but destroys own lands too"
+},
+{
+"name": "Symbiotic Wurm",
+"oracle_id": "99e3b8ee-29e3-41de-af31-a4e8800c4619",
+"mv": 8,
+"rating": "good",
+"reason": "7/7 leaves seven insects"
+},
+{
+"name": "Terastodon",
+"oracle_id": "17975a20-2c13-4325-be1e-0bcda5063a2d",
+"mv": 8,
+"rating": "good",
+"reason": "9/9 with land destruction ETB"
+},
+{
+"name": "The Octopus Official",
+"oracle_id": "3b110c44-aa85-48d6-b5cd-10b07ada43ac",
+"mv": 8,
+"rating": "good",
+"reason": "8/8 hexproof"
+},
+{
+"name": "The Walls of Ba Sing Se",
+"oracle_id": "af7d7da5-aff5-48e1-901a-f81257a85f71",
+"mv": 8,
+"rating": "bad",
+"reason": "0/30 defender"
+},
+{
+"name": "Thousand-legged Kami",
+"oracle_id": "2f3bd1fc-387e-41b7-b19b-62dd9fbe2d10",
+"mv": 8,
+"rating": "bad",
+"reason": "6/6 undersized"
+},
+{
+"name": "Tidal Force",
+"oracle_id": "1b25e262-e2df-4768-b55e-1b7b8d3ee993",
+"mv": 8,
+"rating": "good",
+"reason": "7/7 taps or untaps anything each upkeep"
+},
+{
+"name": "Tidal Kraken",
+"oracle_id": "104a8f76-d178-4a33-bb59-e8767da3d982",
+"mv": 8,
+"rating": "decent",
+"reason": "6/6 unblockable"
+},
+{
+"name": "Tidespout Tyrant",
+"oracle_id": "331b44e4-cf08-44f4-8afd-a7374e5dc5ed",
+"mv": 8,
+"rating": "bad",
+"reason": "trigger needs casting"
+},
+{
+"name": "Titanic Bulvox",
+"oracle_id": "2cc63297-7eb9-422e-838c-a9260756d689",
+"mv": 8,
+"rating": "bad",
+"reason": "7/4 trample undersized"
+},
+{
+"name": "Lord of the Pit",
+"oracle_id": "ea152809-85a2-4fde-8251-3b1f267e4443",
+"mv": 7,
+"rating": "bad",
+"reason": "sacrifice upkeep drawback"
+},
+{
+"name": "Tombstalker",
+"oracle_id": "944735ad-3f17-421a-b8fa-40f3bb8456f2",
+"mv": 8,
+"rating": "bad",
+"reason": "5/5 flier undersized"
+},
+{
+"name": "Torgaar, Famine Incarnate",
+"oracle_id": "4229140f-fa5b-4727-a16a-cbbd756d979e",
+"mv": 8,
+"rating": "good",
+"reason": "7/6 that halves a player's life"
+},
+{
+"name": "Towering Baloth",
+"oracle_id": "3607d700-5a05-4e68-8863-3514c68566ef",
+"mv": 8,
+"rating": "bad",
+"reason": "7/6 undersized"
+},
+{
+"name": "Trench Gorger",
+"oracle_id": "a5e37c6e-ae42-4c98-ba20-840ea3c4a6ab",
+"mv": 8,
+"rating": "decent",
+"reason": "6/6 trample, can grow by exiling lands"
+},
+{
+"name": "Tunneler Wurm",
+"oracle_id": "31370fdf-c666-40d2-a7ff-3ba1dfe350cd",
+"mv": 8,
+"rating": "bad",
+"reason": "6/6 undersized"
+},
+{
+"name": "Twisted Riddlekeeper",
+"oracle_id": "c7ad20a3-51bf-4a22-a09c-fff8cae22765",
+"mv": 8,
+"rating": "bad",
+"reason": "5/5 flier undersized"
+},
+{
+"name": "Uktabi Kong",
+"oracle_id": "e2438ff9-f260-454d-a256-e38c22446f49",
+"mv": 8,
+"rating": "decent",
+"reason": "8/8 trample, mixed ETB"
+},
+{
+"name": "Ulamog's Crusher",
+"oracle_id": "597bce51-af89-4d13-9a97-667b4f4f4694",
+"mv": 8,
+"rating": "good",
+"reason": "8/8 annihilator 2"
+},
+{
+"name": "Ureni, the Song Unending",
+"oracle_id": "1c995c80-3301-409b-822b-9297aa260823",
+"mv": 8,
+"rating": "good",
+"reason": "10/10 flier with ETB damage"
+},
+{
+"name": "Utvara Hellkite",
+"oracle_id": "05a6a571-643e-429e-8e5c-1c3f8b0dc746",
+"mv": 8,
+"rating": "good",
+"reason": "6/6 flier making 6/6 dragons"
+},
+{
+"name": "Vaevictis Asmadi",
+"oracle_id": "4d2cc2a8-e08a-420a-8922-c63e39129e23",
+"mv": 8,
+"rating": "bad",
+"reason": "upkeep costs three colors"
+},
+{
+"name": "Vampire Charmseeker",
+"oracle_id": "993bc179-4e24-4161-866f-5e146cbdd2f5",
+"mv": 8,
+"rating": "bad",
+"reason": "3/4 flier"
+},
+{
+"name": "Vampiric Dragon",
+"oracle_id": "e8941499-2b31-417b-b2d2-10a144826703",
+"mv": 8,
+"rating": "decent",
+"reason": "5/5 flier with pinger"
+},
+{
+"name": "Verdant Force",
+"oracle_id": "7a21ea22-3cd7-4c11-8895-5943c0d93a0d",
+"mv": 8,
+"rating": "good",
+"reason": "7/7 makes saprolings every upkeep"
+},
+{
+"name": "Vexing Scuttler",
+"oracle_id": "2a5605a8-606e-4866-9473-7a2240ac6b8c",
+"mv": 8,
+"rating": "bad",
+"reason": "4/5 undersized"
+},
+{
+"name": "Vilis, Broker of Blood",
+"oracle_id": "7c209753-121b-4859-944b-4e33f885e777",
+"mv": 8,
+"rating": "good",
+"reason": "8/8 flier with drain removal"
+},
+{
+"name": "Vision, Spectral Synthezoid",
+"oracle_id": "1a44261a-2b6a-45dc-91a4-b2eb219ba6fb",
+"mv": 8,
+"rating": "bad",
+"reason": "2/5 body"
+},
+{
+"name": "Void Beckoner",
+"oracle_id": "7185e345-d8a1-4dd3-a071-f90f265634b4",
+"mv": 8,
+"rating": "good",
+"reason": "8/8 deathtouch"
+},
+{
+"name": "Vorinclex, Voice of Hunger",
+"oracle_id": "dbf0ad03-ab31-49d2-89b1-05b45948a61f",
+"mv": 8,
+"rating": "good",
+"reason": "7/6 trample doubling mana and locking lands"
+},
+{
+"name": "Wakening Sun's Avatar",
+"oracle_id": "3c2aec69-ffd9-4a34-888c-58adbbb99bb5",
+"mv": 8,
+"rating": "bad",
+"reason": "7/7 and ETB needs cast"
+},
+{
+"name": "Walker of the Grove",
+"oracle_id": "02d69413-e040-46b1-8f58-69bde666329d",
+"mv": 8,
+"rating": "good",
+"reason": "7/7 leaves a 4/4"
+},
+{
+"name": "Walking Skyscraper",
+"oracle_id": "90c763b9-6173-46ff-b31c-7dcafc774170",
+"mv": 8,
+"rating": "good",
+"reason": "8/8 trample hexproof when untapped"
+},
+{
+"name": "Witherbloom, the Balancer",
+"oracle_id": "fbb04a21-e513-4317-aac8-fa6df91c3438",
+"mv": 8,
+"rating": "decent",
+"reason": "5/5 flying deathtouch"
+},
+{
+"name": "Wolf Pack",
+"oracle_id": "ec58a82f-8c78-4f88-90d5-e32d83be7a48",
+"mv": 8,
+"rating": "bad",
+"reason": "7/6 undersized"
+},
+{
+"name": "Woodfall Primus",
+"oracle_id": "2f70f1bb-29fa-4abb-afc2-653acd0a08b9",
+"mv": 8,
+"rating": "good",
+"reason": "6/6 trample persist with ETB removal"
+},
+{
+"name": "Yavimaya Sojourner",
+"oracle_id": "b3e9917e-1bcf-4e8e-9550-7f5897dcb433",
+"mv": 8,
+"rating": "bad",
+"reason": "4/6 undersized"
+},
+{
+"name": "Yuma, Proud Protector",
+"oracle_id": "b8a0b967-3b5b-46f5-830b-5c8f1037784a",
+"mv": 8,
+"rating": "bad",
+"reason": "6/6 undersized"
+},
+{
+"name": "Zetalpa, Primal Dawn",
+"oracle_id": "7da0e5de-3e4c-420a-8685-991206100b9d",
+"mv": 8,
+"rating": "good",
+"reason": "flying double strike indestructible"
+}
+]

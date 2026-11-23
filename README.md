@@ -5,7 +5,7 @@ random creature card with that mana value on a 58 mm thermal printer, as the tok
 
 Background research and the build plan are in
 [reports/Momir Vig printer build guide.md](reports/Momir%20Vig%20printer%20build%20guide.md).
-Setting up the Pi: [docs/pi-setup.md](docs/pi-setup.md); problems and fixes: [docs/troubleshooting.md](docs/troubleshooting.md); every change in order, with commands: [docs/build-log.md](docs/build-log.md). The hardware plan (Pi 4 and printer in one box, two wall plugs) and the shopping list with
+Setting up the Pi: [docs/pi-setup.md](docs/pi-setup.md); problems and fixes: [docs/troubleshooting.md](docs/troubleshooting.md); every change in order, with commands: [docs/build-log.md](docs/build-log.md). Research: how good MV 7–9 creatures are as Momir tokens, [docs/research/mv-ratings.md](docs/research/mv-ratings.md). The hardware plan (Pi 4 and printer in one box, two wall plugs) and the shopping list with
 links and wiring are in [docs/hardware.md](docs/hardware.md). Case notes and remixes are in [cad/](cad/README.md).
 
 ## Status

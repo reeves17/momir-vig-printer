@@ -1,0 +1,994 @@
+[
+ {
+  "name": "Furnace Dragon",
+  "oracle_id": "13d92af9-a6e2-4847-b2e9-179fe0cc840e",
+  "mv": 9,
+  "body": "bad",
+  "rating": "decent",
+  "reason": "Body bad (10 vs 18); flying up; affinity/ETB exile need casting."
+ },
+ {
+  "name": "Cinderheart Giant",
+  "oracle_id": "13efba9f-aedd-4ec0-a387-60c09b887341",
+  "mv": 7,
+  "body": "decent",
+  "rating": "good",
+  "reason": "Body decent (13 vs 14); trample minor; death trigger deals 7 to an enemy creature, up."
+ },
+ {
+  "name": "Palladia-Mors",
+  "oracle_id": "d7121ac7-e425-46cd-b006-1af391d97f87",
+  "mv": 8,
+  "body": "decent",
+  "rating": "decent",
+  "reason": "Body decent (14 vs 16); flying/trample up, hard upkeep cost down."
+ },
+ {
+  "name": "Doc Ock, Evil Inventor",
+  "oracle_id": "3e0738af-00ec-4707-a56d-85b5a5ce4529",
+  "mv": 7,
+  "body": "decent",
+  "rating": "decent",
+  "reason": "Body decent (16 vs 14); artifact ability has no target."
+ },
+ {
+  "name": "Spawn of Thraxes",
+  "oracle_id": "52289774-d292-4028-91fb-8826fa004dc8",
+  "mv": 7,
+  "body": "bad",
+  "rating": "decent",
+  "reason": "Body bad (10 vs 14); flying up; Mountain count is 0 so ETB does nothing."
+ },
+ {
+  "name": "Hellkite Punisher",
+  "oracle_id": "c3ea33f4-17ac-41a4-8320-361b6f8aba0d",
+  "mv": 7,
+  "body": "decent",
+  "rating": "good",
+  "reason": "Body decent (12 vs 14); flying up."
+ },
+ {
+  "name": "Kilnmouth Dragon",
+  "oracle_id": "5cb73cd3-2cd2-45e2-a593-a498a73b2cf5",
+  "mv": 7,
+  "body": "bad",
+  "rating": "good",
+  "reason": "Body bad (10 vs 14); flying up, tap-damage repeatable up."
+ },
+ {
+  "name": "Cateran Overlord",
+  "oracle_id": "c2223cdf-419d-4153-9551-705557461664",
+  "mv": 7,
+  "body": "decent",
+  "rating": "decent",
+  "reason": "Body decent (12 vs 14); regenerate and tutor are not useful."
+ },
+ {
+  "name": "Scourge of Fleets",
+  "oracle_id": "57308fc8-8915-4211-a5fd-9363caea9ab9",
+  "mv": 7,
+  "body": "decent",
+  "rating": "decent",
+  "reason": "Body decent (12 vs 14); bounce needs Islands, none in play."
+ },
+ {
+  "name": "Arcbound Lancer",
+  "oracle_id": "fd6ffa00-170b-46d2-810a-f255de62b9d7",
+  "mv": 7,
+  "body": "bad",
+  "rating": "bad",
+  "reason": "Enters 4/4 via modular (8 vs 14) bad; first strike minor."
+ },
+ {
+  "name": "Stone-Giant of High Pass",
+  "oracle_id": "cfaa8b7b-7bfc-4660-bbc7-a717e05df6ef",
+  "mv": 7,
+  "body": "decent",
+  "rating": "good",
+  "reason": "Body decent (14 vs 14); makes a wall body on each attack, up."
+ },
+ {
+  "name": "Vagrant Plowbeasts",
+  "oracle_id": "e97870a3-855a-4701-8344-91a90095f70a",
+  "mv": 7,
+  "body": "decent",
+  "rating": "good",
+  "reason": "Body decent (12 vs 14); repeatable regeneration for power 5+ up."
+ },
+ {
+  "name": "Conspiracy Unraveler",
+  "oracle_id": "e4541d02-2860-46ef-b630-1d6307b60766",
+  "mv": 7,
+  "body": "decent",
+  "rating": "good",
+  "reason": "Body decent (12 vs 14); flying up."
+ },
+ {
+  "name": "Depth Charge Colossus",
+  "oracle_id": "f376f4c6-4526-4ae3-a84a-e8ea50fe78b6",
+  "mv": 9,
+  "body": "decent",
+  "rating": "bad",
+  "reason": "Body decent (18 vs 18); never untaps without paying 3, real drawback down."
+ },
+ {
+  "name": "Overlord of the Mistmoors",
+  "oracle_id": "7e64b1dc-a238-4bff-98ff-2bea44340568",
+  "mv": 7,
+  "body": "decent",
+  "rating": "good",
+  "reason": "Body decent (12 vs 14); makes two fliers on ETB and attack, up."
+ },
+ {
+  "name": "Ore-Scale Guardian",
+  "oracle_id": "c4224ae5-4807-45cb-bd4b-70f2c0d9d9f4",
+  "mv": 7,
+  "body": "bad",
+  "rating": "decent",
+  "reason": "Body bad (8 vs 14); flying with haste up one."
+ },
+ {
+  "name": "Archon of Cruelty",
+  "oracle_id": "aa1a6646-c1e6-4bff-9092-43ee3e137914",
+  "mv": 8,
+  "body": "bad",
+  "rating": "good",
+  "reason": "Body bad (12 vs 16); flying up, ETB/attack removal up."
+ },
+ {
+  "name": "Verdant Force",
+  "oracle_id": "7a21ea22-3cd7-4c11-8895-5943c0d93a0d",
+  "mv": 8,
+  "body": "decent",
+  "rating": "good",
+  "reason": "Body decent (14 vs 16); repeatable Saproling each upkeep up."
+ },
+ {
+  "name": "Borborygmos",
+  "oracle_id": "9ab0820b-4f5f-47b3-8fa9-43f802aed275",
+  "mv": 7,
+  "body": "decent",
+  "rating": "good",
+  "reason": "Body decent (13 vs 14); trample minor, counters on whole team up."
+ },
+ {
+  "name": "Torgaar, Famine Incarnate",
+  "oracle_id": "4229140f-fa5b-4727-a16a-cbbd756d979e",
+  "mv": 8,
+  "body": "bad",
+  "rating": "decent",
+  "reason": "Body bad (13 vs 16); ETB life halving up."
+ },
+ {
+  "name": "Goliath Spider",
+  "oracle_id": "17415789-159e-43cf-93f8-9926405ee8f1",
+  "mv": 8,
+  "body": "bad",
+  "rating": "bad",
+  "reason": "Body bad (13 vs 16); single reach minor."
+ },
+ {
+  "name": "Hezrou // Demonic Stench",
+  "oracle_id": "65d257c2-b3be-4244-a74c-bc4b5d7cedc3",
+  "mv": 7,
+  "body": "decent",
+  "rating": "decent",
+  "reason": "Body decent (12 vs 14); blocker shrink is minor."
+ },
+ {
+  "name": "Chancellor of the Spires",
+  "oracle_id": "e766a7ec-2761-453b-bfba-956de7b5e125",
+  "mv": 7,
+  "body": "decent",
+  "rating": "good",
+  "reason": "Body decent (12 vs 14); flying up; cast-only ETB lost."
+ },
+ {
+  "name": "Eternal Dragon",
+  "oracle_id": "04d8615c-3883-4251-9790-1d8a4a40e142",
+  "mv": 7,
+  "body": "bad",
+  "rating": "decent",
+  "reason": "Body bad (10 vs 14); flying up; recursion impossible."
+ },
+ {
+  "name": "Duskdale Wurm",
+  "oracle_id": "aba4e290-b597-4c93-b3dd-745ca45ad72d",
+  "mv": 7,
+  "body": "decent",
+  "rating": "decent",
+  "reason": "Body decent (14 vs 14); trample minor."
+ },
+ {
+  "name": "Uktabi Kong",
+  "oracle_id": "e2438ff9-f260-454d-a256-e38c22446f49",
+  "mv": 8,
+  "body": "decent",
+  "rating": "decent",
+  "reason": "Body decent (16 vs 16); trample minor, Ape ability unusable alone."
+ },
+ {
+  "name": "Patron of the Nezumi",
+  "oracle_id": "038a8b6b-4529-4e06-bdff-9ee7ba291776",
+  "mv": 7,
+  "body": "decent",
+  "rating": "decent",
+  "reason": "Body decent (12 vs 14); minor drain trigger."
+ },
+ {
+  "name": "Akroma, Angel of Wrath",
+  "oracle_id": "107f204c-9fd3-490d-8887-be63d14fc6a4",
+  "mv": 8,
+  "body": "bad",
+  "rating": "good",
+  "reason": "Body bad (12 vs 16); flying, haste with evasion and protection up."
+ },
+ {
+  "name": "Nullstone Gargoyle",
+  "oracle_id": "7b175a33-a05c-49fa-802a-36f7013c892a",
+  "mv": 9,
+  "body": "bad",
+  "rating": "decent",
+  "reason": "Body bad (9 vs 18); flying up; counter ability irrelevant."
+ },
+ {
+  "name": "Herald of Eternal Dawn",
+  "oracle_id": "4080f7e3-06d3-4d3d-9929-4e826cb66713",
+  "mv": 7,
+  "body": "bad",
+  "rating": "good",
+  "reason": "Body bad (12 vs 14); flying up, can't lose the game up."
+ },
+ {
+  "name": "Solarion",
+  "oracle_id": "4022e540-8fa0-4eee-bcf1-df5046289f2b",
+  "mv": 7,
+  "body": "bad",
+  "rating": "bad",
+  "reason": "Enters with 0 counters and dies as a 0/0."
+ },
+ {
+  "name": "Sisters of Stone Death",
+  "oracle_id": "38e64b15-47c0-4453-a51e-a53c1aebc8d0",
+  "mv": 8,
+  "body": "bad",
+  "rating": "decent",
+  "reason": "Body bad (12 vs 16); repeatable exile of blocker up."
+ },
+ {
+  "name": "Yomiji, Who Bars the Way",
+  "oracle_id": "438be2fa-5f8d-42ff-894a-671ba4221196",
+  "mv": 7,
+  "body": "bad",
+  "rating": "bad",
+  "reason": "Body bad (8 vs 14); legend trigger does nothing."
+ },
+ {
+  "name": "Armaggon, Future Shark",
+  "oracle_id": "e2a35850-92c5-40ab-8697-2e995819d7ac",
+  "mv": 8,
+  "body": "decent",
+  "rating": "good",
+  "reason": "Body decent (15 vs 16); ETB destroys up to three creatures."
+ },
+ {
+  "name": "Sphinx Ambassador",
+  "oracle_id": "69e1a166-02f7-43f8-b099-dbb01034370c",
+  "mv": 7,
+  "body": "bad",
+  "rating": "decent",
+  "reason": "Body bad (10 vs 14); flying up; library only has lands."
+ },
+ {
+  "name": "Agent of Treachery",
+  "oracle_id": "4cd82c7a-86df-4d29-b578-c009208c0d4b",
+  "mv": 7,
+  "body": "bad",
+  "rating": "decent",
+  "reason": "Body bad (5 vs 14); ETB steal permanent up; draws only lands."
+ },
+ {
+  "name": "Living Hive",
+  "oracle_id": "1aa5df06-a61d-47e8-b12d-34009854d088",
+  "mv": 8,
+  "body": "bad",
+  "rating": "decent",
+  "reason": "Body bad (12 vs 16); trample minor; combat-damage Insect tokens up."
+ },
+ {
+  "name": "Rimefeather Owl",
+  "oracle_id": "3c0f7c4d-ac93-4a58-a87f-bf694c709624",
+  "mv": 7,
+  "body": "bad",
+  "rating": "bad",
+  "reason": "Snow count is 0 so it dies as a 0/0."
+ },
+ {
+  "name": "Doomgape",
+  "oracle_id": "ab94d8f7-f811-436a-9a22-9a12bd929e98",
+  "mv": 7,
+  "body": "good",
+  "rating": "bad",
+  "reason": "Body good (20 vs 14); sacrifices a creature each upkeep, severe drawback."
+ },
+ {
+  "name": "Cognivore",
+  "oracle_id": "8b4aae48-be01-4b42-8d32-45071650da03",
+  "mv": 8,
+  "body": "bad",
+  "rating": "bad",
+  "reason": "Instant count is 0 so it dies as a 0/0."
+ },
+ {
+  "name": "Archfiend of Sorrows",
+  "oracle_id": "fe84966e-0f0c-4df8-b61c-e9693492dfd8",
+  "mv": 7,
+  "body": "bad",
+  "rating": "good",
+  "reason": "Body bad (9 vs 14); flying up, ETB -2/-2 to enemies up."
+ },
+ {
+  "name": "Wakening Sun's Avatar",
+  "oracle_id": "3c2aec69-ffd9-4a34-888c-58adbbb99bb5",
+  "mv": 8,
+  "body": "decent",
+  "rating": "decent",
+  "reason": "Body decent (14 vs 16); ETB wrath only if cast."
+ },
+ {
+  "name": "Grizzlegom, Hurloon Hero",
+  "oracle_id": "3f5db55a-8bae-4e97-86bd-f2a2dacf07a4",
+  "mv": 7,
+  "body": "bad",
+  "rating": "bad",
+  "reason": "Body bad (8 vs 14); land-count triggers all 0."
+ },
+ {
+  "name": "Novablast Wurm",
+  "oracle_id": "c3aa2554-1cea-45e7-8fc7-1c09bd82fadb",
+  "mv": 7,
+  "body": "decent",
+  "rating": "good",
+  "reason": "Body decent (14 vs 14); attack trigger wipes all other creatures."
+ },
+ {
+  "name": "Yavimaya Sojourner",
+  "oracle_id": "b3e9917e-1bcf-4e8e-9550-7f5897dcb433",
+  "mv": 8,
+  "body": "bad",
+  "rating": "bad",
+  "reason": "Body bad (10 vs 16); domain discount irrelevant."
+ },
+ {
+  "name": "Sphinx of the Steel Wind",
+  "oracle_id": "1c96772b-463c-4655-836b-cf6e9dc6319f",
+  "mv": 8,
+  "body": "bad",
+  "rating": "good",
+  "reason": "Body bad (12 vs 16); flying, protection and minor keywords up."
+ },
+ {
+  "name": "Blazing Archon",
+  "oracle_id": "82a70e4c-01ed-4280-80e4-86cb2bf6e63d",
+  "mv": 9,
+  "body": "bad",
+  "rating": "good",
+  "reason": "Body bad (11 vs 18); flying up, creatures can't attack you up."
+ },
+ {
+  "name": "Teysa, Envoy of Ghosts",
+  "oracle_id": "98b283dc-96a6-45a3-8a3f-11458497f358",
+  "mv": 7,
+  "body": "bad",
+  "rating": "good",
+  "reason": "Body bad (8 vs 14); protection from creatures and punishing trigger up."
+ },
+ {
+  "name": "Suncrusher",
+  "oracle_id": "4e81ead0-df8b-4d9d-b1cb-d1d9dc503d4c",
+  "mv": 9,
+  "body": "bad",
+  "rating": "bad",
+  "reason": "Enters with 0 counters and dies as a 0/0."
+ },
+ {
+  "name": "Axelrod Gunnarson",
+  "oracle_id": "c640350b-16a5-4227-87fa-8b24fdb367c7",
+  "mv": 8,
+  "body": "bad",
+  "rating": "bad",
+  "reason": "Body bad (10 vs 16); trample minor."
+ },
+ {
+  "name": "Serpent of the Pass",
+  "oracle_id": "98e36c6e-a868-4679-a5b5-6f02097f560b",
+  "mv": 7,
+  "body": "bad",
+  "rating": "bad",
+  "reason": "Body bad (11 vs 14); nothing relevant."
+ },
+ {
+  "name": "Annoyed Altisaur",
+  "oracle_id": "a8135179-51ef-454e-98ff-69137440339f",
+  "mv": 7,
+  "body": "bad",
+  "rating": "decent",
+  "reason": "Body bad (11 vs 14); two minor keywords count as one, up."
+ },
+ {
+  "name": "Stalking Vengeance",
+  "oracle_id": "5f4ff27f-ebc1-4a86-8b0b-eeea470a25fb",
+  "mv": 7,
+  "body": "bad",
+  "rating": "decent",
+  "reason": "Body bad (10 vs 14); haste minor; death trigger gives modest reach."
+ },
+ {
+  "name": "Hornet Queen",
+  "oracle_id": "3b1f8108-6911-49e9-8f78-f950bb58cb6c",
+  "mv": 7,
+  "body": "bad",
+  "rating": "good",
+  "reason": "Body bad (4 vs 14); flying plus four extra deathtouch fliers up."
+ },
+ {
+  "name": "Liege of the Tangle",
+  "oracle_id": "a85b845c-a196-43db-b740-6ce191345097",
+  "mv": 8,
+  "body": "decent",
+  "rating": "decent",
+  "reason": "Body decent (16 vs 16); trample minor; no lands in play for awakening."
+ },
+ {
+  "name": "Siege Dragon",
+  "oracle_id": "206539a6-0e60-4986-bc57-c2b89e08b9f2",
+  "mv": 7,
+  "body": "bad",
+  "rating": "good",
+  "reason": "Body bad (10 vs 14); flying up, attack trigger damages their ground creatures up."
+ },
+ {
+  "name": "Petradon",
+  "oracle_id": "ef2e711f-7362-4eed-8f91-f3d653e7f434",
+  "mv": 8,
+  "body": "bad",
+  "rating": "bad",
+  "reason": "Body bad (11 vs 16); land exile has no targets."
+ },
+ {
+  "name": "Plated Crusher",
+  "oracle_id": "411f3ea6-36ad-4bbc-8cde-e79662a08ee9",
+  "mv": 7,
+  "body": "decent",
+  "rating": "good",
+  "reason": "Body decent (13 vs 14); trample minor, hexproof up."
+ },
+ {
+  "name": "Mossbeard Ancient",
+  "oracle_id": "26afc8c1-c23f-4212-a2aa-386c71c4a7f9",
+  "mv": 7,
+  "body": "decent",
+  "rating": "decent",
+  "reason": "Body decent (14 vs 14); trample, life gain minor."
+ },
+ {
+  "name": "Phage the Untouchable",
+  "oracle_id": "09d01406-b529-4c3b-900e-d8c889a4c400",
+  "mv": 7,
+  "body": "bad",
+  "rating": "bad",
+  "reason": "Body bad (8 vs 14); you lose the game if it was not cast."
+ },
+ {
+  "name": "Charging Binox",
+  "oracle_id": "0f10f9d1-f9f9-4356-9208-0f21f44bfb97",
+  "mv": 8,
+  "body": "bad",
+  "rating": "bad",
+  "reason": "Body bad (12 vs 16); trample minor."
+ },
+ {
+  "name": "Vilis, Broker of Blood",
+  "oracle_id": "7c209753-121b-4859-944b-4e33f885e777",
+  "mv": 8,
+  "body": "decent",
+  "rating": "good",
+  "reason": "Body decent (16 vs 16); flying up, repeatable -1/-1 up."
+ },
+ {
+  "name": "Colossus of Akros",
+  "oracle_id": "96d508a6-ecd2-4a97-8802-df099a372084",
+  "mv": 8,
+  "body": "good",
+  "rating": "decent",
+  "reason": "Body good (20 vs 16); indestructible up, defender needs 10 to shed, down."
+ },
+ {
+  "name": "Lotus Guardian",
+  "oracle_id": "143d7a32-c15d-4a1f-ad81-cf1e6aa92bf3",
+  "mv": 7,
+  "body": "bad",
+  "rating": "decent",
+  "reason": "Body bad (8 vs 14); flying up."
+ },
+ {
+  "name": "Ravenous Gigantotherium",
+  "oracle_id": "022624eb-c9d7-4110-bcc3-465c8d48fcd7",
+  "mv": 7,
+  "body": "bad",
+  "rating": "decent",
+  "reason": "Body bad (6 vs 14); ETB damage removal up, risky recoil."
+ },
+ {
+  "name": "Island Fish Jasconius",
+  "oracle_id": "bb217f12-532f-4833-a27a-99e290aa47d0",
+  "mv": 7,
+  "body": "decent",
+  "rating": "bad",
+  "reason": "Body decent (14 vs 14); no Islands so it sacrifices itself at once."
+ },
+ {
+  "name": "Garruk's Horde",
+  "oracle_id": "b9da511e-a57f-43c2-aa97-902f3b4c55fb",
+  "mv": 7,
+  "body": "decent",
+  "rating": "decent",
+  "reason": "Body decent (14 vs 14); trample minor; library tricks do nothing."
+ },
+ {
+  "name": "Fang Dragon // Forktail Sweep",
+  "oracle_id": "c075637a-e94c-4b8d-8a9e-20ee3dfa8fe7",
+  "mv": 7,
+  "body": "bad",
+  "rating": "decent",
+  "reason": "Body bad (9 vs 14); flying up."
+ },
+ {
+  "name": "Minion of Leshrac",
+  "oracle_id": "8af3b981-6eda-46b0-a7b8-226bc719d137",
+  "mv": 7,
+  "body": "bad",
+  "rating": "bad",
+  "reason": "Body bad (10 vs 14); destroy ability up, 5 damage each upkeep down."
+ },
+ {
+  "name": "Ori, Plate Stacker",
+  "oracle_id": "7fc9f7e3-5347-4ea1-9bec-9e04ed78d16a",
+  "mv": 7,
+  "body": "bad",
+  "rating": "bad",
+  "reason": "Body bad (6 vs 14); ETB hits no artifacts or enchantments."
+ },
+ {
+  "name": "Twisted Riddlekeeper",
+  "oracle_id": "c7ad20a3-51bf-4a22-a09c-fff8cae22765",
+  "mv": 8,
+  "body": "bad",
+  "rating": "decent",
+  "reason": "Body bad (10 vs 16); flying up; cast trigger lost."
+ },
+ {
+  "name": "Avenger of Zendikar",
+  "oracle_id": "4ba5b3f6-503b-43e6-b66e-4f8c55cffed7",
+  "mv": 7,
+  "body": "bad",
+  "rating": "bad",
+  "reason": "Body bad (10 vs 14); no lands for Plants."
+ },
+ {
+  "name": "Striped Riverwinder",
+  "oracle_id": "725972de-4816-44cf-a2a5-4326c3bc1b4b",
+  "mv": 7,
+  "body": "bad",
+  "rating": "decent",
+  "reason": "Body bad (10 vs 14); hexproof up."
+ },
+ {
+  "name": "Marut",
+  "oracle_id": "4ba37a9e-6b80-4099-bd79-736123d0554b",
+  "mv": 8,
+  "body": "decent",
+  "rating": "decent",
+  "reason": "Body decent (14 vs 16); trample minor."
+ },
+ {
+  "name": "Old Gnawbone",
+  "oracle_id": "dff3f4c7-f792-4ca3-9b0a-0738e70664d9",
+  "mv": 7,
+  "body": "decent",
+  "rating": "good",
+  "reason": "Body decent (14 vs 14); flying up."
+ },
+ {
+  "name": "Qumulox",
+  "oracle_id": "cec11318-4578-4c66-a9be-1704df0c296c",
+  "mv": 8,
+  "body": "bad",
+  "rating": "decent",
+  "reason": "Body bad (9 vs 16); flying up."
+ },
+ {
+  "name": "Radiant, Serra Archangel",
+  "oracle_id": "4a8227ff-0ae4-4405-8e44-1f5187a7f9f5",
+  "mv": 7,
+  "body": "bad",
+  "rating": "decent",
+  "reason": "Body bad (10 vs 14); flying up; protection needs another flier."
+ },
+ {
+  "name": "The Tarrasque",
+  "oracle_id": "bfd66214-e576-4a7e-8559-4e4e51d56b98",
+  "mv": 9,
+  "body": "decent",
+  "rating": "good",
+  "reason": "Body decent (20 vs 18); attack fight is removal, up."
+ },
+ {
+  "name": "Ulamog's Crusher",
+  "oracle_id": "597bce51-af89-4d13-9a97-667b4f4f4694",
+  "mv": 8,
+  "body": "decent",
+  "rating": "good",
+  "reason": "Body decent (16 vs 16); annihilator up (rubric calibration)."
+ },
+ {
+  "name": "Copper Host Crusher",
+  "oracle_id": "6971eac1-afd0-46c3-a37f-4a26d50ef656",
+  "mv": 8,
+  "body": "decent",
+  "rating": "good",
+  "reason": "Body decent (16 vs 16); hexproof up."
+ },
+ {
+  "name": "End-Raze Forerunners",
+  "oracle_id": "69b52907-8aff-4f2a-a391-7d1ab2669b5c",
+  "mv": 8,
+  "body": "decent",
+  "rating": "good",
+  "reason": "Body decent (14 vs 16); three keywords up, team pump ETB."
+ },
+ {
+  "name": "Slag Strider",
+  "oracle_id": "2b154d55-37dd-4e5f-aa99-d4bc547cdec0",
+  "mv": 7,
+  "body": "bad",
+  "rating": "bad",
+  "reason": "Body bad (6 vs 14); no artifacts to sacrifice."
+ },
+ {
+  "name": "The Wise Sable",
+  "oracle_id": "c0d27f3e-90a4-47f5-bace-9e91d7a05022",
+  "mv": 7,
+  "body": "bad",
+  "rating": "bad",
+  "reason": "Body bad (10 vs 14); random enchantment token is mostly irrelevant or chaotic."
+ },
+ {
+  "name": "Spellweaver Duo",
+  "oracle_id": "1fd4204f-f627-4919-9d48-79b172f4560e",
+  "mv": 7,
+  "body": "bad",
+  "rating": "decent",
+  "reason": "Body bad (8 vs 14); ETB bounce removal up."
+ },
+ {
+  "name": "The Squadron Sinister",
+  "oracle_id": "3b7352e6-6508-491c-9935-426a6eebb429",
+  "mv": 7,
+  "body": "bad",
+  "rating": "decent",
+  "reason": "Body bad (10 vs 14); flying with haste up."
+ },
+ {
+  "name": "Highcliff Felidar",
+  "oracle_id": "43296f8b-58d9-446e-a538-1c4921552c41",
+  "mv": 7,
+  "body": "bad",
+  "rating": "decent",
+  "reason": "Body bad (10 vs 14); ETB destroys their biggest creature, up."
+ },
+ {
+  "name": "Zhou Yu, Chief Commander",
+  "oracle_id": "0b4742b7-e769-4354-beaf-6b4d18768ec1",
+  "mv": 7,
+  "body": "decent",
+  "rating": "bad",
+  "reason": "Body decent (16 vs 14); can't attack without enemy Islands, down."
+ },
+ {
+  "name": "Tombstalker",
+  "oracle_id": "944735ad-3f17-421a-b8fa-40f3bb8456f2",
+  "mv": 8,
+  "body": "bad",
+  "rating": "decent",
+  "reason": "Body bad (10 vs 16); flying up."
+ },
+ {
+  "name": "Marjhan",
+  "oracle_id": "3fdee2ab-7ec6-4fc6-ad99-f04571f94583",
+  "mv": 7,
+  "body": "decent",
+  "rating": "bad",
+  "reason": "Body decent (16 vs 14); no Islands so it is sacrificed at once."
+ },
+ {
+  "name": "Towering Baloth",
+  "oracle_id": "3607d700-5a05-4e68-8863-3514c68566ef",
+  "mv": 8,
+  "body": "bad",
+  "rating": "bad",
+  "reason": "Body bad (13 vs 16); vanilla."
+ },
+ {
+  "name": "Myojin of Night's Reach and Grim Betrayal",
+  "oracle_id": "46376bc5-a18c-4986-99d7-b3707c516c23",
+  "mv": 8,
+  "body": "decent",
+  "rating": "decent",
+  "reason": "Body decent (14 vs 16); indestructible counter only if cast."
+ },
+ {
+  "name": "Jungle Weaver",
+  "oracle_id": "a585186c-d7c2-4f8b-acdc-c5f9ab950398",
+  "mv": 7,
+  "body": "bad",
+  "rating": "bad",
+  "reason": "Body bad (11 vs 14); single reach minor."
+ },
+ {
+  "name": "Shaleskin Bruiser",
+  "oracle_id": "b90e370a-5080-485e-a957-93d5f60e6cdb",
+  "mv": 7,
+  "body": "bad",
+  "rating": "bad",
+  "reason": "Body bad (8 vs 14); no other Beasts."
+ },
+ {
+  "name": "Riven Turnbull",
+  "oracle_id": "2742d506-897f-4d30-ba43-ce0374984849",
+  "mv": 7,
+  "body": "decent",
+  "rating": "decent",
+  "reason": "Body decent (12 vs 14); mana ability irrelevant."
+ },
+ {
+  "name": "Starwinder",
+  "oracle_id": "face2dc0-37ba-4efe-b900-b5521567c943",
+  "mv": 7,
+  "body": "decent",
+  "rating": "decent",
+  "reason": "Body decent (14 vs 14); draws only lands."
+ },
+ {
+  "name": "Colossal Whale",
+  "oracle_id": "cd04b735-125f-47b5-a68e-ab2a008100b9",
+  "mv": 7,
+  "body": "bad",
+  "rating": "decent",
+  "reason": "Body bad (10 vs 14); attack exile removal up."
+ },
+ {
+  "name": "Count Nefaria",
+  "oracle_id": "5ec4f81e-ede4-4d45-b768-16583f6f5b8d",
+  "mv": 7,
+  "body": "decent",
+  "rating": "good",
+  "reason": "Body decent (12 vs 14); flying up."
+ },
+ {
+  "name": "Quilled Slagwurm",
+  "oracle_id": "5114f3e0-339d-46d6-9d44-97fa0afbd7c5",
+  "mv": 7,
+  "body": "decent",
+  "rating": "decent",
+  "reason": "Body decent (16 vs 14); vanilla."
+ },
+ {
+  "name": "Vish Kal, Blood Arbiter",
+  "oracle_id": "ba3bfe0c-2bd6-469c-802c-440b7caf7fb5",
+  "mv": 7,
+  "body": "bad",
+  "rating": "decent",
+  "reason": "Body bad (10 vs 14); flying lifelink up; sacrifice abilities need fodder."
+ },
+ {
+  "name": "Havoc Demon",
+  "oracle_id": "246d7f6b-7ffa-46dc-b5cb-6959f47a7dc3",
+  "mv": 7,
+  "body": "bad",
+  "rating": "decent",
+  "reason": "Body bad (10 vs 14); flying up; death trigger is symmetric."
+ },
+ {
+  "name": "Brinelin, the Moon Kraken",
+  "oracle_id": "1f00edd6-4321-48a1-9053-77c77b922aeb",
+  "mv": 8,
+  "body": "decent",
+  "rating": "good",
+  "reason": "Body decent (14 vs 16); ETB bounce removal up."
+ },
+ {
+  "name": "Walking Skyscraper",
+  "oracle_id": "90c763b9-6173-46ff-b31c-7dcafc774170",
+  "mv": 8,
+  "body": "decent",
+  "rating": "good",
+  "reason": "Body decent (16 vs 16); trample minor, hexproof while untapped up."
+ },
+ {
+  "name": "Bogardan Hellkite",
+  "oracle_id": "699bc130-2f1f-4bc8-a25f-9329e40efbb1",
+  "mv": 8,
+  "body": "bad",
+  "rating": "good",
+  "reason": "Body bad (10 vs 16); flying up, ETB 5 damage divided up."
+ },
+ {
+  "name": "Eldrazi Devastator",
+  "oracle_id": "bc08ac66-969c-4905-a2d6-16ff565be475",
+  "mv": 8,
+  "body": "decent",
+  "rating": "decent",
+  "reason": "Body decent (17 vs 16); trample minor."
+ },
+ {
+  "name": "Klauth, Unrivaled Ancient",
+  "oracle_id": "8cefa5d6-5151-4e75-8b72-f210a4c751ea",
+  "mv": 7,
+  "body": "bad",
+  "rating": "decent",
+  "reason": "Body bad (8 vs 14); flying with haste up; mana useless."
+ },
+ {
+  "name": "Siege Wurm",
+  "oracle_id": "8a802eae-abfb-47fd-8458-1689055531ef",
+  "mv": 7,
+  "body": "bad",
+  "rating": "bad",
+  "reason": "Body bad (10 vs 14); trample minor."
+ },
+ {
+  "name": "Technomancer",
+  "oracle_id": "3f97541e-34f3-4f7f-8ac2-7167b2ec9b33",
+  "mv": 7,
+  "body": "bad",
+  "rating": "bad",
+  "reason": "Body bad (6 vs 14); graveyard has no artifact creatures."
+ },
+ {
+  "name": "Waker of Waves",
+  "oracle_id": "3a19a959-ea83-404b-89f7-e5dbf4cb7995",
+  "mv": 7,
+  "body": "decent",
+  "rating": "good",
+  "reason": "Body decent (14 vs 14); opposing creatures get -1/-0, up."
+ },
+ {
+  "name": "Tishana, Voice of Thunder",
+  "oracle_id": "479dd04b-0048-446a-9202-a4dc9472e5c3",
+  "mv": 7,
+  "body": "bad",
+  "rating": "bad",
+  "reason": "Body is hand size of lands, small and unreliable."
+ },
+ {
+  "name": "Coliseum Behemoth",
+  "oracle_id": "076cf4f1-b3d4-4175-b976-938ad851cc0e",
+  "mv": 7,
+  "body": "decent",
+  "rating": "decent",
+  "reason": "Body decent (14 vs 14); trample minor; ETB mostly nothing."
+ },
+ {
+  "name": "Weaver of Lies",
+  "oracle_id": "bb2fca84-fc19-4c04-b146-1059aa975535",
+  "mv": 7,
+  "body": "bad",
+  "rating": "bad",
+  "reason": "Body bad (8 vs 14); can't be turned face up."
+ },
+ {
+  "name": "Myrkul, Lord of Bones",
+  "oracle_id": "11329dd8-b10b-4659-b747-fbdbecf16308",
+  "mv": 7,
+  "body": "decent",
+  "rating": "decent",
+  "reason": "Body decent (12 vs 14); conditions rarely met."
+ },
+ {
+  "name": "Lord of the Pit",
+  "oracle_id": "ea152809-85a2-4fde-8251-3b1f267e4443",
+  "mv": 7,
+  "body": "decent",
+  "rating": "bad",
+  "reason": "Body decent (14 vs 14); severe upkeep sacrifice or 7 damage (rubric calibration)."
+ },
+ {
+  "name": "Loamdragger Giant",
+  "oracle_id": "b7523824-8c3e-4735-8fbc-6a5f99d1e1ac",
+  "mv": 7,
+  "body": "decent",
+  "rating": "decent",
+  "reason": "Body decent (13 vs 14); vanilla."
+ },
+ {
+  "name": "Arcane Proxy",
+  "oracle_id": "792f8235-f23b-4858-bdd4-c7a186b7a470",
+  "mv": 7,
+  "body": "bad",
+  "rating": "bad",
+  "reason": "Body bad (7 vs 14); cast-only ETB lost."
+ },
+ {
+  "name": "Carnage Wurm",
+  "oracle_id": "007161cb-a44b-4443-a53a-dfaacc6cfb86",
+  "mv": 7,
+  "body": "decent",
+  "rating": "decent",
+  "reason": "Body decent (12 vs 14); trample minor; bloodthirst rarely on."
+ },
+ {
+  "name": "Shattered Seraph",
+  "oracle_id": "92eae6af-b915-4eb8-93c4-527f732bb712",
+  "mv": 7,
+  "body": "bad",
+  "rating": "decent",
+  "reason": "Body bad (8 vs 14); flying up; life gain minor."
+ },
+ {
+  "name": "Siege Behemoth",
+  "oracle_id": "cadf7be1-4a74-4163-bb2f-6bfbbb557973",
+  "mv": 7,
+  "body": "bad",
+  "rating": "good",
+  "reason": "Body bad (11 vs 14); hexproof up, attacking creatures all unblocked up."
+ },
+ {
+  "name": "Wowzer, the Aspirational",
+  "oracle_id": "affbbc80-3224-4c4e-bc57-a31f966f929f",
+  "mv": 7,
+  "body": "good",
+  "rating": "good",
+  "reason": "Body good (20 vs 14); win condition unreachable."
+ },
+ {
+  "name": "Inkwell Leviathan",
+  "oracle_id": "dbdd0963-b395-4cb8-ad9a-ed85a3e9f2e5",
+  "mv": 9,
+  "body": "decent",
+  "rating": "good",
+  "reason": "Body decent (18 vs 18); shroud up (rubric calibration)."
+ },
+ {
+  "name": "Ancient Brontodon",
+  "oracle_id": "745be03c-69dc-4239-a5e7-38587b56eac0",
+  "mv": 8,
+  "body": "decent",
+  "rating": "decent",
+  "reason": "Body decent (18 vs 16); vanilla (rubric calibration)."
+ },
+ {
+  "name": "Godsire",
+  "oracle_id": "4252d7f4-c582-4a21-b3af-829c84cb0b09",
+  "mv": 8,
+  "body": "decent",
+  "rating": "good",
+  "reason": "Body decent (16 vs 16); repeatable 8/8 tokens up."
+ },
+ {
+  "name": "Grozoth",
+  "oracle_id": "8ecbc87e-a63e-4afc-b5eb-2fc3dcd685f5",
+  "mv": 9,
+  "body": "decent",
+  "rating": "bad",
+  "reason": "Body decent (18 vs 18); defender with costly unlock, down."
+ },
+ {
+  "name": "Tromokratis",
+  "oracle_id": "9aa2f27b-4c00-44c1-8bc4-014350f05b6d",
+  "mv": 7,
+  "body": "decent",
+  "rating": "good",
+  "reason": "Body decent (16 vs 14); hexproof unless attacking/blocking and near-unblockable up."
+ }
+]

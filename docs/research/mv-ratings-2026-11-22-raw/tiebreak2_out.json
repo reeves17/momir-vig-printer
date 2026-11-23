@@ -1,0 +1,541 @@
+[
+ {
+  "name": "Pelakka Wurm",
+  "oracle_id": "d36075c2-de66-4202-9217-b1102a2bc14b",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "7/7 is decent; trample is one minor keyword and 7 life is not significant, so pass 1 over-rated it."
+ },
+ {
+  "name": "Chancellor of the Forge",
+  "oracle_id": "0aedf049-db6b-420e-80e7-591ed38d4fba",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "5/5 body is bad (10 vs 14); ETB makes at least one and often several hasty goblins, moving it up one; pass 1 over-rated it."
+ },
+ {
+  "name": "Shardless Outlander",
+  "oracle_id": "823afa57-faac-4a43-a403-c1bb0446d594",
+  "mv": 7,
+  "rating": "bad",
+  "reason": "6/5 = 11 is 2N-3 so bad, and trample alone is minor; pass 1 misjudged the band."
+ },
+ {
+  "name": "Zaffai and the Tempests",
+  "oracle_id": "3f8a8650-0e38-4926-8f48-526351e6a863",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "5/7 = 12 is 2N-2 so decent; the spell-casting ability is irrelevant; pass 1 misjudged the band."
+ },
+ {
+  "name": "Puresteel Angel",
+  "oracle_id": "be58eb0f-97c9-4b16-af86-d76bf85996d8",
+  "mv": 8,
+  "rating": "good",
+  "reason": "4/4 body is bad at MV 8, flying and indestructible each move it up, so good; pass 1 missed one of them."
+ },
+ {
+  "name": "Brimstone Dragon",
+  "oracle_id": "b20302d9-eb45-4895-9597-cf3af1abce56",
+  "mv": 8,
+  "rating": "decent",
+  "reason": "6/6 = 12 is bad at MV 8; flying plus haste count as one significant ability, so decent; pass 1 over-rated it."
+ },
+ {
+  "name": "Avatar of Fury",
+  "oracle_id": "4854f836-2247-43c3-adbc-1d1ee5eaf120",
+  "mv": 8,
+  "rating": "decent",
+  "reason": "6/6 body is bad at MV 8; flying moves it up, firebreathing is minor; pass 1 over-rated it."
+ },
+ {
+  "name": "Leviathan",
+  "oracle_id": "d8c49932-9b4f-4cb0-a7e9-4b7eb12203ee",
+  "mv": 9,
+  "rating": "bad",
+  "reason": "10/10 body but enters tapped, never untaps and attacking costs two Islands, so a severe drawback."
+ },
+ {
+  "name": "Defiant Bloodlord",
+  "oracle_id": "7bf5196d-a16c-418f-943c-2128e40c55da",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "4/5 = 9 is bad at MV 7; flying moves it up and the lifegain trigger is rarely live; pass 1 ignored flying."
+ },
+ {
+  "name": "Polyraptor",
+  "oracle_id": "e47e3a40-f51f-41ed-8e7c-06200a2abc22",
+  "mv": 8,
+  "rating": "decent",
+  "reason": "5/5 body is bad at MV 8; enrage copy engine is one significant ability, so decent; pass 1 over-rated it."
+ },
+ {
+  "name": "Ravenous Gigantotherium",
+  "oracle_id": "022624eb-c9d7-4110-bcc3-465c8d48fcd7",
+  "mv": 7,
+  "rating": "bad",
+  "reason": "3/3 body is far below 2N; its ETB damage is capped at 3 and the recoil likely kills it, so removal does not rescue it; pass 2 over-credited the ETB."
+ },
+ {
+  "name": "Shroudstomper",
+  "oracle_id": "36415fe3-6bf3-4fec-909c-6c16584c44eb",
+  "mv": 7,
+  "rating": "bad",
+  "reason": "5/5 = 10 is bad at MV 7; deathtouch is minor and a 2-point drain is not a board swing; pass 2 over-credited it."
+ },
+ {
+  "name": "Platinum Emperion",
+  "oracle_id": "bcd2f70c-36c2-44b2-9d4b-1000e9bb62b6",
+  "mv": 8,
+  "rating": "bad",
+  "reason": "8/8 body is decent, but your life can't change, so no one can ever be killed by damage: a severe drawback; pass 1 misread it."
+ },
+ {
+  "name": "Flowstone Thopter",
+  "oracle_id": "a3169d1a-fd8d-474e-9e9f-1bd7db510e8b",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "4/4 body is bad at MV 7; cheap repeatable flying moves it up one; pass 1 ignored it."
+ },
+ {
+  "name": "Tyrant of Valakut",
+  "oracle_id": "a4ddd9e2-ea59-4bba-bb2f-a655cabbb65c",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "5/4 = 9 is bad; flying moves it up, surge never paid; pass 1 ignored flying."
+ },
+ {
+  "name": "Trench Gorger",
+  "oracle_id": "a5e37c6e-ae42-4c98-ba20-840ea3c4a6ab",
+  "mv": 8,
+  "rating": "good",
+  "reason": "6/6 body is bad at MV 8, but the ETB lets you exile many library lands to make it a huge trampler, moving it up two; pass 1 missed that."
+ },
+ {
+  "name": "Sky-Blessed Samurai",
+  "oracle_id": "dad767d4-e7d4-4fe0-8a18-bb434c5268eb",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "4/4 body is bad at MV 7; flying moves it up; pass 1 ignored flying."
+ },
+ {
+  "name": "Tresserhorn Skyknight",
+  "oracle_id": "df344469-1177-4168-91af-3621b2a65182",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "5/3 body is bad; flying moves it up; pass 1 ignored flying."
+ },
+ {
+  "name": "Phyrexian Colossus",
+  "oracle_id": "caab555c-7852-418a-bdc3-f908af7e0932",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "8/8 = 16 is decent; near-unblockable is up, never untapping (8 life to untap) is down; pass 1 over-penalised."
+ },
+ {
+  "name": "Luminate Primordial",
+  "oracle_id": "c1bc819a-f291-4b55-94f7-269f160ce76b",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "4/7 = 11 is bad at MV 7; ETB exile removal moves it up; pass 1 over-rated it."
+ },
+ {
+  "name": "Depthshaker Titan",
+  "oracle_id": "23bf0648-7097-41df-a539-1d36ac42cf9c",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "5/5 body bad at MV 7; it is an artifact creature itself so haste, trample and melee together count as one significant ability; pass 1 misread it."
+ },
+ {
+  "name": "Filigree Angel",
+  "oracle_id": "4a261c42-825d-4965-8ea7-80d50c43474e",
+  "mv": 8,
+  "rating": "decent",
+  "reason": "4/4 body bad at MV 8; flying moves it up; the lifegain is minor; pass 1 ignored flying."
+ },
+ {
+  "name": "Fire Dragon",
+  "oracle_id": "349d8ef9-e07a-416f-a5b1-2c2be6bb322d",
+  "mv": 9,
+  "rating": "decent",
+  "reason": "6/6 = 12 is bad at MV 9; flying moves it up; ETB damage equals Mountains (about 2) is marginal; pass 2 over-credited the ETB."
+ },
+ {
+  "name": "Murktide Regent",
+  "oracle_id": "7f993ac7-c2cd-413c-a106-2c051a77ebf6",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "3/3 body is bad; flying moves it up and delve counters never come; pass 1 ignored flying."
+ },
+ {
+  "name": "Deep Spawn",
+  "oracle_id": "d1aba343-d85a-4829-bdfe-db31fcb3c320",
+  "mv": 8,
+  "rating": "bad",
+  "reason": "6/6 = 12 is bad at MV 8; the sacrifice-unless-mill upkeep is a real drawback and trample is minor, so it stays bad; pass 1 misread."
+ },
+ {
+  "name": "Order of Sacred Dusk",
+  "oracle_id": "0cb41c3f-5e6a-4c63-80b5-c9ab84b4e4bf",
+  "mv": 8,
+  "rating": "good",
+  "reason": "5/5 = 10 is bad at MV 8; flying+haste is one up and lifelink+exalted another, so good; pass 2 counted only one."
+ },
+ {
+  "name": "Darksteel Angel",
+  "oracle_id": "d0259f7d-9bd7-4722-8fb9-439768308516",
+  "mv": 9,
+  "rating": "good",
+  "reason": "4/4 body bad at MV 9; flying and indestructible each move it up, so good; pass 1 missed one."
+ },
+ {
+  "name": "Oyobi, Who Split the Heavens",
+  "oracle_id": "df5c1f34-94e4-4f89-b1af-943c430862d0",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "3/6 = 9 is bad; flying moves it up and the cast trigger never fires; pass 1 ignored flying."
+ },
+ {
+  "name": "Risen Sanctuary",
+  "oracle_id": "a2198d36-4e8c-4d64-bda5-a95d85398155",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "8/8 = 16 is decent; vigilance is minor; pass 1 over-rated it."
+ },
+ {
+  "name": "Archfiend of Sorrows",
+  "oracle_id": "fe84966e-0f0c-4df8-b61c-e9693492dfd8",
+  "mv": 7,
+  "rating": "good",
+  "reason": "4/5 = 9 is bad; flying and the one-sided ETB -2/-2 sweep each move it up; pass 1 missed the second."
+ },
+ {
+  "name": "Karplusan Giant",
+  "oracle_id": "f0fac3bc-a566-448e-a9a2-10927a49f182",
+  "mv": 7,
+  "rating": "bad",
+  "reason": "3/3 body at MV 7 and no snow lands exist, so the pump is dead."
+ },
+ {
+  "name": "Lady Caleria",
+  "oracle_id": "74284bbc-b011-4e16-b8d5-7ddacc77f9d7",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "3/6 = 9 is bad; free repeatable 3 damage to attackers or blockers is one significant ability; pass 1 over-rated it."
+ },
+ {
+  "name": "Ghastbark Twins",
+  "oracle_id": "bdd0d01d-b9f2-4c3f-9b3b-04e122013de5",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "7/7 is decent; trample and extra blocking are minor; pass 1 over-rated it."
+ },
+ {
+  "name": "Zopandrel, Hunger Dominus",
+  "oracle_id": "b168e4e6-f572-4d9f-b98f-95b2611354cb",
+  "mv": 7,
+  "rating": "good",
+  "reason": "4/6 = 10 is bad, but doubling P/T of itself and all your creatures every combat (8/12 in combat) swings the board; pass 2 undervalued it."
+ },
+ {
+  "name": "Yidaro, Wandering Monster",
+  "oracle_id": "6c0e22f2-f0f3-43e6-87c5-c543032112d8",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "8/8 = 16 is decent; haste and trample are not enough to move it; pass 1 over-rated it."
+ },
+ {
+  "name": "Oakgnarl Warrior",
+  "oracle_id": "5cafdf77-5500-4471-a848-89863eea2a35",
+  "mv": 7,
+  "rating": "good",
+  "reason": "5/7 = 12 is decent; vigilance plus trample are two minor keywords, one significant ability, so good; pass 1 missed that."
+ },
+ {
+  "name": "Thunder Dragon",
+  "oracle_id": "70d9579f-c8a6-4406-afe1-9291fe5ee736",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "5/5 body is bad; flying moves it up; the 3-damage sweep hits both sides and offsets itself; pass 1 over-rated it."
+ },
+ {
+  "name": "Chromescale Drake",
+  "oracle_id": "534eb5bd-1eb0-4a12-8e98-e964495aa7e9",
+  "mv": 9,
+  "rating": "decent",
+  "reason": "3/4 = 7 is far below 2N at MV 9; flying moves it up one by the rubric but it remains weak; pass 1 ignored flying."
+ },
+ {
+  "name": "Reya Dawnbringer",
+  "oracle_id": "08d1a5d1-141d-48e3-ac22-c2529191cb13",
+  "mv": 9,
+  "rating": "decent",
+  "reason": "4/6 = 10 is bad at MV 9; flying moves it up and recursion has no targets; pass 1 ignored flying."
+ },
+ {
+  "name": "Hearthcage Giant",
+  "oracle_id": "7e523d42-c7d8-47d1-8874-230920f03345",
+  "mv": 8,
+  "rating": "decent",
+  "reason": "5/5 body is bad at MV 8; ETB makes two 3/1 tokens, moving it up one; pass 1 over-rated it."
+ },
+ {
+  "name": "Moldgraf Monstrosity",
+  "oracle_id": "3c4d5392-27cf-492e-9ae1-dee330b82223",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "8/8 = 16 is decent; trample is minor and the death trigger finds no creature cards; pass 1 over-rated it."
+ },
+ {
+  "name": "Arashin Sovereign",
+  "oracle_id": "cb58055f-8190-4bc7-ad32-844ca66fd2b0",
+  "mv": 7,
+  "rating": "good",
+  "reason": "6/6 = 12 is decent at MV 7; flying moves it up; library recursion is irrelevant; pass 1 ignored flying."
+ },
+ {
+  "name": "Zhou Yu, Chief Commander",
+  "oracle_id": "0b4742b7-e769-4354-beaf-6b4d18768ec1",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "8/8 is decent and the Island condition is usually met given mixed basics, so no real drawback; pass 2 over-penalised."
+ },
+ {
+  "name": "Conspiracy Unraveler",
+  "oracle_id": "e4541d02-2860-46ef-b630-1d6307b60766",
+  "mv": 7,
+  "rating": "good",
+  "reason": "6/6 = 12 is decent; flying moves it up; the evidence-cost clause is irrelevant; pass 1 ignored flying."
+ },
+ {
+  "name": "Shivan Branch-Burner",
+  "oracle_id": "bf7f5e9d-de3d-4a29-af25-f0b56336cecb",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "4/4 body is bad; flying with haste counts as one significant ability; pass 1 ignored it."
+ },
+ {
+  "name": "Arcbound Overseer",
+  "oracle_id": "d57eb294-9707-4f93-82ad-b22d5f68c6c9",
+  "mv": 8,
+  "rating": "decent",
+  "reason": "Modular 6 makes it 6/6 = 12, bad at MV 8; its upkeep grows itself every turn, moving it up; pass 1 called the ability irrelevant."
+ },
+ {
+  "name": "Kalitas, Bloodchief of Ghet",
+  "oracle_id": "003bf21f-6815-4098-a186-aa15f5947541",
+  "mv": 7,
+  "rating": "good",
+  "reason": "5/5 body is bad; repeatable destroy plus a copy token is removal plus a board swing, two ups; pass 2 counted only one."
+ },
+ {
+  "name": "Aven Fateshaper",
+  "oracle_id": "739d93c4-8d7b-4a54-bb6e-1d283e333392",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "4/5 = 9 is bad; flying moves it up; library peeking is irrelevant; pass 1 ignored flying."
+ },
+ {
+  "name": "Rampaging War Mammoth",
+  "oracle_id": "05e910aa-cf84-468c-8a48-256588cbbf08",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "9/7 = 16 is 2N+2 so decent; trample is minor; cycling does nothing; pass 1 over-rated it."
+ },
+ {
+  "name": "Terisian Mindbreaker",
+  "oracle_id": "d16fcb45-7fe7-4640-a325-badb64cadd62",
+  "mv": 7,
+  "rating": "good",
+  "reason": "6/4 body is bad; attack trigger halves the opponent's library each attack, a near-win condition; pass 1 called the unearth text the only ability."
+ },
+ {
+  "name": "Necropolis Fiend",
+  "oracle_id": "bb714bc6-9f32-42f6-9064-f28a383675b5",
+  "mv": 9,
+  "rating": "decent",
+  "reason": "4/5 = 9 is bad at MV 9; flying moves it up; the graveyard-land ability is marginal; pass 1 ignored flying."
+ },
+ {
+  "name": "Demolisher Spawn",
+  "oracle_id": "17bdd827-2e89-4559-939a-fc5c153189ed",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "7/7 is decent; trample and haste are minor and delirium never turns on; pass 1 over-rated it."
+ },
+ {
+  "name": "Silent Sentinel",
+  "oracle_id": "26396b80-e5b7-44f5-916c-56a9215a7a49",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "4/6 = 10 is bad; flying moves it up; the attack trigger returns nothing; pass 1 ignored flying."
+ },
+ {
+  "name": "Gloomfang Mauler",
+  "oracle_id": "5437f560-7f61-4326-be8e-15d74bf4e6ec",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "5/5 backup on itself makes a 7/7 = 14, decent; menace is minor; pass 1 over-rated it."
+ },
+ {
+  "name": "Glacier Godmaw",
+  "oracle_id": "300e48df-7f7f-47ff-b450-8ba7bd1b1c67",
+  "mv": 7,
+  "rating": "good",
+  "reason": "6/6 = 12 is decent; landfall gives the whole team +1/+1 and haste on each land drop, which is significant; pass 2 undervalued it."
+ },
+ {
+  "name": "Crash of Rhinos",
+  "oracle_id": "b2d7251e-2848-4b85-8d99-7c43be163dfb",
+  "mv": 8,
+  "rating": "bad",
+  "reason": "8/4 = 12 vs 16 is 2N-4 so bad; trample is minor; pass 1 misjudged the band."
+ },
+ {
+  "name": "Denizen of the Deep",
+  "oracle_id": "fc1bb5b9-5e36-4154-b683-e62f4f66f2b6",
+  "mv": 8,
+  "rating": "decent",
+  "reason": "11/11 is good but ETB bounces your other tokens (they vanish) which is a real, one-time drawback, not a recurring sacrifice, so down one; pass 2 called it severe."
+ },
+ {
+  "name": "Mirrorshell Crab",
+  "oracle_id": "cd727e02-5064-4b89-9398-e3cc4463ba56",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "5/7 = 12 is decent; ward is minor; pass 2 over-rated it."
+ },
+ {
+  "name": "Ethersworn Sphinx",
+  "oracle_id": "71366469-04ea-4526-bf24-7abc02fdc5ab",
+  "mv": 9,
+  "rating": "decent",
+  "reason": "4/4 = 8 is bad at MV 9; flying moves it up and cascade never happens; pass 1 ignored flying."
+ },
+ {
+  "name": "Ith, High Arcanist",
+  "oracle_id": "eb933723-b879-44c8-bbc8-d8c84ce5ab12",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "3/5 = 8 is bad; the free repeatable attacker-neutralising untap-and-prevent is a significant ability; pass 2 undervalued it."
+ },
+ {
+  "name": "Allosaurus Rider",
+  "oracle_id": "176508ba-c107-4694-8dd7-ea34fca3b299",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "P/T is 1 plus lands, about 8/8 = 16 at MV 7, which is decent; pass 2 undercounted lands."
+ },
+ {
+  "name": "Skarrg Goliath",
+  "oracle_id": "72350461-8231-4737-a57f-f20fb5d179a3",
+  "mv": 8,
+  "rating": "decent",
+  "reason": "9/9 = 18 is 2N+2 so decent; trample is minor; bloodrush is irrelevant; pass 1 over-rated it."
+ },
+ {
+  "name": "Body of Jukai",
+  "oracle_id": "90d33e75-17bd-4fc9-82f5-eff254135df5",
+  "mv": 9,
+  "rating": "bad",
+  "reason": "8/5 = 13 vs 18 is bad at MV 9; trample is minor and soulshift is dead; pass 1 misjudged the band."
+ },
+ {
+  "name": "Thing from the Deep",
+  "oracle_id": "9542bd7f-bb99-4b59-a4e3-b88ed9f798bf",
+  "mv": 9,
+  "rating": "bad",
+  "reason": "9/9 is decent but each attack costs an Island sacrifice or the creature, a real drawback that drops it to bad here since lands fuel Momir; pass 2 agrees."
+ },
+ {
+  "name": "Tombstalker",
+  "oracle_id": "944735ad-3f17-421a-b8fa-40f3bb8456f2",
+  "mv": 8,
+  "rating": "decent",
+  "reason": "5/5 = 10 is bad at MV 8; flying moves it up; pass 1 ignored flying."
+ },
+ {
+  "name": "Nicol Bolas",
+  "oracle_id": "e26bf6a9-b31c-4bc0-b55b-c01f2f69be6b",
+  "mv": 8,
+  "rating": "decent",
+  "reason": "7/7 = 14 is decent at MV 8; flying and discarding the opponent's land hand are up, the UBR upkeep is down; net decent."
+ },
+ {
+  "name": "Breaker of Armies",
+  "oracle_id": "0be1ace3-2b3d-4465-b63a-be523f73df36",
+  "mv": 8,
+  "rating": "decent",
+  "reason": "10/8 = 18 is decent; forced blocking is roughly neutral; pass 1 over-rated it."
+ },
+ {
+  "name": "The Balrog of Moria",
+  "oracle_id": "d73191d8-6f94-4fba-acd2-2d0490e3ac00",
+  "mv": 7,
+  "rating": "good",
+  "reason": "8/8 = 16 is decent; haste with trample plus a death trigger that exiles an opposing creature moves it up; pass 2 ignored the death trigger."
+ },
+ {
+  "name": "Meteor Golem",
+  "oracle_id": "d9f11aa1-9219-42a8-85a9-a8f204160706",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "3/3 body is bad at MV 7; ETB destroy any nonland permanent moves it up; pass 1 over-rated it."
+ },
+ {
+  "name": "Doc Ock, Evil Inventor",
+  "oracle_id": "3e0738af-00ec-4707-a56d-85b5a5ce4529",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "8/8 = 16 is decent; the artifact ability has no targets; pass 1 over-rated it."
+ },
+ {
+  "name": "Amugaba",
+  "oracle_id": "73a1552e-bbfa-445e-8306-b347354c0364",
+  "mv": 7,
+  "rating": "good",
+  "reason": "6/6 = 12 is decent at MV 7; flying moves it up; the bounce ability is irrelevant; pass 1 ignored flying."
+ },
+ {
+  "name": "Sepulchral Primordial",
+  "oracle_id": "480454a0-fb10-432b-a963-8b0c0ffc6680",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "5/4 = 9 is bad; intimidate against a mixed-color opponent is partial evasion, moving it up; ETB finds no creatures; pass 1 ignored intimidate."
+ },
+ {
+  "name": "Shrouded Serpent",
+  "oracle_id": "6e0deb42-f876-4fb8-9536-6d9a42bd6e5e",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "4/4 body is bad; opponent can rarely pay 4 on top of Momir, so it is effectively unblockable; pass 1 ignored that."
+ },
+ {
+  "name": "Bladewing the Risen",
+  "oracle_id": "c22cc70a-9533-4bfc-b3ce-b2d43a73f0c1",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "4/4 body is bad; flying moves it up; ETB finds no Dragon in the graveyard; pass 1 ignored flying."
+ },
+ {
+  "name": "Lady Orca",
+  "oracle_id": "fcae9e87-50af-46b4-ab48-42ed92985e10",
+  "mv": 7,
+  "rating": "bad",
+  "reason": "7/4 = 11 is 2N-3 so bad and it is vanilla; pass 1 misjudged the band."
+ },
+ {
+  "name": "Ashen Monstrosity",
+  "oracle_id": "01906aae-fc53-40b0-a386-dae43e4f437f",
+  "mv": 7,
+  "rating": "bad",
+  "reason": "7/4 = 11 is bad at MV 7; haste is minor and must-attack is a real drawback; pass 1 misjudged the band."
+ },
+ {
+  "name": "Vizzerdrix",
+  "oracle_id": "a6649a99-c9cd-474e-91f2-cc8e75496864",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "6/6 = 12 is 2N-2 so decent vanilla; pass 1 misjudged the band."
+ }
+]

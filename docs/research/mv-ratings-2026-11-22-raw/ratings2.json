@@ -1,0 +1,954 @@
+[
+{
+"name": "Dargo, the Shipwrecker",
+"oracle_id": "a2414a2d-0fd8-4084-8762-ace48f70c853",
+"mv": 7,
+"rating": "decent",
+"reason": "Trample 7/5 is slightly undersized"
+},
+{
+"name": "Darigaaz Reincarnated",
+"oracle_id": "c2f42c67-ff88-4248-bfa5-79a18c6473d5",
+"mv": 7,
+"rating": "good",
+"reason": "7/7 flying trample haste"
+},
+{
+"name": "Darksteel Gargoyle",
+"oracle_id": "73010421-374f-458e-aa88-248ef8ae4f8b",
+"mv": 7,
+"rating": "decent",
+"reason": "Unkillable flying blocker but only 3 power"
+},
+{
+"name": "Darksteel Splicer",
+"oracle_id": "63a0f0a2-bafc-4cd0-a4ed-42ce58cd3e9b",
+"mv": 7,
+"rating": "decent",
+"reason": "Leaves a 3/3 indestructible Golem beside a 1/1"
+},
+{
+"name": "Dawnglade Regent",
+"oracle_id": "bb1c6266-5e25-4a5b-b15a-faeda3ce04dc",
+"mv": 7,
+"rating": "good",
+"reason": "8/8 with hexproof for the team"
+},
+{
+"name": "Death-Mask Duplicant",
+"oracle_id": "8bdaa661-861b-4f91-83ea-467e34e11cc3",
+"mv": 7,
+"rating": "bad",
+"reason": "5/5 with no creature cards in graveyard to imprint"
+},
+{
+"name": "Death-Rattle Oni",
+"oracle_id": "bea40c67-73ca-4b5e-b902-5de07f21585c",
+"mv": 7,
+"rating": "bad",
+"reason": "5/4 whose ETB wipe rarely matters"
+},
+{
+"name": "Deathbringer Regent",
+"oracle_id": "71b5fdf2-4475-4102-85eb-9be164a9ae29",
+"mv": 7,
+"rating": "decent",
+"reason": "5/6 flyer; ETB needs a cast"
+},
+{
+"name": "Deceiver of Form",
+"oracle_id": "18c58328-518f-4228-bb1b-2433f3fb21f2",
+"mv": 7,
+"rating": "good",
+"reason": "8/8 body at MV 7"
+},
+{
+"name": "Defiant Bloodlord",
+"oracle_id": "7bf5196d-a16c-418f-943c-2128e40c55da",
+"mv": 7,
+"rating": "bad",
+"reason": "4/5 flyer with no lifegain to use"
+},
+{
+"name": "Delraich",
+"oracle_id": "38f9e766-a2ad-437b-a38c-d6f3ffd261fb",
+"mv": 7,
+"rating": "decent",
+"reason": "6/6 trample"
+},
+{
+"name": "Demolisher Spawn",
+"oracle_id": "17bdd827-2e89-4559-939a-fc5c153189ed",
+"mv": 7,
+"rating": "good",
+"reason": "7/7 trample haste"
+},
+{
+"name": "Demon of Loathing",
+"oracle_id": "2e55fc03-779c-4a71-beb7-aa0ade738c24",
+"mv": 7,
+"rating": "good",
+"reason": "7/7 flying trample with edict on hit"
+},
+{
+"name": "Depthshaker Titan",
+"oracle_id": "23bf0648-7097-41df-a539-1d36ac42cf9c",
+"mv": 7,
+"rating": "bad",
+"reason": "5/5 with no useful ETB"
+},
+{
+"name": "Phage the Untouchable",
+"oracle_id": "09d01406-b529-4c3b-900e-d8c889a4c400",
+"mv": 7,
+"rating": "bad",
+"reason": "Loses the game when not cast"
+},
+{
+"name": "Devourer of Destiny",
+"oracle_id": "89215e6d-ebe7-4eb0-9999-11ee2e6eb1d2",
+"mv": 7,
+"rating": "bad",
+"reason": "6/6 with only a cast trigger"
+},
+{
+"name": "Diabolic Machine",
+"oracle_id": "afd9b232-3f46-40c5-b1cf-2a7e8c955eba",
+"mv": 7,
+"rating": "bad",
+"reason": "4/4 needing mana to regenerate"
+},
+{
+"name": "Diluvian Primordial",
+"oracle_id": "f21ce158-2925-4658-ab7b-b73718d31965",
+"mv": 7,
+"rating": "decent",
+"reason": "5/5 flyer; ETB finds no spells in graveyards"
+},
+{
+"name": "Displaced Dinosaurs",
+"oracle_id": "bc0daba2-c51c-44b0-a4a3-806f2acd9aa6",
+"mv": 7,
+"rating": "decent",
+"reason": "Vanilla 7/7"
+},
+{
+"name": "Djinn Illuminatus",
+"oracle_id": "d7dcf1be-2779-419d-8c90-03800f9e7ea2",
+"mv": 7,
+"rating": "bad",
+"reason": "3/5 flyer with spell-only ability"
+},
+{
+"name": "Djinn of the Lamp",
+"oracle_id": "72b42c63-fe4d-4823-9692-30fb5bab384a",
+"mv": 7,
+"rating": "decent",
+"reason": "5/6 flyer"
+},
+{
+"name": "Lord of the Pit",
+"oracle_id": "ea152809-85a2-4fde-8251-3b1f267e4443",
+"mv": 7,
+"rating": "bad",
+"reason": "Upkeep sacrifice or 7 damage to you"
+},
+{
+"name": "Doc Ock, Evil Inventor",
+"oracle_id": "3e0738af-00ec-4707-a56d-85b5a5ce4529",
+"mv": 7,
+"rating": "good",
+"reason": "8/8 body at MV 7"
+},
+{
+"name": "Doctor Octopus, Master Planner",
+"oracle_id": "2fecfbef-e521-4025-94ea-451c9abde3de",
+"mv": 7,
+"rating": "bad",
+"reason": "4/8 with nothing useful"
+},
+{
+"name": "Avenger of Zendikar",
+"oracle_id": "4ba5b3f6-503b-43e6-b66e-4f8c55cffed7",
+"mv": 7,
+"rating": "good",
+"reason": "5/5 plus a pile of Plants that grow with landfall"
+},
+{
+"name": "Doomgape",
+"oracle_id": "ab94d8f7-f811-436a-9a22-9a12bd929e98",
+"mv": 7,
+"rating": "bad",
+"reason": "Must sacrifice a creature each upkeep, likely itself"
+},
+{
+"name": "Dragon Mage",
+"oracle_id": "eab71e4e-27c3-4c41-b95f-259c1d14b97a",
+"mv": 7,
+"rating": "decent",
+"reason": "5/5 flyer; hand wheel is minor"
+},
+{
+"name": "Dragonlord Atarka",
+"oracle_id": "daff70a4-a990-47c9-b6ef-2c379272c8a3",
+"mv": 7,
+"rating": "good",
+"reason": "8/8 flying trample with 5 damage ETB"
+},
+{
+"name": "Drakuseth, Maw of Flames",
+"oracle_id": "060deaff-44d6-4f03-9568-bcb7add80255",
+"mv": 7,
+"rating": "good",
+"reason": "7/7 flyer that deals 10 damage per attack"
+},
+{
+"name": "Dread Defiler",
+"oracle_id": "ebdd0027-3340-459e-a598-dd416e76744f",
+"mv": 7,
+"rating": "decent",
+"reason": "6/8 body, ability needs graveyard creatures"
+},
+{
+"name": "Dread Linnorm // Scale Deflection",
+"oracle_id": "1bf04a2a-7f96-412c-9d91-034bef26e1b6",
+"mv": 7,
+"rating": "decent",
+"reason": "7/6 with partial evasion"
+},
+{
+"name": "Dreadfeast Demon",
+"oracle_id": "aa364a33-7c72-4096-b8ed-ca9d5515c3fe",
+"mv": 7,
+"rating": "good",
+"reason": "6/6 flyer that copies itself"
+},
+{
+"name": "Dream Pillager",
+"oracle_id": "504cc26d-3fd5-4391-9d30-f0614e5c8bbc",
+"mv": 7,
+"rating": "bad",
+"reason": "4/4 flyer with nothing relevant"
+},
+{
+"name": "Drogskol Cavalry",
+"oracle_id": "a8bac5a8-5a60-4f7a-a4d6-cb922da92472",
+"mv": 7,
+"rating": "decent",
+"reason": "4/4 flyer with a mana-sink token maker"
+},
+{
+"name": "Drogskol Reaver",
+"oracle_id": "68175b49-f1e6-4b34-aad9-20d61a43d427",
+"mv": 7,
+"rating": "good",
+"reason": "6 flying lifelink double strike damage"
+},
+{
+"name": "Drowner of Truth // Drowned Jungle",
+"oracle_id": "db19a27a-ee22-4931-ae3c-0ce21f456ea6",
+"mv": 7,
+"rating": "decent",
+"reason": "7/6; token trigger needs a cast"
+},
+{
+"name": "Drownyard Lurker",
+"oracle_id": "7cf5c3dd-5c07-4eaf-8227-6f4e7f9b134d",
+"mv": 7,
+"rating": "decent",
+"reason": "7/7 vigilance"
+},
+{
+"name": "Dusk Feaster",
+"oracle_id": "3d56d82b-03a6-41cf-9833-c4efd8be6ea7",
+"mv": 7,
+"rating": "bad",
+"reason": "4/5 flyer for 7"
+},
+{
+"name": "Dusk Mangler",
+"oracle_id": "74de3356-9779-40f9-9881-fe795a1d5bbd",
+"mv": 7,
+"rating": "good",
+"reason": "ETB edict, discard and 4 life loss"
+},
+{
+"name": "Duskdale Wurm",
+"oracle_id": "aba4e290-b597-4c93-b3dd-745ca45ad72d",
+"mv": 7,
+"rating": "good",
+"reason": "7/7 trample"
+},
+{
+"name": "Eater of Hope",
+"oracle_id": "3055381a-fb6b-47a3-8e77-a44768808e27",
+"mv": 7,
+"rating": "decent",
+"reason": "6/4 flyer"
+},
+{
+"name": "Ebon Dragon",
+"oracle_id": "12e4d2bd-83e9-4120-a2e8-0645c0ed2387",
+"mv": 7,
+"rating": "decent",
+"reason": "5/4 flyer with minor ETB"
+},
+{
+"name": "Ebony Rhino",
+"oracle_id": "3d2b5201-c2bf-4753-89ad-543795740216",
+"mv": 7,
+"rating": "bad",
+"reason": "4/5 trample is undersized"
+},
+{
+"name": "Ulamog's Crusher",
+"oracle_id": "597bce51-af89-4d13-9a97-667b4f4f4694",
+"mv": 8,
+"rating": "good",
+"reason": "8/8 annihilator 2"
+},
+{
+"name": "Eddymurk Crab",
+"oracle_id": "3c345e24-1726-45ac-91ca-e348d1e7acfe",
+"mv": 7,
+"rating": "decent",
+"reason": "5/5 with tap-two-blockers ETB"
+},
+{
+"name": "Elder Brain",
+"oracle_id": "e537bd23-7368-459b-badf-b7b7c112c88a",
+"mv": 7,
+"rating": "decent",
+"reason": "6/6 menace"
+},
+{
+"name": "Elder Land Wurm",
+"oracle_id": "5948381a-419d-4b8b-8ea2-ea623cb0d606",
+"mv": 7,
+"rating": "bad",
+"reason": "Defender body"
+},
+{
+"name": "Elder Spawn",
+"oracle_id": "363b2213-4c70-4cb0-b895-81393c1082a7",
+"mv": 7,
+"rating": "bad",
+"reason": "Must sacrifice an Island each upkeep"
+},
+{
+"name": "Elderscale Wurm",
+"oracle_id": "1e81454a-ce30-4e41-9d09-3256ae30efc2",
+"mv": 7,
+"rating": "good",
+"reason": "7/7 trample with a life floor"
+},
+{
+"name": "Elesh Norn, Grand Cenobite",
+"oracle_id": "958d71ff-c9f7-46f0-96ca-79e7f4d65a16",
+"mv": 7,
+"rating": "good",
+"reason": "Huge anthem and opposing shrink"
+},
+{
+"name": "Emergent Woodwurm",
+"oracle_id": "a74e41b4-6284-453c-a586-d575735dca65",
+"mv": 7,
+"rating": "decent",
+"reason": "Backup on itself makes it a 7/7; attack trigger can drop lands"
+},
+{
+"name": "Emeria Shepherd",
+"oracle_id": "473da1b6-232b-4428-a66d-30262246b47a",
+"mv": 7,
+"rating": "bad",
+"reason": "4/4 flyer with graveyard-reliant ability"
+},
+{
+"name": "Emmara Tandris",
+"oracle_id": "38a71429-e673-4de4-80a8-f59e5cf98acc",
+"mv": 7,
+"rating": "good",
+"reason": "Prevents all damage to your creature tokens"
+},
+{
+"name": "Engulfing Slagwurm",
+"oracle_id": "0340cfcb-fc96-40d2-8175-31a0093615bb",
+"mv": 7,
+"rating": "good",
+"reason": "7/7 that destroys what it fights"
+},
+{
+"name": "Enigma Sphinx",
+"oracle_id": "6fb84ecd-ab60-4c2c-987d-8a0749db5777",
+"mv": 7,
+"rating": "decent",
+"reason": "5/5 flyer"
+},
+{
+"name": "Enigma Thief",
+"oracle_id": "d39a1e12-bb6b-4e7a-96a4-5dab98084716",
+"mv": 7,
+"rating": "good",
+"reason": "5/5 flyer that bounces a token"
+},
+{
+"name": "Enormous Baloth",
+"oracle_id": "6189cd17-61aa-420a-ba53-5ddaf2bbc2ba",
+"mv": 7,
+"rating": "decent",
+"reason": "Vanilla 7/7"
+},
+{
+"name": "Errant Ephemeron",
+"oracle_id": "c77b89ec-4514-4e62-a508-2012f38a3e15",
+"mv": 7,
+"rating": "bad",
+"reason": "4/4 flyer for 7"
+},
+{
+"name": "Etali, Primal Conqueror // Etali, Primal Sickness",
+"oracle_id": "7514e401-7aa1-405d-9f7a-312b4e630cc2",
+"mv": 7,
+"rating": "good",
+"reason": "7/7 trample; ETB exiles both libraries so opponent draws out first"
+},
+{
+"name": "Eternal Dragon",
+"oracle_id": "04d8615c-3883-4251-9790-1d8a4a40e142",
+"mv": 7,
+"rating": "decent",
+"reason": "5/5 flyer"
+},
+{
+"name": "Exquisite Archangel",
+"oracle_id": "472efb69-47c8-4c93-b60a-f6dba4364b8c",
+"mv": 7,
+"rating": "good",
+"reason": "5/5 flyer that saves you from losing once"
+},
+{
+"name": "Eye of Duskmantle",
+"oracle_id": "04e7f739-fe50-440d-aa3d-e547295044a8",
+"mv": 7,
+"rating": "decent",
+"reason": "3/8 flying lifelink"
+},
+{
+"name": "Fang Dragon // Forktail Sweep",
+"oracle_id": "c075637a-e94c-4b8d-8a9e-20ee3dfa8fe7",
+"mv": 7,
+"rating": "decent",
+"reason": "6/3 flyer"
+},
+{
+"name": "Fangorn, Tree Shepherd",
+"oracle_id": "04166d20-88c9-4c89-be9d-3e422f90959a",
+"mv": 7,
+"rating": "bad",
+"reason": "4/10 with irrelevant abilities"
+},
+{
+"name": "Inkwell Leviathan",
+"oracle_id": "dbdd0963-b395-4cb8-ad9a-ed85a3e9f2e5",
+"mv": 9,
+"rating": "good",
+"reason": "7/11 trample shroud islandwalk"
+},
+{
+"name": "Faultgrinder",
+"oracle_id": "4aa34391-d532-48e5-a125-2619d04f27ff",
+"mv": 7,
+"rating": "decent",
+"reason": "4/4 trample with land destruction ETB"
+},
+{
+"name": "Fell Shepherd",
+"oracle_id": "5fd78088-53db-453b-90a3-b8426b0a8269",
+"mv": 7,
+"rating": "decent",
+"reason": "8/6 with a sacrifice ability"
+},
+{
+"name": "Fen Hauler",
+"oracle_id": "0f909cfd-c643-48d2-983a-da2e38cd2bff",
+"mv": 7,
+"rating": "bad",
+"reason": "5/5 for 7 with no abilities that matter"
+},
+{
+"name": "Ferrafor, Young Yew",
+"oracle_id": "a46f9136-b904-403e-b263-e99c9a2fe2ec",
+"mv": 7,
+"rating": "bad",
+"reason": "4/7 with weak ETB"
+},
+{
+"name": "Flaming Tyrannosaurus",
+"oracle_id": "89505f24-6c96-4062-8171-1851f7e7395b",
+"mv": 7,
+"rating": "bad",
+"reason": "5/5 menace for 7"
+},
+{
+"name": "Fleet Swallower",
+"oracle_id": "52d349e7-4bd2-468a-ab26-df8cd262f6f6",
+"mv": 7,
+"rating": "decent",
+"reason": "6/6 whose attacks mill half the library"
+},
+{
+"name": "Fleshpulper Giant",
+"oracle_id": "7cdeecb5-354a-4a6c-989f-d8c9554befb7",
+"mv": 7,
+"rating": "bad",
+"reason": "4/4 with conditional removal"
+},
+{
+"name": "Flora Colossus",
+"oracle_id": "04dce348-be42-443a-a88d-c47436ba2ec4",
+"mv": 7,
+"rating": "decent",
+"reason": "Hexproof body scaling with lands"
+},
+{
+"name": "Flowstone Thopter",
+"oracle_id": "a3169d1a-fd8d-474e-9e9f-1bd7db510e8b",
+"mv": 7,
+"rating": "bad",
+"reason": "4/4 needing mana to fly"
+},
+{
+"name": "Foe-Razer Regent",
+"oracle_id": "e7dd3e2c-34a5-4097-b6d1-2ccd097fe57f",
+"mv": 7,
+"rating": "good",
+"reason": "4/5 flyer with fight ETB and counters"
+},
+{
+"name": "Frogmyr Enforcer",
+"oracle_id": "ccc7de36-aafc-4d87-80f7-fc2effc976eb",
+"mv": 7,
+"rating": "bad",
+"reason": "4/4 for 7"
+},
+{
+"name": "Frost Fair Lure Fish",
+"oracle_id": "51e0a61d-69f0-475d-b40b-50d69252800d",
+"mv": 7,
+"rating": "good",
+"reason": "7/7 plus Fish tokens and Treasures"
+},
+{
+"name": "Fungal Colossus",
+"oracle_id": "ce25dd89-dcc7-4576-b148-ef4c1cd5290c",
+"mv": 7,
+"rating": "bad",
+"reason": "5/5 for 7"
+},
+{
+"name": "Fungal Shambler",
+"oracle_id": "9991941e-436f-42d4-8b0c-1ee84234774b",
+"mv": 7,
+"rating": "decent",
+"reason": "6/4 trample"
+},
+{
+"name": "Sphinx of the Steel Wind",
+"oracle_id": "1c96772b-463c-4655-836b-cf6e9dc6319f",
+"mv": 8,
+"rating": "good",
+"reason": "6/6 flying first strike vigilance lifelink pro red and green"
+},
+{
+"name": "Furnace Hellkite",
+"oracle_id": "647980b2-088c-43a4-bdc4-5865f03a4fc4",
+"mv": 7,
+"rating": "decent",
+"reason": "5/5 flyer with firebreathing"
+},
+{
+"name": "Furyborn Hellkite",
+"oracle_id": "8c4aba38-7fbd-463e-8454-21037090c71e",
+"mv": 7,
+"rating": "good",
+"reason": "6/6 flyer"
+},
+{
+"name": "Gabriel Angelfire",
+"oracle_id": "e8521fdf-0896-4747-8c66-ea3bb69eb876",
+"mv": 7,
+"rating": "decent",
+"reason": "4/4 gaining a keyword each upkeep"
+},
+{
+"name": "Gaea's Revenge",
+"oracle_id": "26f6cc1e-d85e-45a3-a1ed-7f09d7cfc7df",
+"mv": 7,
+"rating": "good",
+"reason": "8/5 haste with hexproof-like protection"
+},
+{
+"name": "Galecaster Colossus",
+"oracle_id": "d8379d8f-df17-4473-938d-7ac198d17980",
+"mv": 7,
+"rating": "good",
+"reason": "Repeatable bounce by tapping itself"
+},
+{
+"name": "Gandalf, Shadow's Foe",
+"oracle_id": "6760d7d1-098e-4131-8824-53e5427d047b",
+"mv": 7,
+"rating": "bad",
+"reason": "3/4 for 7"
+},
+{
+"name": "Gargadon",
+"oracle_id": "73f808f0-3d56-46c9-967b-d452bb3611af",
+"mv": 7,
+"rating": "decent",
+"reason": "7/5 trample"
+},
+{
+"name": "Gargantuan Gorilla",
+"oracle_id": "8314bdf5-1539-4215-949e-f46584cb43bb",
+"mv": 7,
+"rating": "bad",
+"reason": "Sacrifices a Forest every upkeep or dies"
+},
+{
+"name": "Garruk's Horde",
+"oracle_id": "b9da511e-a57f-43c2-aa97-902f3b4c55fb",
+"mv": 7,
+"rating": "good",
+"reason": "7/7 trample"
+},
+{
+"name": "Garza Zol, Plague Queen",
+"oracle_id": "5b48e926-fc0e-403c-a47b-1f1d96e2eaf7",
+"mv": 7,
+"rating": "good",
+"reason": "5/5 flying haste"
+},
+{
+"name": "Gearseeker Serpent",
+"oracle_id": "fdbd8a95-1dc8-4df2-bab0-a93d1941a405",
+"mv": 7,
+"rating": "bad",
+"reason": "5/6 for 7"
+},
+{
+"name": "Ghalta and Mavren",
+"oracle_id": "756042c5-e444-45d7-8dc6-ae7c83c98438",
+"mv": 7,
+"rating": "good",
+"reason": "12/12 trample making tokens each attack"
+},
+{
+"name": "Ghastbark Twins",
+"oracle_id": "bdd0d01d-b9f2-4c3f-9b3b-04e122013de5",
+"mv": 7,
+"rating": "good",
+"reason": "7/7 trample"
+},
+{
+"name": "Ghosts of the Innocent",
+"oracle_id": "9243bd95-5467-490d-9bd2-4d5ce1ebc589",
+"mv": 7,
+"rating": "bad",
+"reason": "Halves all damage, symmetrical, 4/5 body"
+},
+{
+"name": "Giant Adephage",
+"oracle_id": "8e1d261d-b8d3-4fb1-922d-47789854b5b3",
+"mv": 7,
+"rating": "good",
+"reason": "7/7 trample that copies itself"
+},
+{
+"name": "Ancient Brontodon",
+"oracle_id": "745be03c-69dc-4239-a5e7-38587b56eac0",
+"mv": 8,
+"rating": "good",
+"reason": "9/9 at MV 8"
+},
+{
+"name": "Gigantic Big Bear",
+"oracle_id": "88d7bd11-7b1d-426c-8552-01448531c6ad",
+"mv": 7,
+"rating": "good",
+"reason": "10/7 hexproof haste"
+},
+{
+"name": "Gisela, Blade of Goldnight",
+"oracle_id": "66f9f325-5e8e-4ebf-b5b3-c6410d80f2c5",
+"mv": 7,
+"rating": "good",
+"reason": "5/5 flying first strike with doubled damage"
+},
+{
+"name": "Glacier Godmaw",
+"oracle_id": "300e48df-7f7f-47ff-b450-8ba7bd1b1c67",
+"mv": 7,
+"rating": "good",
+"reason": "6/6 trample with Lander and landfall pump"
+},
+{
+"name": "Gladehart Cavalry",
+"oracle_id": "4d937ea3-bfd4-4cdf-b722-08f2b99ea2a5",
+"mv": 7,
+"rating": "decent",
+"reason": "6/6 with support counters"
+},
+{
+"name": "Glava, Five-Advents Mage",
+"oracle_id": "94d9a596-96b3-4fd6-b3f9-62920929c668",
+"mv": 7,
+"rating": "bad",
+"reason": "5/5 with irrelevant ability"
+},
+{
+"name": "Glint Weaver",
+"oracle_id": "eebe3fd6-afd0-4bb3-9e8f-c737497dae33",
+"mv": 7,
+"rating": "decent",
+"reason": "Counters on itself make it a 6/6 reach and gain life"
+},
+{
+"name": "Gloom Sower",
+"oracle_id": "e5cc1492-c9cc-48f0-8c11-02ead883675c",
+"mv": 7,
+"rating": "good",
+"reason": "8/6 with drain on blocks"
+},
+{
+"name": "Gloomfang Mauler",
+"oracle_id": "5437f560-7f61-4326-be8e-15d74bf4e6ec",
+"mv": 7,
+"rating": "good",
+"reason": "Backup on itself makes a 7/7 menace"
+},
+{
+"name": "Glorious Dragon-Kin",
+"oracle_id": "d7431781-a9ba-4c1e-8aca-e30b6efe04e3",
+"mv": 7,
+"rating": "good",
+"reason": "6/6 flyer with color protection"
+},
+{
+"name": "Glorious Enforcer",
+"oracle_id": "3dcbbbeb-4efe-4363-bfb4-b7d7f803bafa",
+"mv": 7,
+"rating": "good",
+"reason": "5/5 flying lifelink with double strike"
+},
+{
+"name": "Goblin Dynamo",
+"oracle_id": "381fdb36-2467-421c-8b89-419d14955175",
+"mv": 7,
+"rating": "decent",
+"reason": "4/4 repeatable pinger"
+},
+{
+"name": "Goliath Sphinx",
+"oracle_id": "73115500-4468-43b3-9151-13e3da9050c5",
+"mv": 7,
+"rating": "good",
+"reason": "8/7 flying"
+},
+{
+"name": "Goring Ceratops",
+"oracle_id": "34f5383b-21fe-45f5-9598-7382ee4c5b12",
+"mv": 7,
+"rating": "decent",
+"reason": "3/3 double strike that grants double strike"
+},
+{
+"name": "Gosta Dirk",
+"oracle_id": "fb966147-1d60-4150-b4e7-acf301b2d067",
+"mv": 7,
+"rating": "bad",
+"reason": "4/4 first strike for 7"
+},
+{
+"name": "Great Whale",
+"oracle_id": "c43ce30a-0346-479d-8dbc-56c3872ff82a",
+"mv": 7,
+"rating": "bad",
+"reason": "5/5 and only one Momir per turn"
+},
+{
+"name": "Greater Sandwurm",
+"oracle_id": "d1dfed64-6e88-44c2-b479-9a2d072e4be7",
+"mv": 7,
+"rating": "good",
+"reason": "7/7 with evasion"
+},
+{
+"name": "Grim Giganotosaurus",
+"oracle_id": "1c197b3c-f540-4766-aeaa-ae09d22214cb",
+"mv": 7,
+"rating": "good",
+"reason": "10/10 body at MV 7"
+},
+{
+"name": "Grim Poppet",
+"oracle_id": "43e0dbaf-3c81-47e2-b0c2-364f7ac7295f",
+"mv": 7,
+"rating": "decent",
+"reason": "Small body that spreads -1/-1 counters"
+},
+{
+"name": "Grizzlegom, Hurloon Hero",
+"oracle_id": "3f5db55a-8bae-4e97-86bd-f2a2dacf07a4",
+"mv": 7,
+"rating": "good",
+"reason": "Strong attack triggers off basic lands"
+},
+{
+"name": "Groundshaker Sliver",
+"oracle_id": "106e343f-c6f4-4155-ad01-63e482d4d38e",
+"mv": 7,
+"rating": "bad",
+"reason": "5/5 trample for 7"
+},
+{
+"name": "Gruul Ragebeast",
+"oracle_id": "e5fa93a3-0b2b-4477-ad3f-4fc1b325ca19",
+"mv": 7,
+"rating": "good",
+"reason": "Fights on each creature entering"
+},
+{
+"name": "Guardian Naga // Banishing Coils",
+"oracle_id": "67dec976-bcf5-4995-8da1-cd570862d3cf",
+"mv": 7,
+"rating": "decent",
+"reason": "5/6 vigilance with damage protection on your turn"
+},
+{
+"name": "Guardian of Cloverdell",
+"oracle_id": "27d6b1fb-ce53-45d6-a601-9f5b9ee7ab2f",
+"mv": 7,
+"rating": "decent",
+"reason": "4/5 plus three 1/1s"
+},
+{
+"name": "Guardian of the Ages",
+"oracle_id": "1bf88f66-b673-4652-981b-3ea5d28f5c29",
+"mv": 7,
+"rating": "decent",
+"reason": "7/7 that becomes an attacker when attacked"
+},
+{
+"name": "Gul Dukat, Colonial Prefect",
+"oracle_id": "f41f0290-0f9d-4c51-935e-f69d2120e4a7",
+"mv": 7,
+"rating": "good",
+"reason": "6/6 menace with life drain doubling"
+},
+{
+"name": "Gurmag Angler",
+"oracle_id": "315772f2-abd2-4681-b8c8-1db4b0ccbbcd",
+"mv": 7,
+"rating": "bad",
+"reason": "5/5 for 7"
+},
+{
+"name": "Hamlet Glutton",
+"oracle_id": "aa1b7cdd-0296-418c-ac3b-7ad3c51f1760",
+"mv": 7,
+"rating": "decent",
+"reason": "6/6 trample with 3 life"
+},
+{
+"name": "Hamletback Goliath",
+"oracle_id": "ae45b04e-c52d-45e1-a752-0b76f64d7c8d",
+"mv": 7,
+"rating": "good",
+"reason": "6/6 that grows with every creature entering"
+},
+{
+"name": "Hatchery Spider",
+"oracle_id": "d1950094-2cc9-48ce-ae1a-0ae78ba252c1",
+"mv": 7,
+"rating": "bad",
+"reason": "5/7 with cast-only ability"
+},
+{
+"name": "Hateflayer",
+"oracle_id": "681d07e6-234f-4544-a2ea-bfbefe6b0b36",
+"mv": 7,
+"rating": "decent",
+"reason": "5/5 wither with repeatable damage"
+},
+{
+"name": "Havenwood Wurm",
+"oracle_id": "a4ddff34-d0ae-481f-870b-b911b249250f",
+"mv": 7,
+"rating": "bad",
+"reason": "5/6 trample for 7"
+},
+{
+"name": "Havoc Demon",
+"oracle_id": "246d7f6b-7ffa-46dc-b5cb-6959f47a7dc3",
+"mv": 7,
+"rating": "decent",
+"reason": "5/5 flyer with sweeper death trigger"
+},
+{
+"name": "Havoc Eater",
+"oracle_id": "769c511c-37ce-4a9d-85f8-1ba91c2daf82",
+"mv": 7,
+"rating": "decent",
+"reason": "3/3 flyer with goad counters"
+},
+{
+"name": "Hazezon Tamar",
+"oracle_id": "d298df4e-7b60-4495-9773-cc81954b7dd9",
+"mv": 7,
+"rating": "decent",
+"reason": "Makes about seven 1/1 tokens later"
+},
+{
+"name": "Heavyweight Demolisher",
+"oracle_id": "fe71ada0-ac86-4035-9b6b-4c24ae65034c",
+"mv": 7,
+"rating": "bad",
+"reason": "8/6 needs 3 mana each upkeep to untap"
+},
+{
+"name": "Hellkite Igniter",
+"oracle_id": "12aba1d4-477f-4d36-96bb-c3c7bbd51b75",
+"mv": 7,
+"rating": "decent",
+"reason": "5/5 flying haste"
+},
+{
+"name": "Hellkite Punisher",
+"oracle_id": "c3ea33f4-17ac-41a4-8320-361b6f8aba0d",
+"mv": 7,
+"rating": "good",
+"reason": "6/6 flyer with firebreathing"
+},
+{
+"name": "Herald of Anguish",
+"oracle_id": "97b559fe-b09d-4883-9509-c45ace2d8487",
+"mv": 7,
+"rating": "decent",
+"reason": "5/5 flyer with discard"
+},
+{
+"name": "Herald of Eternal Dawn",
+"oracle_id": "4080f7e3-06d3-4d3d-9929-4e826cb66713",
+"mv": 7,
+"rating": "good",
+"reason": "6/6 flyer and you cannot lose"
+},
+{
+"name": "Herald of Leshrac",
+"oracle_id": "ed9e39ad-996c-4a68-8d11-e1c7d35f556c",
+"mv": 7,
+"rating": "bad",
+"reason": "Cumulative upkeep and tiny body"
+}
+]

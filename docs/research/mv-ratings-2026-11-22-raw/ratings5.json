@@ -1,0 +1,947 @@
+[
+ {
+  "name": "Spellweaver Duo",
+  "oracle_id": "1fd4204f-f627-4919-9d48-79b172f4560e",
+  "mv": 7,
+  "rating": "bad",
+  "reason": "Only 4/4 for 7; bounce rarely has a tapped target"
+ },
+ {
+  "name": "Sphinx Ambassador",
+  "oracle_id": "69e1a166-02f7-43f8-b099-dbb01034370c",
+  "mv": 7,
+  "rating": "good",
+  "reason": "5/5 flier that steals creatures on damage"
+ },
+ {
+  "name": "Sphinx Mindbreaker",
+  "oracle_id": "a5270cf7-1eb3-4907-9f47-d787f61940d3",
+  "mv": 7,
+  "rating": "good",
+  "reason": "6/6 flier"
+ },
+ {
+  "name": "Sphinx of Uthuun",
+  "oracle_id": "4b4f268d-34ae-416d-a412-66f4fe37659c",
+  "mv": 7,
+  "rating": "good",
+  "reason": "5/6 flier"
+ },
+ {
+  "name": "Sphinx of the Final Word",
+  "oracle_id": "d4246e4d-390d-4925-a5a8-89cd096a237c",
+  "mv": 7,
+  "rating": "good",
+  "reason": "5/5 flying hexproof"
+ },
+ {
+  "name": "Sphinx of the Guildpact",
+  "oracle_id": "5b410473-1df9-4d16-9b4d-c3ca8e4635b7",
+  "mv": 7,
+  "rating": "good",
+  "reason": "5/5 flying and hard to target"
+ },
+ {
+  "name": "Spike Hatcher",
+  "oracle_id": "726fe7a4-49b3-4b67-9d8c-6b334d0fd915",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "6/6 with counter tricks and regeneration"
+ },
+ {
+  "name": "Avenger of Zendikar",
+  "oracle_id": "4ba5b3f6-503b-43e6-b66e-4f8c55cffed7",
+  "mv": 7,
+  "rating": "good",
+  "reason": "5/5 plus many Plant tokens that grow"
+ },
+ {
+  "name": "Spined Megalodon",
+  "oracle_id": "3a124fe5-f525-43e5-9746-501c68a98330",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "5/7 hexproof body"
+ },
+ {
+  "name": "Stalking Vengeance",
+  "oracle_id": "5f4ff27f-ebc1-4a86-8b0b-eeea470a25fb",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "5/5 haste on curve"
+ },
+ {
+  "name": "Starwinder",
+  "oracle_id": "face2dc0-37ba-4efe-b900-b5521567c943",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "7/7 on curve; draws only lands"
+ },
+ {
+  "name": "Stone-Giant of High Pass",
+  "oracle_id": "cfaa8b7b-7bfc-4660-bbc7-a717e05df6ef",
+  "mv": 7,
+  "rating": "good",
+  "reason": "7/7 making a Wall every attack and entry"
+ },
+ {
+  "name": "Stone-Tongue Basilisk",
+  "oracle_id": "c38efbe5-7ace-41fa-b874-72e3702a833c",
+  "mv": 7,
+  "rating": "bad",
+  "reason": "4/5 undersized; threshold irrelevant"
+ },
+ {
+  "name": "Ulamog's Crusher",
+  "oracle_id": "597bce51-af89-4d13-9a97-667b4f4f4694",
+  "mv": 8,
+  "rating": "good",
+  "reason": "8/8 annihilator 2"
+ },
+ {
+  "name": "Storvald, Frost Giant Jarl",
+  "oracle_id": "5d7802a7-df6e-47fb-9065-c7461ea24a19",
+  "mv": 7,
+  "rating": "good",
+  "reason": "7/7 ward 3 with strong ETB and attack trigger"
+ },
+ {
+  "name": "Striped Riverwinder",
+  "oracle_id": "725972de-4816-44cf-a2a5-4326c3bc1b4b",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "5/5 hexproof compensates for small size"
+ },
+ {
+  "name": "Supreme Exemplar",
+  "oracle_id": "bb9ed5c8-0437-4705-9133-9863786e6af8",
+  "mv": 7,
+  "rating": "bad",
+  "reason": "Champion requires another Elemental or it is sacrificed"
+ },
+ {
+  "name": "Surtland Elementalist",
+  "oracle_id": "b1a3b2ab-d9f8-4a0a-b2e2-aaa9989b2e41",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "8/8 body bigger than curve; cast trigger irrelevant"
+ },
+ {
+  "name": "Sutured Ghoul",
+  "oracle_id": "8b4715b0-63d9-4ff8-a667-21a762518687",
+  "mv": 7,
+  "rating": "bad",
+  "reason": "No creature cards in graveyard so it is 0/0 and dies"
+ },
+ {
+  "name": "Sword Coast Serpent // Capsizing Wave",
+  "oracle_id": "d60e14b4-f750-40cc-85b5-17c87ae8a584",
+  "mv": 7,
+  "rating": "bad",
+  "reason": "6/6 for 7; unblockable needs noncreature spell"
+ },
+ {
+  "name": "Sylvan Primordial",
+  "oracle_id": "52b88034-bf0f-4d29-b776-40ce421f1107",
+  "mv": 7,
+  "rating": "good",
+  "reason": "6/8 reach that destroys a noncreature permanent"
+ },
+ {
+  "name": "Szadek, Lord of Secrets",
+  "oracle_id": "c40c823c-5954-457a-81a6-02683da57f7f",
+  "mv": 7,
+  "rating": "good",
+  "reason": "5/5 flier that grows each hit"
+ },
+ {
+  "name": "Tangle Golem",
+  "oracle_id": "733c6e30-3c0c-41f0-b1e9-4c2eb76f7b82",
+  "mv": 7,
+  "rating": "bad",
+  "reason": "5/4 vanilla undersized"
+ },
+ {
+  "name": "Tangletrove Kelp",
+  "oracle_id": "1d7d9404-cad6-4c1a-bd47-7a31ebb2791c",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "6/6 with ward 2"
+ },
+ {
+  "name": "Tariel, Reckoner of Souls",
+  "oracle_id": "9c00b503-ae5e-4ce3-ad6a-92b541b2e3cd",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "4/7 flying vigilance; graveyard only has lands"
+ },
+ {
+  "name": "Tarkiran Towelsbane",
+  "oracle_id": "a02b97ea-7bb9-45af-84d1-bbe9a62bb253",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "2/2 plus five 1/1 tokens"
+ },
+ {
+  "name": "Technomancer",
+  "oracle_id": "3f97541e-34f3-4f7f-8ac2-7167b2ec9b33",
+  "mv": 7,
+  "rating": "bad",
+  "reason": "5/1 dies easily and recursion does nothing"
+ },
+ {
+  "name": "Tectonic Hellion",
+  "oracle_id": "e67b8eb2-7b39-4fdb-9ee2-686d1d781cfa",
+  "mv": 7,
+  "rating": "good",
+  "reason": "8/5 haste with land destruction on attack"
+ },
+ {
+  "name": "Inkwell Leviathan",
+  "oracle_id": "dbdd0963-b395-4cb8-ad9a-ed85a3e9f2e5",
+  "mv": 9,
+  "rating": "good",
+  "reason": "7/11 trample shroud islandwalk"
+ },
+ {
+  "name": "Terisian Mindbreaker",
+  "oracle_id": "d16fcb45-7fe7-4640-a325-badb64cadd62",
+  "mv": 7,
+  "rating": "bad",
+  "reason": "6/4 undersized; unearth irrelevant"
+ },
+ {
+  "name": "Terror Ballista",
+  "oracle_id": "3044a00d-7f88-47e8-9110-2e898b20416c",
+  "mv": 7,
+  "rating": "bad",
+  "reason": "5/3 menace undersized; unearth irrelevant"
+ },
+ {
+  "name": "Terror of Mount Velus",
+  "oracle_id": "8161248c-16a3-47db-a3ae-cdfd878d49e0",
+  "mv": 7,
+  "rating": "good",
+  "reason": "5/5 flying double strike"
+ },
+ {
+  "name": "Terrus Wurm",
+  "oracle_id": "0dfbee5a-0dc6-4f5b-abbd-9d8601de7107",
+  "mv": 7,
+  "rating": "bad",
+  "reason": "5/5 vanilla; scavenge irrelevant"
+ },
+ {
+  "name": "Teysa, Envoy of Ghosts",
+  "oracle_id": "98b283dc-96a6-45a3-8a3f-11458497f358",
+  "mv": 7,
+  "rating": "good",
+  "reason": "Protection from creatures makes it nearly unkillable and unblockable"
+ },
+ {
+  "name": "The Balrog of Moria",
+  "oracle_id": "d73191d8-6f94-4fba-acd2-2d0490e3ac00",
+  "mv": 7,
+  "rating": "good",
+  "reason": "8/8 trample haste with death trigger exile"
+ },
+ {
+  "name": "The Balrog, Durin's Bane",
+  "oracle_id": "d113af33-d75d-44e4-a8dc-31f8984edc42",
+  "mv": 7,
+  "rating": "good",
+  "reason": "7/5 haste, evasive, destroys on death"
+ },
+ {
+  "name": "The Borg Queen",
+  "oracle_id": "b03d6bc2-d9f1-4d03-b1b3-77993bec6547",
+  "mv": 7,
+  "rating": "good",
+  "reason": "Steals a creature on every ETB and attack"
+ },
+ {
+  "name": "The Dalek Emperor",
+  "oracle_id": "07799012-7051-400e-adde-b54b41b80c70",
+  "mv": 7,
+  "rating": "good",
+  "reason": "6/6 making Daleks or forcing sacrifices each combat"
+ },
+ {
+  "name": "The Massive Zatcatl",
+  "oracle_id": "7b85a1a9-b52b-4a97-a21c-d82475ac8127",
+  "mv": 7,
+  "rating": "bad",
+  "reason": "6/6 for 7 with no relevant ability"
+ },
+ {
+  "name": "The Squadron Sinister",
+  "oracle_id": "3b7352e6-6508-491c-9935-426a6eebb429",
+  "mv": 7,
+  "rating": "good",
+  "reason": "5/5 flying haste"
+ },
+ {
+  "name": "The Terror of Serpent's Pass",
+  "oracle_id": "771bf51d-cb32-4240-936c-f9d1e0c90cf0",
+  "mv": 7,
+  "rating": "good",
+  "reason": "8/8 hexproof"
+ },
+ {
+  "name": "Sphinx of the Steel Wind",
+  "oracle_id": "1c96772b-463c-4655-836b-cf6e9dc6319f",
+  "mv": 8,
+  "rating": "good",
+  "reason": "6/6 flying first strike vigilance lifelink protection"
+ },
+ {
+  "name": "The Unknown Wizard",
+  "oracle_id": "29ef75e2-e3c9-4491-8345-b40ff39caadd",
+  "mv": 7,
+  "rating": "bad",
+  "reason": "6/6 for 7; playtest ability not useful"
+ },
+ {
+  "name": "The Wise Sable",
+  "oracle_id": "c0d27f3e-90a4-47f5-bace-9e91d7a05022",
+  "mv": 7,
+  "rating": "bad",
+  "reason": "5/5 with random enchantment tokens mostly harmful or irrelevant"
+ },
+ {
+  "name": "The Wondrous Architect",
+  "oracle_id": "dec02f68-8094-4d02-92fa-d3470277a348",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "2/2 that makes random artifacts like Sol Ring each attack"
+ },
+ {
+  "name": "The Zassacre Zirl",
+  "oracle_id": "089390fe-d521-4d96-8aec-4008a15901f7",
+  "mv": 7,
+  "rating": "bad",
+  "reason": "Needs to be cast; 4/4 for 7"
+ },
+ {
+  "name": "Themberchaud",
+  "oracle_id": "a422a5b0-1aff-4d07-bcc5-edfbda09dc44",
+  "mv": 7,
+  "rating": "good",
+  "reason": "5/5 trample sweeping non-fliers with Mountains"
+ },
+ {
+  "name": "Thieving Amalgam",
+  "oracle_id": "f60cd1d8-eeb6-41a3-af32-3e2a54937ca2",
+  "mv": 7,
+  "rating": "good",
+  "reason": "6/7 stealing cards from the opponent each turn"
+ },
+ {
+  "name": "Thorn Elemental",
+  "oracle_id": "9cdf840d-314e-46ef-9c04-74f145d9e65b",
+  "mv": 7,
+  "rating": "good",
+  "reason": "7/7 effectively unblockable"
+ },
+ {
+  "name": "Thorn Mammoth",
+  "oracle_id": "d7337b13-5459-434a-aa56-e1547b875594",
+  "mv": 7,
+  "rating": "good",
+  "reason": "6/6 trample that fights on entry"
+ },
+ {
+  "name": "Thought Monitor",
+  "oracle_id": "9deded8b-cec4-4ede-a50b-131404d456d4",
+  "mv": 7,
+  "rating": "bad",
+  "reason": "2/2 flier; draw is just lands"
+ },
+ {
+  "name": "Thraximundar",
+  "oracle_id": "9e0e4217-fefe-48dd-9153-032460192b19",
+  "mv": 7,
+  "rating": "good",
+  "reason": "6/6 haste forcing a sacrifice every attack"
+ },
+ {
+  "name": "Threefold Thunderhulk",
+  "oracle_id": "b8020a8b-557b-465d-865d-b59fecd7abc1",
+  "mv": 7,
+  "rating": "good",
+  "reason": "Makes three Gnome tokens on entry and every attack"
+ },
+ {
+  "name": "Thriss, Nantuko Primus",
+  "oracle_id": "19ed8616-5d27-4f21-88a9-2af7cf5034ca",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "5/5 with a repeatable pump"
+ },
+ {
+  "name": "Thunder Dragon",
+  "oracle_id": "70d9579f-c8a6-4406-afe1-9291fe5ee736",
+  "mv": 7,
+  "rating": "good",
+  "reason": "5/5 flier that sweeps non-fliers"
+ },
+ {
+  "name": "Thundercloud Elemental",
+  "oracle_id": "24b44a35-496a-48e9-91ee-98b327d867e4",
+  "mv": 7,
+  "rating": "bad",
+  "reason": "3/4 flier with costly abilities"
+ },
+ {
+  "name": "Thundering Spineback",
+  "oracle_id": "c9db31d7-00cf-4200-a11f-74cc2d9e843e",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "5/5 that creates 3/3 Dinosaurs for mana"
+ },
+ {
+  "name": "Tiamat",
+  "oracle_id": "f00e4df1-13fb-4514-8abb-92954068689a",
+  "mv": 7,
+  "rating": "good",
+  "reason": "7/7 flier"
+ },
+ {
+  "name": "Tishana, Voice of Thunder",
+  "oracle_id": "479dd04b-0048-446a-9202-a4dc9472e5c3",
+  "mv": 7,
+  "rating": "bad",
+  "reason": "Stats depend on lands in hand"
+ },
+ {
+  "name": "Titan of Industry",
+  "oracle_id": "5d8acafe-c13e-43ca-a89e-0cfd12d95662",
+  "mv": 7,
+  "rating": "good",
+  "reason": "7/7 reach trample plus a 4/4"
+ },
+ {
+  "name": "Tlincalli Hunter // Retrieve Prey",
+  "oracle_id": "79b69b38-c01d-499a-a865-8c1cecf9fae0",
+  "mv": 7,
+  "rating": "good",
+  "reason": "7/7 trample"
+ },
+ {
+  "name": "Tolarian Serpent",
+  "oracle_id": "684e18bf-1390-4d12-8e7a-e8562db64dbb",
+  "mv": 7,
+  "rating": "bad",
+  "reason": "Mills your own library every upkeep"
+ },
+ {
+  "name": "Tolarian Terror",
+  "oracle_id": "b9d0f2e1-62c2-44fd-ad38-471daf17bb0a",
+  "mv": 7,
+  "rating": "bad",
+  "reason": "5/5 for 7 with irrelevant cost reduction"
+ },
+ {
+  "name": "Tornado Elemental",
+  "oracle_id": "822cecd9-f93e-4fd4-a496-9bec653b4099",
+  "mv": 7,
+  "rating": "good",
+  "reason": "6/6 that sweeps fliers and ignores blockers"
+ },
+ {
+  "name": "Torsten, Founder of Benalia",
+  "oracle_id": "3b1c6c1e-e298-4f45-8ab7-e0bb5358e11f",
+  "mv": 7,
+  "rating": "good",
+  "reason": "7/7 with card selection and seven Soldiers on death"
+ },
+ {
+  "name": "Toxrill, the Corrosive",
+  "oracle_id": "c71b2325-bde6-4364-a93b-8477ffeb25d8",
+  "mv": 7,
+  "rating": "good",
+  "reason": "7/7 that shrinks and kills all enemy creatures"
+ },
+ {
+  "name": "Ancient Brontodon",
+  "oracle_id": "745be03c-69dc-4239-a5e7-38587b56eac0",
+  "mv": 8,
+  "rating": "decent",
+  "reason": "9/9 at MV 8 on curve"
+ },
+ {
+  "name": "Tragda, the Burner",
+  "oracle_id": "f4fd0f03-dc91-4bf8-96bc-8e2233223a48",
+  "mv": 7,
+  "rating": "good",
+  "reason": "6/6 flier that kills creatures every attack"
+ },
+ {
+  "name": "Trained Orgg",
+  "oracle_id": "da67de0f-6b0d-4100-9260-334f8c235c59",
+  "mv": 7,
+  "rating": "bad",
+  "reason": "6/6 vanilla for 7"
+ },
+ {
+  "name": "Transcendent Archaic",
+  "oracle_id": "fdd4b3a9-83ce-41bf-82e2-7808657e2c09",
+  "mv": 7,
+  "rating": "bad",
+  "reason": "6/6 for 7; draw does nothing"
+ },
+ {
+  "name": "Duskdale Wurm",
+  "oracle_id": "aba4e290-b597-4c93-b3dd-745ca45ad72d",
+  "mv": 7,
+  "rating": "good",
+  "reason": "7/7 trample"
+ },
+ {
+  "name": "Treeshaker Chimera",
+  "oracle_id": "8b119b69-4794-443e-aa13-747c125b5b1b",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "8/5 that forces blocks and draws lands on death"
+ },
+ {
+  "name": "Trench Behemoth",
+  "oracle_id": "dc2b1863-b45c-4213-ad89-5e39432daca7",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "7/7 with minor abilities"
+ },
+ {
+  "name": "Tresserhorn Skyknight",
+  "oracle_id": "df344469-1177-4168-91af-3621b2a65182",
+  "mv": 7,
+  "rating": "bad",
+  "reason": "5/3 flier undersized"
+ },
+ {
+  "name": "Tri-Sentinel, Act of Vengeance",
+  "oracle_id": "d9cc9fc9-522e-4598-9a09-c95824d77acd",
+  "mv": 7,
+  "rating": "good",
+  "reason": "7/7 flying menace trample plus 3 damage on entry"
+ },
+ {
+  "name": "Triskelavus",
+  "oracle_id": "e958f7bf-3011-4175-b467-ca225a9b7ad2",
+  "mv": 7,
+  "rating": "bad",
+  "reason": "Effectively 4/4 flier for 7"
+ },
+ {
+  "name": "Trolls of Tel-Jilad",
+  "oracle_id": "4478e843-fd25-4ad1-93f8-2dee605386fc",
+  "mv": 7,
+  "rating": "bad",
+  "reason": "5/6 with irrelevant regeneration"
+ },
+ {
+  "name": "Tromokratis",
+  "oracle_id": "9aa2f27b-4c00-44c1-8bc4-014350f05b6d",
+  "mv": 7,
+  "rating": "good",
+  "reason": "8/8 hexproof nearly unblockable"
+ },
+ {
+  "name": "Trostani's Summoner",
+  "oracle_id": "874e0b54-bc24-4887-abe1-1ecfd3a3abae",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "1/1 plus three tokens totaling 9 power"
+ },
+ {
+  "name": "Tsabo Tavoc",
+  "oracle_id": "f98f1f71-99ec-4ffb-9d8e-acbab173f972",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "7/4 first strike with protection from legendary"
+ },
+ {
+  "name": "Twins of Discord",
+  "oracle_id": "4a8f2104-57ec-4b23-9857-f26afa5cbcfe",
+  "mv": 7,
+  "rating": "good",
+  "reason": "8/6 with unblockable-by-parity attack"
+ },
+ {
+  "name": "Tyrant of Discord",
+  "oracle_id": "ce1bf2c4-93d5-41e3-a450-6b95fad7dd21",
+  "mv": 7,
+  "rating": "good",
+  "reason": "7/7 that makes opponent sacrifice permanents on entry"
+ },
+ {
+  "name": "Tyrant of Valakut",
+  "oracle_id": "a4ddd9e2-ea59-4bba-bb2f-a655cabbb65c",
+  "mv": 7,
+  "rating": "bad",
+  "reason": "5/4 flier; surge not paid"
+ },
+ {
+  "name": "Tyrant's Familiar",
+  "oracle_id": "63394e24-a456-4cc6-9885-8c62447b050a",
+  "mv": 7,
+  "rating": "good",
+  "reason": "5/5 flying haste"
+ },
+ {
+  "name": "Tyrranax Rex",
+  "oracle_id": "6e42da0c-151e-468d-91cb-5a5b117a9298",
+  "mv": 7,
+  "rating": "good",
+  "reason": "8/8 trample haste ward 4 toxic"
+ },
+ {
+  "name": "Ultra Magnus, Tactician // Ultra Magnus, Armored Carrier",
+  "oracle_id": "48e913c0-efeb-47f5-9dcb-b795751e6b6d",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "7/7 ward 2; attack trigger finds nothing"
+ },
+ {
+  "name": "Umbra Stalker",
+  "oracle_id": "51afd09d-7eee-41c9-bc42-f3f61a176479",
+  "mv": 7,
+  "rating": "bad",
+  "reason": "Power and toughness from graveyard; dies as 0/0"
+ },
+ {
+  "name": "Unclaimed Tanadon",
+  "oracle_id": "5d5d907a-37b5-4bf5-a1e2-fae9b9071884",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "8/6 body above curve"
+ },
+ {
+  "name": "Ur-Drago",
+  "oracle_id": "537162d5-a2c2-4ad4-9fae-d2ec7a269dcc",
+  "mv": 7,
+  "rating": "bad",
+  "reason": "4/4 first strike undersized"
+ },
+ {
+  "name": "Ureni of the Unwritten",
+  "oracle_id": "99c2d3ef-e5b4-48cd-b3f5-de9b02c7c36a",
+  "mv": 7,
+  "rating": "good",
+  "reason": "7/7 flying trample that fetches Dragons"
+ },
+ {
+  "name": "V'Ger, the Intruder",
+  "oracle_id": "f50ec16b-13f5-4e20-ae09-9c7dee9d223b",
+  "mv": 7,
+  "rating": "good",
+  "reason": "5/7 flier that shrinks opposing creatures"
+ },
+ {
+  "name": "Vagrant Plowbeasts",
+  "oracle_id": "e97870a3-855a-4701-8344-91a90095f70a",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "6/6 with regeneration"
+ },
+ {
+  "name": "Valiant Changeling",
+  "oracle_id": "65d9b8b6-5215-4037-8e50-e0ca80c5dc9e",
+  "mv": 7,
+  "rating": "bad",
+  "reason": "3/3 double strike undersized"
+ },
+ {
+  "name": "Valkyrie Aerial Unit",
+  "oracle_id": "1333d690-a6dc-4ef8-8c57-2ba16727c0a5",
+  "mv": 7,
+  "rating": "bad",
+  "reason": "5/4 flier undersized"
+ },
+ {
+  "name": "Vaultborn Tyrant",
+  "oracle_id": "e8d0accc-b320-4c07-8a71-a09db860351e",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "6/6 trample that gains life"
+ },
+ {
+  "name": "Veldrane of Sengir",
+  "oracle_id": "39322103-c40e-4d05-8e87-a92d1cbc7b68",
+  "mv": 7,
+  "rating": "bad",
+  "reason": "5/5 vanilla for 7"
+ },
+ {
+  "name": "Phage the Untouchable",
+  "oracle_id": "09d01406-b529-4c3b-900e-d8c889a4c400",
+  "mv": 7,
+  "rating": "bad",
+  "reason": "Loses the game when not cast from hand"
+ },
+ {
+  "name": "Velomachus Lorehold",
+  "oracle_id": "43832745-5d7d-4957-8e30-2072ad012564",
+  "mv": 7,
+  "rating": "good",
+  "reason": "5/5 flying vigilance haste"
+ },
+ {
+  "name": "Velukan Dragon",
+  "oracle_id": "667aef37-a47a-4593-a252-807c02416863",
+  "mv": 7,
+  "rating": "good",
+  "reason": "5/5 flier with big attack variance"
+ },
+ {
+  "name": "Venerable Lammasu",
+  "oracle_id": "359c6272-fcb5-4d3f-a4b5-4209e354a044",
+  "mv": 7,
+  "rating": "bad",
+  "reason": "5/4 flier undersized"
+ },
+ {
+  "name": "Vengeful Archon",
+  "oracle_id": "c3ef4311-c7f1-45ae-8bd5-9c05bdf2ae88",
+  "mv": 7,
+  "rating": "good",
+  "reason": "7/7 flier"
+ },
+ {
+  "name": "Venomspout Brackus",
+  "oracle_id": "e12f00f4-89f2-4d1d-94cf-460945d80a4e",
+  "mv": 7,
+  "rating": "bad",
+  "reason": "5/5 with irrelevant ability"
+ },
+ {
+  "name": "Verdant Kraken",
+  "oracle_id": "83c61083-b357-4775-a855-5a9013cc2bdf",
+  "mv": 7,
+  "rating": "good",
+  "reason": "6/6 that makes a 3/3 every upkeep"
+ },
+ {
+  "name": "Verdant Sun's Avatar",
+  "oracle_id": "6ee71432-a44d-495e-86ea-d495d891c331",
+  "mv": 7,
+  "rating": "bad",
+  "reason": "5/5 with irrelevant lifegain"
+ },
+ {
+  "name": "Vile Mutilator",
+  "oracle_id": "1aae80a5-079c-48f3-aad1-563931e1a031",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "6/5 flying trample; sacrifice and ETB mostly irrelevant"
+ },
+ {
+  "name": "Vine Kami",
+  "oracle_id": "e77923b9-7c72-4cc3-96dd-084908593a98",
+  "mv": 7,
+  "rating": "bad",
+  "reason": "4/4 menace undersized"
+ },
+ {
+  "name": "Vish Kal, Blood Arbiter",
+  "oracle_id": "ba3bfe0c-2bd6-469c-802c-440b7caf7fb5",
+  "mv": 7,
+  "rating": "good",
+  "reason": "5/5 flying lifelink with scaling"
+ },
+ {
+  "name": "Vizzerdrix",
+  "oracle_id": "a6649a99-c9cd-474e-91f2-cc8e75496864",
+  "mv": 7,
+  "rating": "bad",
+  "reason": "6/6 vanilla for 7"
+ },
+ {
+  "name": "Waker of Waves",
+  "oracle_id": "3a19a959-ea83-404b-89f7-e5dbf4cb7995",
+  "mv": 7,
+  "rating": "good",
+  "reason": "7/7 that shrinks all opposing creatures"
+ },
+ {
+  "name": "Warped Tusker",
+  "oracle_id": "0a994401-d37c-4e30-9410-422e7ae5a715",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "6/8 reach; cast triggers do nothing"
+ },
+ {
+  "name": "Weaver of Lies",
+  "oracle_id": "bb2fca84-fc19-4c04-b146-1059aa975535",
+  "mv": 7,
+  "rating": "bad",
+  "reason": "4/4 with irrelevant ability"
+ },
+ {
+  "name": "West Wind Avatar",
+  "oracle_id": "92e45a8f-c582-45e1-9b7f-def219023ebf",
+  "mv": 7,
+  "rating": "good",
+  "reason": "7/7 trample"
+ },
+ {
+  "name": "Whiptail Wurm",
+  "oracle_id": "50fa6a63-e031-47cb-8fd5-a6c235203722",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "8/5 vanilla above curve"
+ },
+ {
+  "name": "Wildvine Pummeler",
+  "oracle_id": "6c34674f-856b-4062-87d5-6ed73d9a9855",
+  "mv": 7,
+  "rating": "bad",
+  "reason": "6/5 reach trample slightly undersized"
+ },
+ {
+  "name": "Windbrisk Raptor",
+  "oracle_id": "1fd729f6-27ea-4b07-81f0-885f2c0c00eb",
+  "mv": 7,
+  "rating": "good",
+  "reason": "5/7 flier giving lifelink"
+ },
+ {
+  "name": "Windreader Sphinx",
+  "oracle_id": "5e038a3a-fbab-46c2-8773-1327d953da16",
+  "mv": 7,
+  "rating": "bad",
+  "reason": "3/7 flier undersized"
+ },
+ {
+  "name": "Wirewood Guardian",
+  "oracle_id": "61ade140-5b11-4882-82e5-a075fc80b260",
+  "mv": 7,
+  "rating": "bad",
+  "reason": "6/6 for 7"
+ },
+ {
+  "name": "Witch-king, Sky Scourge",
+  "oracle_id": "84137013-7a23-4bc8-b855-04889373fdae",
+  "mv": 7,
+  "rating": "good",
+  "reason": "5/5 flier that returns via undying"
+ },
+ {
+  "name": "Woolly Loxodon",
+  "oracle_id": "b588df7a-64d8-449e-b573-13badc8cdf56",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "6/7 body"
+ },
+ {
+  "name": "Workshop Elders",
+  "oracle_id": "9e9164be-3534-4445-bfad-00d16a50575c",
+  "mv": 7,
+  "rating": "bad",
+  "reason": "4/4 undersized"
+ },
+ {
+  "name": "World Breaker",
+  "oracle_id": "deeb7e22-b207-42de-b9d4-f790403d52a9",
+  "mv": 7,
+  "rating": "bad",
+  "reason": "5/7 reach undersized"
+ },
+ {
+  "name": "Wormfang Manta",
+  "oracle_id": "17abf8c6-70b6-4877-a0f2-a87b22fb2828",
+  "mv": 7,
+  "rating": "bad",
+  "reason": "Skips your next turn on entry"
+ },
+ {
+  "name": "Wowzer, the Aspirational",
+  "oracle_id": "affbbc80-3224-4c4e-bc57-a31f966f929f",
+  "mv": 7,
+  "rating": "good",
+  "reason": "10/10 for 7 with no drawback"
+ },
+ {
+  "name": "Lord of the Pit",
+  "oracle_id": "ea152809-85a2-4fde-8251-3b1f267e4443",
+  "mv": 7,
+  "rating": "bad",
+  "reason": "Sacrifice a creature each upkeep or take 7"
+ },
+ {
+  "name": "Wrecking Beast",
+  "oracle_id": "181a7b5a-3794-46ae-b6ff-48849ee1470f",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "Riot gives 7/7 trample or hasty 6/6"
+ },
+ {
+  "name": "Wretched Gryff",
+  "oracle_id": "83d0c4bc-aab9-4c14-a7dc-a344fcce4fea",
+  "mv": 7,
+  "rating": "bad",
+  "reason": "3/4 flier undersized"
+ },
+ {
+  "name": "Writhing Necromass",
+  "oracle_id": "7f6505a1-ab8b-468b-a5de-33451598b464",
+  "mv": 7,
+  "rating": "bad",
+  "reason": "5/5 deathtouch undersized"
+ },
+ {
+  "name": "Wurmskin Forger",
+  "oracle_id": "c94332ac-982a-4c0f-85d4-43e950ac3069",
+  "mv": 7,
+  "rating": "bad",
+  "reason": "5/5 total stats for 7"
+ },
+ {
+  "name": "Yidaro, Wandering Monster",
+  "oracle_id": "6c0e22f2-f0f3-43e6-87c5-c543032112d8",
+  "mv": 7,
+  "rating": "good",
+  "reason": "8/8 trample haste"
+ },
+ {
+  "name": "Yoked Plowbeast",
+  "oracle_id": "07237694-b5d5-4c92-a429-55e343b8dd1c",
+  "mv": 7,
+  "rating": "bad",
+  "reason": "5/5 vanilla for 7"
+ },
+ {
+  "name": "Yomiji, Who Bars the Way",
+  "oracle_id": "438be2fa-5f8d-42ff-894a-671ba4221196",
+  "mv": 7,
+  "rating": "bad",
+  "reason": "4/4 undersized"
+ },
+ {
+  "name": "Zaffai and the Tempests",
+  "oracle_id": "3f8a8650-0e38-4926-8f48-526351e6a863",
+  "mv": 7,
+  "rating": "bad",
+  "reason": "5/7 with no relevant ability"
+ },
+ {
+  "name": "Zhou Yu, Chief Commander",
+  "oracle_id": "0b4742b7-e769-4354-beaf-6b4d18768ec1",
+  "mv": 7,
+  "rating": "bad",
+  "reason": "8/8 but cannot attack unless opponent has an Island"
+ },
+ {
+  "name": "Zombie Brute",
+  "oracle_id": "377177f3-65e5-4909-bf12-48a473b1861d",
+  "mv": 7,
+  "rating": "bad",
+  "reason": "5/4 trample undersized"
+ },
+ {
+  "name": "Zopandrel, Hunger Dominus",
+  "oracle_id": "b168e4e6-f572-4d9f-b98f-95b2611354cb",
+  "mv": 7,
+  "rating": "good",
+  "reason": "Doubles all your creatures every combat"
+ }
+]

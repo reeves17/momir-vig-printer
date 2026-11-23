@@ -1,0 +1,954 @@
+[
+{
+"name": "Overseer of the Damned",
+"oracle_id": "c1f085ce-5b52-45b3-aef0-f77f36b3da36",
+"mv": 7,
+"rating": "good",
+"reason": "ETB destroy plus 5/5 flier"
+},
+{
+"name": "Ovika, Enigma Goliath",
+"oracle_id": "b05a2b5f-1b5c-4f1b-8a6b-525c5c8b8ba1",
+"mv": 7,
+"rating": "good",
+"reason": "6/6 flying with ward"
+},
+{
+"name": "Oxidda Finisher",
+"oracle_id": "f308a1de-94a6-4f9f-8f46-6f2018959b40",
+"mv": 7,
+"rating": "decent",
+"reason": "7/5 trample near anchor"
+},
+{
+"name": "Oyobi, Who Split the Heavens",
+"oracle_id": "df5c1f34-94e4-4f89-b1af-943c430862d0",
+"mv": 7,
+"rating": "bad",
+"reason": "3/6 flier undersized, cast trigger dead"
+},
+{
+"name": "Pah-Wraith",
+"oracle_id": "e47c340d-b20b-4103-955b-3f76424c43f8",
+"mv": 7,
+"rating": "decent",
+"reason": "4/4 first strike haste with attack pump"
+},
+{
+"name": "Paladin of Predation",
+"oracle_id": "fb5a02ce-6080-47f9-815a-fef3758d753b",
+"mv": 7,
+"rating": "good",
+"reason": "6/7 toxic evasive body"
+},
+{
+"name": "Pale Wayfarer",
+"oracle_id": "06b8acf2-3f2f-4e8f-9584-8d2ffa18a496",
+"mv": 7,
+"rating": "bad",
+"reason": "4/4 with costly tap ability"
+},
+{
+"name": "Palinchron",
+"oracle_id": "0023888e-7bec-43e0-8dee-d1a4eb94b372",
+"mv": 7,
+"rating": "decent",
+"reason": "4/5 flier plus untap lands"
+},
+{
+"name": "Panglacial Wurm",
+"oracle_id": "49d4aef7-d2d1-4f66-bc2a-79ec8cc96565",
+"mv": 7,
+"rating": "good",
+"reason": "9/5 trample beats anchor"
+},
+{
+"name": "Patron of the Moon",
+"oracle_id": "e514546a-ca03-48ba-90e1-7a0e145137f2",
+"mv": 7,
+"rating": "decent",
+"reason": "5/4 flier with land ramp"
+},
+{
+"name": "Patron of the Nezumi",
+"oracle_id": "038a8b6b-4529-4e06-bdff-9ee7ba291776",
+"mv": 7,
+"rating": "decent",
+"reason": "6/6 with minor drain"
+},
+{
+"name": "Pearl Lake Ancient",
+"oracle_id": "b7ae125c-955b-4cfd-9aeb-e6572c0d4d3d",
+"mv": 7,
+"rating": "decent",
+"reason": "6/7 body, bounce costs lands"
+},
+{
+"name": "Pelakka Wurm",
+"oracle_id": "d36075c2-de66-4202-9217-b1102a2bc14b",
+"mv": 7,
+"rating": "good",
+"reason": "7/7 trample plus 7 life"
+},
+{
+"name": "Pentavus",
+"oracle_id": "1c0d4f28-2494-45b0-acb8-921fee602c01",
+"mv": 7,
+"rating": "decent",
+"reason": "5/5 that spins into fliers"
+},
+{
+"name": "Penumbra Wurm",
+"oracle_id": "abccb19f-098b-4453-b7bc-838ad5914ebe",
+"mv": 7,
+"rating": "good",
+"reason": "6/6 trample leaves another 6/6"
+},
+{
+"name": "Petrified Wood-Kin",
+"oracle_id": "3bc9649c-4350-4c6a-8441-dc76a5f833af",
+"mv": 7,
+"rating": "bad",
+"reason": "3/3 with bloodthirst unlikely"
+},
+{
+"name": "Phage the Untouchable",
+"oracle_id": "09d01406-b529-4c3b-900e-d8c889a4c400",
+"mv": 7,
+"rating": "bad",
+"reason": "loses the game when not cast"
+},
+{
+"name": "Phantasmagorian",
+"oracle_id": "248e0dfa-0bcb-402c-badf-ca59f02792f7",
+"mv": 7,
+"rating": "decent",
+"reason": "6/6 body, cast trigger irrelevant"
+},
+{
+"name": "Phantom Nishoba",
+"oracle_id": "e43e06fb-52b7-4f38-8fac-f31973b043f7",
+"mv": 7,
+"rating": "good",
+"reason": "7/7 trample with damage prevention and lifegain"
+},
+{
+"name": "Phyrexian Colossus",
+"oracle_id": "caab555c-7852-418a-bdc3-f908af7e0932",
+"mv": 7,
+"rating": "bad",
+"reason": "doesn't untap, nearly blocked-out"
+},
+{
+"name": "Phyrexian Fleshgorger",
+"oracle_id": "d3a5a830-cd14-49da-9412-c50049c74c92",
+"mv": 7,
+"rating": "good",
+"reason": "7/5 menace lifelink ward"
+},
+{
+"name": "Phyrexian Ingester",
+"oracle_id": "ec9c35f2-6a68-45e7-a86e-9f5af9fe28fc",
+"mv": 7,
+"rating": "bad",
+"reason": "exile only hits nontoken, 3/3 body"
+},
+{
+"name": "Pilgrim of the Fires",
+"oracle_id": "53390f91-a159-482f-9f64-f5adc812680b",
+"mv": 7,
+"rating": "decent",
+"reason": "6/4 first strike trample"
+},
+{
+"name": "Inkwell Leviathan",
+"oracle_id": "dbdd0963-b395-4cb8-ad9a-ed85a3e9f2e5",
+"mv": 9,
+"rating": "decent",
+"reason": "7/11 trample islandwalk shroud"
+},
+{
+"name": "Pit Spawn",
+"oracle_id": "f536acf3-ff8e-48da-8509-00e7ce4a1678",
+"mv": 7,
+"rating": "decent",
+"reason": "strong in combat but costs BB upkeep"
+},
+{
+"name": "Plated Crusher",
+"oracle_id": "411f3ea6-36ad-4bbc-8cde-e79662a08ee9",
+"mv": 7,
+"rating": "good",
+"reason": "7/6 trample hexproof"
+},
+{
+"name": "Plated Slagwurm",
+"oracle_id": "4aec7624-e406-45a4-b2b6-2e8d29f6268a",
+"mv": 7,
+"rating": "good",
+"reason": "8/8 hexproof"
+},
+{
+"name": "Lord of the Pit",
+"oracle_id": "ea152809-85a2-4fde-8251-3b1f267e4443",
+"mv": 7,
+"rating": "bad",
+"reason": "sacrifice or 7 damage each upkeep"
+},
+{
+"name": "Platinum Angel",
+"oracle_id": "b148578c-c0bf-4785-b97c-4b6f83028008",
+"mv": 7,
+"rating": "good",
+"reason": "4/4 flier making opponent unable to win"
+},
+{
+"name": "Primoc Escapee",
+"oracle_id": "28a1e053-eb14-4fbf-afd1-bfb6117a839a",
+"mv": 7,
+"rating": "bad",
+"reason": "4/4 flier undersized"
+},
+{
+"name": "Prismari, the Inspiration",
+"oracle_id": "258f5045-3aa7-4b95-a15f-3172577294a8",
+"mv": 7,
+"rating": "good",
+"reason": "7/7 flying ward"
+},
+{
+"name": "Protean Hulk",
+"oracle_id": "10180e2f-90c5-4d41-ba44-16b14948f923",
+"mv": 7,
+"rating": "decent",
+"reason": "6/6 body, death search is empty"
+},
+{
+"name": "Purple Worm",
+"oracle_id": "179cc807-5150-4513-88b2-73cb05009b7d",
+"mv": 7,
+"rating": "good",
+"reason": "8/7 with ward"
+},
+{
+"name": "Pursued Whale",
+"oracle_id": "6de2d53c-06e3-4c56-a5cf-c9cb2db42527",
+"mv": 7,
+"rating": "good",
+"reason": "8/8 that forces opponent attacks"
+},
+{
+"name": "Pus Kami",
+"oracle_id": "9b2471d4-2821-4220-becc-94bebfdc456f",
+"mv": 7,
+"rating": "decent",
+"reason": "3/3 removal on a stick"
+},
+{
+"name": "Quarry Colossus",
+"oracle_id": "ad5e2208-df68-4119-b225-a7c133b70359",
+"mv": 7,
+"rating": "good",
+"reason": "ETB tucks a creature"
+},
+{
+"name": "Quicksilver Behemoth",
+"oracle_id": "799f31fc-3b6f-419a-8e70-b41c8e97f000",
+"mv": 7,
+"rating": "bad",
+"reason": "returns to hand when it attacks or blocks"
+},
+{
+"name": "Quicksilver Gargantuan",
+"oracle_id": "c30ffe3f-ec1b-4af5-b817-7ef9a1c5d2f3",
+"mv": 7,
+"rating": "good",
+"reason": "copies best creature as 7/7"
+},
+{
+"name": "Quilled Slagwurm",
+"oracle_id": "5114f3e0-339d-46d6-9d44-97fa0afbd7c5",
+"mv": 7,
+"rating": "good",
+"reason": "8/8 vanilla beats anchor"
+},
+{
+"name": "Radiant, Serra Archangel",
+"oracle_id": "4a8227ff-0ae4-4405-8e44-1f5187a7f9f5",
+"mv": 7,
+"rating": "decent",
+"reason": "6/4 flier with conditional protection"
+},
+{
+"name": "Sphinx of the Steel Wind",
+"oracle_id": "1c96772b-463c-4655-836b-cf6e9dc6319f",
+"mv": 8,
+"rating": "good",
+"reason": "6/6 flying first strike lifelink pro-colors"
+},
+{
+"name": "Raksha Golden Cub",
+"oracle_id": "a3c672b8-9c7d-47cc-877b-580904c6d72b",
+"mv": 7,
+"rating": "bad",
+"reason": "3/4 with irrelevant equip bonus"
+},
+{
+"name": "Rampaging Brontodon",
+"oracle_id": "bfea2229-a1ca-40c1-aaad-5f97add3f079",
+"mv": 7,
+"rating": "good",
+"reason": "7/7 trample with big attack pump"
+},
+{
+"name": "Rampaging War Mammoth",
+"oracle_id": "05e910aa-cf84-468c-8a48-256588cbbf08",
+"mv": 7,
+"rating": "good",
+"reason": "9/7 trample"
+},
+{
+"name": "Raph & Mikey, Troublemakers",
+"oracle_id": "82563a5f-cae4-4ece-876c-0df245d2dc58",
+"mv": 7,
+"rating": "good",
+"reason": "7/7 trample haste"
+},
+{
+"name": "Ravenous Gigantotherium",
+"oracle_id": "022624eb-c9d7-4110-bcc3-465c8d48fcd7",
+"mv": 7,
+"rating": "bad",
+"reason": "3/3 that likely dies to its own ETB"
+},
+{
+"name": "Razorfield Thresher",
+"oracle_id": "a8b9e29d-e757-4758-8c5e-7013853e2e92",
+"mv": 7,
+"rating": "bad",
+"reason": "6/4 vanilla undersized"
+},
+{
+"name": "Realm-Cloaked Giant // Cast Off",
+"oracle_id": "a1d17244-9c92-4094-9843-d7ee31c85ea4",
+"mv": 7,
+"rating": "decent",
+"reason": "7/7 vigilance at anchor"
+},
+{
+"name": "Reaper of Night // Harvest Fear",
+"oracle_id": "d40e5a76-6c9a-47eb-b412-d3056cf36b3f",
+"mv": 7,
+"rating": "bad",
+"reason": "4/5 with irrelevant flying condition"
+},
+{
+"name": "Regal Force",
+"oracle_id": "e264ffe3-0252-49d6-b990-dbb3654325a5",
+"mv": 7,
+"rating": "bad",
+"reason": "5/5 whose ETB draws lands"
+},
+{
+"name": "Resolute Archangel",
+"oracle_id": "0d6dc95d-55ce-4ef8-b065-d7203f5bf642",
+"mv": 7,
+"rating": "bad",
+"reason": "4/4 flier undersized"
+},
+{
+"name": "Rhino, Barreling Brute",
+"oracle_id": "9a6bf8a3-7640-4890-ac62-d5028f41978b",
+"mv": 7,
+"rating": "good",
+"reason": "6/7 vigilance trample haste"
+},
+{
+"name": "Riders of the Mark",
+"oracle_id": "c7031047-5109-482f-b2e9-14800b9279bf",
+"mv": 7,
+"rating": "decent",
+"reason": "one-shot haste attack leaving 1/1 tokens"
+},
+{
+"name": "Ridge Rannet",
+"oracle_id": "562aaf81-e70a-401d-a638-bb7ce4f40626",
+"mv": 7,
+"rating": "bad",
+"reason": "6/4 vanilla undersized"
+},
+{
+"name": "Riftburst Hellion",
+"oracle_id": "e121f9cb-ed25-4be1-9822-b68cce2f2623",
+"mv": 7,
+"rating": "decent",
+"reason": "6/7 reach body"
+},
+{
+"name": "Rimefeather Owl",
+"oracle_id": "3c0f7c4d-ac93-4a58-a87f-bf694c709624",
+"mv": 7,
+"rating": "bad",
+"reason": "P/T depends on snow permanents"
+},
+{
+"name": "Rimescale Dragon",
+"oracle_id": "3f8182e5-4df5-4beb-a3b7-387ed1e86c99",
+"mv": 7,
+"rating": "bad",
+"reason": "5/5 flier with unusable snow ability"
+},
+{
+"name": "Risen Sanctuary",
+"oracle_id": "a2198d36-4e8c-4d64-bda5-a95d85398155",
+"mv": 7,
+"rating": "good",
+"reason": "8/8 vigilance"
+},
+{
+"name": "Riven Turnbull",
+"oracle_id": "2742d506-897f-4d30-ba43-ce0374984849",
+"mv": 7,
+"rating": "decent",
+"reason": "5/7 with mana ability"
+},
+{
+"name": "Riven Turnbull and Princess Lucrezia",
+"oracle_id": "c7bcf425-1922-4270-b87e-adaf7c2023d7",
+"mv": 7,
+"rating": "good",
+"reason": "10/11 with mana"
+},
+{
+"name": "Roaring Slagwurm",
+"oracle_id": "856d8eb4-3834-49f8-9696-579948590fd0",
+"mv": 7,
+"rating": "bad",
+"reason": "6/4 with drawback"
+},
+{
+"name": "Rockcaster Platoon",
+"oracle_id": "3bc82914-1524-4d57-8b38-9788867a4046",
+"mv": 7,
+"rating": "decent",
+"reason": "5/7 with pricey ping ability"
+},
+{
+"name": "Rockshard Elemental",
+"oracle_id": "82cfba28-283f-44f6-8478-fd39ea5a1a29",
+"mv": 7,
+"rating": "bad",
+"reason": "4/3 double strike undersized"
+},
+{
+"name": "Duskdale Wurm",
+"oracle_id": "aba4e290-b597-4c93-b3dd-745ca45ad72d",
+"mv": 7,
+"rating": "good",
+"reason": "7/7 trample"
+},
+{
+"name": "Rootbreaker Wurm",
+"oracle_id": "d3edbb47-6892-4853-badc-cc01499d4e55",
+"mv": 7,
+"rating": "decent",
+"reason": "6/6 trample"
+},
+{
+"name": "Rot Hulk",
+"oracle_id": "36117e99-a2bc-46f9-8e17-bd2e2a9c31f4",
+"mv": 7,
+"rating": "bad",
+"reason": "5/5 menace with empty ETB"
+},
+{
+"name": "Roving Keep",
+"oracle_id": "6a88784c-d3be-4076-83eb-895cc1b50947",
+"mv": 7,
+"rating": "bad",
+"reason": "defender"
+},
+{
+"name": "Ruin Processor",
+"oracle_id": "1cf82e44-99dd-48d3-a272-8df9835ebc0d",
+"mv": 7,
+"rating": "good",
+"reason": "7/8 body"
+},
+{
+"name": "Rune-Scarred Demon",
+"oracle_id": "14aefe99-fb60-4f1c-a71f-7ffbe94c8b13",
+"mv": 7,
+"rating": "good",
+"reason": "6/6 flier plus ETB tutor lands"
+},
+{
+"name": "Ruric Thar, Magecrusher",
+"oracle_id": "453b2b3c-7df5-4515-9565-82f603cf451b",
+"mv": 7,
+"rating": "good",
+"reason": "7/7 reach trample vigilance hexproof"
+},
+{
+"name": "Sage of the Beyond",
+"oracle_id": "fc74f6a6-9064-4e1b-8dc1-446192bbc448",
+"mv": 7,
+"rating": "decent",
+"reason": "5/5 flier, abilities irrelevant"
+},
+{
+"name": "Sandsteppe Mastodon",
+"oracle_id": "99fa202b-052c-4627-b78c-f0b323f7bdf3",
+"mv": 7,
+"rating": "good",
+"reason": "5/5 reach plus bolster 5"
+},
+{
+"name": "Sandstone Oracle",
+"oracle_id": "850e2dbd-b904-41b9-8ffe-0aa562837bde",
+"mv": 7,
+"rating": "bad",
+"reason": "4/4 flier undersized"
+},
+{
+"name": "Sapphire Dragon // Psionic Pulse",
+"oracle_id": "53015c41-af2d-43e2-a690-d8877537b8dd",
+"mv": 7,
+"rating": "decent",
+"reason": "5/6 flier with scry"
+},
+{
+"name": "Scholar of the Ages",
+"oracle_id": "1bb1ad32-9ce5-4f14-a408-e142ff30c679",
+"mv": 7,
+"rating": "bad",
+"reason": "3/3 body, graveyard ETB empty"
+},
+{
+"name": "Scholar of the Lost Trove",
+"oracle_id": "5f1e9098-f554-4505-974b-cef4b4b7b23d",
+"mv": 7,
+"rating": "decent",
+"reason": "5/5 flier, ETB mostly empty"
+},
+{
+"name": "Scourge of Fleets",
+"oracle_id": "57308fc8-8915-4211-a5fd-9363caea9ab9",
+"mv": 7,
+"rating": "good",
+"reason": "ETB bounces opposing tokens"
+},
+{
+"name": "Scourge of Nel Toth",
+"oracle_id": "32972d7a-c7c6-437c-8e7c-6c7d56b130e4",
+"mv": 7,
+"rating": "good",
+"reason": "6/6 flier slightly under but evasive"
+},
+{
+"name": "Scrapdiver Serpent",
+"oracle_id": "6f45ac24-e153-4ec1-a41f-989f9547d409",
+"mv": 7,
+"rating": "bad",
+"reason": "5/5 with weak evasion"
+},
+{
+"name": "Sea Gate Colossus",
+"oracle_id": "ef7f6766-e878-40c6-aa9a-da7415cc757a",
+"mv": 7,
+"rating": "decent",
+"reason": "7/5 body at anchor"
+},
+{
+"name": "Avenger of Zendikar",
+"oracle_id": "4ba5b3f6-503b-43e6-b66e-4f8c55cffed7",
+"mv": 7,
+"rating": "good",
+"reason": "5/5 with plant army and landfall growth"
+},
+{
+"name": "Sephara, Sky's Blade",
+"oracle_id": "ac8952c9-bd30-48cd-b964-7e6271f9cbc8",
+"mv": 7,
+"rating": "good",
+"reason": "7/7 flying lifelink"
+},
+{
+"name": "Sepulchral Primordial",
+"oracle_id": "480454a0-fb10-432b-a963-8b0c0ffc6680",
+"mv": 7,
+"rating": "bad",
+"reason": "5/4 with ETB hitting only lands"
+},
+{
+"name": "Seraph",
+"oracle_id": "a1c50bd1-120d-44ac-af20-13a90fc991e6",
+"mv": 7,
+"rating": "bad",
+"reason": "4/4 flier undersized"
+},
+{
+"name": "Seraph of the Masses",
+"oracle_id": "5d6f75f1-dd9c-4d94-aea8-3bdec41eaa29",
+"mv": 7,
+"rating": "bad",
+"reason": "P/T tied to creature count"
+},
+{
+"name": "Seraph of the Suns",
+"oracle_id": "8354b70e-43fc-4581-bb53-b913335bf460",
+"mv": 7,
+"rating": "decent",
+"reason": "4/4 flying indestructible"
+},
+{
+"name": "Serpent of the Pass",
+"oracle_id": "98e36c6e-a868-4679-a5b5-6f02097f560b",
+"mv": 7,
+"rating": "bad",
+"reason": "6/5 with graveyard-based cost"
+},
+{
+"name": "Serra Avatar",
+"oracle_id": "c363725f-15cf-4955-aaf1-536b1f8daaed",
+"mv": 7,
+"rating": "good",
+"reason": "P/T equals life total"
+},
+{
+"name": "Serra's Emissary",
+"oracle_id": "7a56c6e1-0509-4783-9b29-cf3163977166",
+"mv": 7,
+"rating": "good",
+"reason": "7/7 flier protecting me from creatures"
+},
+{
+"name": "Shadow Puppeteers",
+"oracle_id": "0a570fdb-2104-4592-b158-5b5d88f1d087",
+"mv": 7,
+"rating": "good",
+"reason": "4/4 flier plus two 1/1 fliers"
+},
+{
+"name": "Shadowgrange Archfiend",
+"oracle_id": "8f3705ff-e8e5-48e7-ab68-df6849d78867",
+"mv": 7,
+"rating": "good",
+"reason": "8/4 with ETB edict"
+},
+{
+"name": "Shaleskin Bruiser",
+"oracle_id": "b90e370a-5080-485e-a957-93d5f60e6cdb",
+"mv": 7,
+"rating": "bad",
+"reason": "4/4 trample undersized"
+},
+{
+"name": "Shard of the Void Dragon",
+"oracle_id": "d04d2434-121e-4420-abfc-fa21ad5577c3",
+"mv": 7,
+"rating": "good",
+"reason": "7/7 flier with attack edict"
+},
+{
+"name": "Shardless Outlander",
+"oracle_id": "823afa57-faac-4a43-a403-c1bb0446d594",
+"mv": 7,
+"rating": "decent",
+"reason": "6/5 trample undersized-ish"
+},
+{
+"name": "Shattered Seraph",
+"oracle_id": "92eae6af-b915-4eb8-93c4-527f732bb712",
+"mv": 7,
+"rating": "bad",
+"reason": "4/4 flier undersized"
+},
+{
+"name": "Shauku, Endbringer",
+"oracle_id": "49478593-29ff-4e5a-b1e8-6462c2d6176d",
+"mv": 7,
+"rating": "bad",
+"reason": "upkeep life loss and can't attack"
+},
+{
+"name": "Shefet Archfiend",
+"oracle_id": "06355d3f-a82d-4f12-a399-016a12824795",
+"mv": 7,
+"rating": "decent",
+"reason": "5/5 flier with small sweep"
+},
+{
+"name": "Sheoldred, Whispering One",
+"oracle_id": "9218b56d-aaec-482f-99e9-d95d227bfe25",
+"mv": 7,
+"rating": "good",
+"reason": "6/6 edict each opponent upkeep"
+},
+{
+"name": "Shivan Branch-Burner",
+"oracle_id": "bf7f5e9d-de3d-4a29-af25-f0b56336cecb",
+"mv": 7,
+"rating": "bad",
+"reason": "4/4 flier undersized"
+},
+{
+"name": "Shivan Hellkite",
+"oracle_id": "069be6a0-9545-4fdc-ad40-957fe307db7a",
+"mv": 7,
+"rating": "good",
+"reason": "5/5 flier with pinger"
+},
+{
+"name": "Shriekwood Devourer",
+"oracle_id": "56314980-5f18-4b93-a9a0-6002ee8a880c",
+"mv": 7,
+"rating": "good",
+"reason": "7/7 trample with land untap"
+},
+{
+"name": "Shrouded Serpent",
+"oracle_id": "6e0deb42-f876-4fb8-9536-6d9a42bd6e5e",
+"mv": 7,
+"rating": "bad",
+"reason": "4/4 with minor evasion"
+},
+{
+"name": "Shroudstomper",
+"oracle_id": "36415fe3-6bf3-4fec-909c-6c16584c44eb",
+"mv": 7,
+"rating": "good",
+"reason": "5/5 deathtouch with drain and lands draw"
+},
+{
+"name": "Ancient Brontodon",
+"oracle_id": "745be03c-69dc-4239-a5e7-38587b56eac0",
+"mv": 8,
+"rating": "good",
+"reason": "9/9 beats MV 8 anchor"
+},
+{
+"name": "Siege Behemoth",
+"oracle_id": "cadf7be1-4a74-4163-bb2f-6bfbbb557973",
+"mv": 7,
+"rating": "good",
+"reason": "7/4 hexproof with unblocked damage"
+},
+{
+"name": "Siege Dragon",
+"oracle_id": "206539a6-0e60-4986-bc57-c2b89e08b9f2",
+"mv": 7,
+"rating": "good",
+"reason": "5/5 flier with attack sweep"
+},
+{
+"name": "Siege Wurm",
+"oracle_id": "8a802eae-abfb-47fd-8458-1689055531ef",
+"mv": 7,
+"rating": "bad",
+"reason": "5/5 trample undersized"
+},
+{
+"name": "Sifter Wurm",
+"oracle_id": "ed36b1f6-2922-46a9-b48d-b9ebedb9a142",
+"mv": 7,
+"rating": "good",
+"reason": "7/7 trample bigger than anchor"
+},
+{
+"name": "Silent Sentinel",
+"oracle_id": "26396b80-e5b7-44f5-916c-56a9215a7a49",
+"mv": 7,
+"rating": "bad",
+"reason": "4/6 flier undersized"
+},
+{
+"name": "Silent-Blade Oni",
+"oracle_id": "4f515250-0f1f-4fb7-aa75-b703b81ccd4a",
+"mv": 7,
+"rating": "bad",
+"reason": "6/5 with irrelevant triggers"
+},
+{
+"name": "Silverclad Ferocidons",
+"oracle_id": "b3aa5889-0d98-4a8c-a8b1-ada1e9b169e1",
+"mv": 7,
+"rating": "good",
+"reason": "8/5 with enrage sacrifice"
+},
+{
+"name": "Simic Sky Swallower",
+"oracle_id": "e5c48c6d-a7bf-45b3-b48c-dc884d49c5f7",
+"mv": 7,
+"rating": "good",
+"reason": "6/6 flying trample shroud"
+},
+{
+"name": "Sin, Spira's Punishment",
+"oracle_id": "3bcc378c-4470-4757-a0d5-025a32c918ea",
+"mv": 7,
+"rating": "good",
+"reason": "7/7 flier that copies lands for ramp"
+},
+{
+"name": "Sin, Unending Cataclysm",
+"oracle_id": "48534bbf-06b6-46a0-8a86-b14f38caee58",
+"mv": 7,
+"rating": "decent",
+"reason": "5/5 flying trample, no counters"
+},
+{
+"name": "Sire of Seven Deaths",
+"oracle_id": "a15547d0-bbcb-41ee-a9ae-8325a9e7fe1f",
+"mv": 7,
+"rating": "good",
+"reason": "7/7 many keywords with ward"
+},
+{
+"name": "Sivitri Scarzam",
+"oracle_id": "333cc91b-01ab-4491-a993-d8304fc382c6",
+"mv": 7,
+"rating": "bad",
+"reason": "6/4 vanilla undersized"
+},
+{
+"name": "Skarrgan Skybreaker",
+"oracle_id": "0a45d8d4-2a5e-4b5b-b430-fc2fd5fd82c0",
+"mv": 7,
+"rating": "decent",
+"reason": "3/3 or 6/6 with sac burn"
+},
+{
+"name": "Skittish Valesk",
+"oracle_id": "d094f78b-acec-4181-9fee-ca523fb8ccc5",
+"mv": 7,
+"rating": "bad",
+"reason": "5/5 that flips face down"
+},
+{
+"name": "Sky-Blessed Samurai",
+"oracle_id": "dad767d4-e7d4-4fe0-8a18-bb434c5268eb",
+"mv": 7,
+"rating": "bad",
+"reason": "4/4 flier undersized"
+},
+{
+"name": "Skyline Despot",
+"oracle_id": "c0ce54a1-14a1-45f3-91d0-c57b581afc63",
+"mv": 7,
+"rating": "good",
+"reason": "5/5 flier generating dragons via monarch"
+},
+{
+"name": "Skyshroud Behemoth",
+"oracle_id": "77bee041-6f96-44e3-a18c-b52e508b9bdf",
+"mv": 7,
+"rating": "bad",
+"reason": "10/10 that fades in two turns"
+},
+{
+"name": "Slag Strider",
+"oracle_id": "2b154d55-37dd-4e5f-aa99-d4bc547cdec0",
+"mv": 7,
+"rating": "bad",
+"reason": "3/3 undersized"
+},
+{
+"name": "Slaying Mantis",
+"oracle_id": "7f67856a-a3f2-4b1c-b10d-40d786dbc481",
+"mv": 7,
+"rating": "decent",
+"reason": "6/6 body, fight does nothing"
+},
+{
+"name": "Slipstream Eel",
+"oracle_id": "74e6dd0f-2866-4d45-a214-8b09b837bc02",
+"mv": 7,
+"rating": "bad",
+"reason": "can't attack without Island"
+},
+{
+"name": "Ulamog's Crusher",
+"oracle_id": "597bce51-af89-4d13-9a97-667b4f4f4694",
+"mv": 8,
+"rating": "good",
+"reason": "8/8 annihilator 2"
+},
+{
+"name": "Smaug the Impenetrable",
+"oracle_id": "ce2fc562-7a71-4846-bfef-0a7c5f6c1ff3",
+"mv": 7,
+"rating": "good",
+"reason": "8/7 flying indestructible haste"
+},
+{
+"name": "Smaug, the Great Calamity // Spew Flame",
+"oracle_id": "fc75cfec-e1f6-4cb5-8a3c-2f7b2c39c03f",
+"mv": 7,
+"rating": "bad",
+"reason": "5/5 flier undersized"
+},
+{
+"name": "Sojourner's Companion",
+"oracle_id": "1cbfe1f2-776b-429d-9a60-8da32058a927",
+"mv": 7,
+"rating": "bad",
+"reason": "4/4 undersized"
+},
+{
+"name": "Solarion",
+"oracle_id": "4022e540-8fa0-4eee-bcf1-df5046289f2b",
+"mv": 7,
+"rating": "bad",
+"reason": "0/0 dies with no colors spent"
+},
+{
+"name": "Somberwald Beastmaster",
+"oracle_id": "df35bf19-4cbf-4624-925d-ceca6bff596e",
+"mv": 7,
+"rating": "good",
+"reason": "tokens with deathtouch"
+},
+{
+"name": "Soul of Emancipation",
+"oracle_id": "e9666fd2-3ebf-4f57-a51d-a80e625f39fa",
+"mv": 7,
+"rating": "decent",
+"reason": "5/7 with risky mass destroy"
+},
+{
+"name": "Soul of Eternity",
+"oracle_id": "4d211447-9f18-4d23-8f19-cdf6ad3c68ba",
+"mv": 7,
+"rating": "good",
+"reason": "life-total sized body"
+},
+{
+"name": "Soul of Migration",
+"oracle_id": "f90ebf35-08f9-4277-92d9-75165f32a84e",
+"mv": 7,
+"rating": "bad",
+"reason": "2/4 body, evoke irrelevant"
+},
+{
+"name": "Spawn of Thraxes",
+"oracle_id": "52289774-d292-4028-91fb-8826fa004dc8",
+"mv": 7,
+"rating": "good",
+"reason": "5/5 flier with ETB damage"
+},
+{
+"name": "Spawnbed Protector",
+"oracle_id": "256a7f54-0e8e-4d22-a0f7-ff2830e8884e",
+"mv": 7,
+"rating": "good",
+"reason": "6/8 making scions each turn"
+},
+{
+"name": "Spearbreaker Behemoth",
+"oracle_id": "025f8db8-11d1-4c59-8e1f-004c9c843fd8",
+"mv": 7,
+"rating": "good",
+"reason": "5/5 indestructible"
+}
+]

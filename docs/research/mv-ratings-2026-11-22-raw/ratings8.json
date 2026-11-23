@@ -1,0 +1,548 @@
+[
+ {
+  "name": "Apex Altisaur",
+  "oracle_id": "fc467fe5-85ab-4c95-8d21-49096778b107",
+  "mv": 9,
+  "rating": "good",
+  "reason": "Fights on ETB and whenever damaged"
+ },
+ {
+  "name": "Arboretum Elemental",
+  "oracle_id": "1708d60d-30af-4184-bc95-2f7a7aed4a6e",
+  "mv": 9,
+  "rating": "bad",
+  "reason": "7/5 undersized for MV9; hexproof minor"
+ },
+ {
+  "name": "Artisan of Kozilek",
+  "oracle_id": "19409704-09c4-4a4b-a5a7-f95120b425db",
+  "mv": 9,
+  "rating": "good",
+  "reason": "10/9 annihilator 2"
+ },
+ {
+  "name": "Blast-Furnace Hellkite",
+  "oracle_id": "c13079d5-6749-43e5-a8ee-ef3af31ff679",
+  "mv": 9,
+  "rating": "good",
+  "reason": "5/5 flying double strike, grants attackers double strike"
+ },
+ {
+  "name": "Blazing Archon",
+  "oracle_id": "82a70e4c-01ed-4280-80e4-86cb2bf6e63d",
+  "mv": 9,
+  "rating": "good",
+  "reason": "Flying body and opponents cannot attack you"
+ },
+ {
+  "name": "Ulamog's Crusher",
+  "oracle_id": "597bce51-af89-4d13-9a97-667b4f4f4694",
+  "mv": 8,
+  "rating": "good",
+  "reason": "8/8 annihilator 2"
+ },
+ {
+  "name": "Body of Jukai",
+  "oracle_id": "90d33e75-17bd-4fc9-82f5-eff254135df5",
+  "mv": 9,
+  "rating": "decent",
+  "reason": "8/5 trample is close to anchor; soulshift useless"
+ },
+ {
+  "name": "Breaching Leviathan",
+  "oracle_id": "7d249b16-33ef-463e-9e5d-0b84d434f093",
+  "mv": 9,
+  "rating": "decent",
+  "reason": "Vanilla 9/9; ETB needs cast"
+ },
+ {
+  "name": "Bringer of the Black Dawn",
+  "oracle_id": "a9f98ad5-e8d4-4142-a19f-3368b85d1c95",
+  "mv": 9,
+  "rating": "bad",
+  "reason": "5/5 trample with useless tutor upkeep trigger"
+ },
+ {
+  "name": "Bringer of the Blue Dawn",
+  "oracle_id": "7d4676fa-4bfe-43b4-9241-c2a33214852a",
+  "mv": 9,
+  "rating": "bad",
+  "reason": "5/5 with draw-lands trigger"
+ },
+ {
+  "name": "Sphinx of the Steel Wind",
+  "oracle_id": "1c96772b-463c-4655-836b-cf6e9dc6319f",
+  "mv": 8,
+  "rating": "good",
+  "reason": "6/6 flying first strike vigilance lifelink protection"
+ },
+ {
+  "name": "Bringer of the Green Dawn",
+  "oracle_id": "f0548af1-d1cc-44d1-b5a0-f013563f29de",
+  "mv": 9,
+  "rating": "good",
+  "reason": "5/5 trample makes 3/3 every upkeep"
+ },
+ {
+  "name": "Bringer of the Red Dawn",
+  "oracle_id": "2ac11645-1290-4026-af19-e47e59c277b2",
+  "mv": 9,
+  "rating": "good",
+  "reason": "5/5 trample that threatens a creature each turn"
+ },
+ {
+  "name": "Bringer of the White Dawn",
+  "oracle_id": "d6ee95a9-e518-49fd-bc11-02453c3220cd",
+  "mv": 9,
+  "rating": "bad",
+  "reason": "5/5 with useless graveyard artifact trigger"
+ },
+ {
+  "name": "Bygone Colossus",
+  "oracle_id": "1bd584d5-4e11-428c-b51e-462e4292b07f",
+  "mv": 9,
+  "rating": "decent",
+  "reason": "Vanilla 9/9"
+ },
+ {
+  "name": "Cavern-Hoard Dragon",
+  "oracle_id": "939e8448-013a-4aef-9a92-7c883a77a1a0",
+  "mv": 9,
+  "rating": "good",
+  "reason": "6/6 flying trample haste"
+ },
+ {
+  "name": "Chiss-Goria, Forge Tyrant",
+  "oracle_id": "3f4d1ae1-d5c6-4afb-94c8-8e0ae4891501",
+  "mv": 9,
+  "rating": "bad",
+  "reason": "5/4 flier undersized; attack trigger needs library spells"
+ },
+ {
+  "name": "Chromescale Drake",
+  "oracle_id": "534eb5bd-1eb0-4a12-8e98-e964495aa7e9",
+  "mv": 9,
+  "rating": "bad",
+  "reason": "3/4 flier far undersized"
+ },
+ {
+  "name": "Lord of the Pit",
+  "oracle_id": "ea152809-85a2-4fde-8251-3b1f267e4443",
+  "mv": 7,
+  "rating": "bad",
+  "reason": "Sacrifice a creature each upkeep or take 7"
+ },
+ {
+  "name": "Colossus of Sardia",
+  "oracle_id": "9be9625e-b98b-416b-aac4-9f7b2dfbd39d",
+  "mv": 9,
+  "rating": "bad",
+  "reason": "Does not untap"
+ },
+ {
+  "name": "Common Curve Filler",
+  "oracle_id": "acd0151b-bbf4-4f40-82d1-2fcdb0c09749#9",
+  "mv": 9,
+  "rating": "decent",
+  "reason": "Vanilla 9/9"
+ },
+ {
+  "name": "Crimson Hellkite",
+  "oracle_id": "37a1f340-10d5-407e-bf2b-cbbbb6cab985",
+  "mv": 9,
+  "rating": "decent",
+  "reason": "6/6 flier with repeatable red-mana removal, but undersized"
+ },
+ {
+  "name": "Darksteel Angel",
+  "oracle_id": "d0259f7d-9bd7-4722-8fb9-439768308516",
+  "mv": 9,
+  "rating": "decent",
+  "reason": "4/4 flying indestructible and cannot lose, but small"
+ },
+ {
+  "name": "Demon of Death's Gate",
+  "oracle_id": "be465805-1a37-4212-acf1-5dfec890b338",
+  "mv": 9,
+  "rating": "good",
+  "reason": "9/9 flying trample"
+ },
+ {
+  "name": "Depth Charge Colossus",
+  "oracle_id": "f376f4c6-4526-4ae3-a84a-e8ea50fe78b6",
+  "mv": 9,
+  "rating": "bad",
+  "reason": "Does not untap and costs 3 to untap"
+ },
+ {
+  "name": "Diamond Weapon",
+  "oracle_id": "3beba02f-4d50-4a93-a13b-78d4595bfbfc",
+  "mv": 9,
+  "rating": "good",
+  "reason": "8/8 reach immune to combat damage"
+ },
+ {
+  "name": "Ancient Brontodon",
+  "oracle_id": "745be03c-69dc-4239-a5e7-38587b56eac0",
+  "mv": 8,
+  "rating": "good",
+  "reason": "9/9 for MV8"
+ },
+ {
+  "name": "Drownyard Behemoth",
+  "oracle_id": "bfe1a52a-f2f8-4c62-8502-037f2d1395b2",
+  "mv": 9,
+  "rating": "bad",
+  "reason": "5/7 undersized, flash/emerge irrelevant"
+ },
+ {
+  "name": "Ethersworn Sphinx",
+  "oracle_id": "71366469-04ea-4526-bf24-7abc02fdc5ab",
+  "mv": 9,
+  "rating": "bad",
+  "reason": "4/4 flier undersized; cascade never happens"
+ },
+ {
+  "name": "Fire Dragon",
+  "oracle_id": "349d8ef9-e07a-416f-a5b1-2c2be6bb322d",
+  "mv": 9,
+  "rating": "good",
+  "reason": "6/6 flier with ETB removal"
+ },
+ {
+  "name": "Furnace Dragon",
+  "oracle_id": "13d92af9-a6e2-4847-b2e9-179fe0cc840e",
+  "mv": 9,
+  "rating": "bad",
+  "reason": "5/5 flier undersized; ETB needs cast"
+ },
+ {
+  "name": "Ghalta the Immovable",
+  "oracle_id": "0d496c6e-8f7b-420f-9197-dacd2feb528f",
+  "mv": 9,
+  "rating": "bad",
+  "reason": "0/7 body, low real power"
+ },
+ {
+  "name": "Ghalta the Unstoppable",
+  "oracle_id": "8e5ea773-a60b-4502-9db5-ce93fa61cc89",
+  "mv": 9,
+  "rating": "decent",
+  "reason": "8/8 trample with trample for others"
+ },
+ {
+  "name": "Duskdale Wurm",
+  "oracle_id": "aba4e290-b597-4c93-b3dd-745ca45ad72d",
+  "mv": 7,
+  "rating": "good",
+  "reason": "7/7 trample at MV7"
+ },
+ {
+  "name": "Grozoth",
+  "oracle_id": "8ecbc87e-a63e-4afc-b5eb-2fc3dcd685f5",
+  "mv": 9,
+  "rating": "bad",
+  "reason": "Defender 9/9"
+ },
+ {
+  "name": "Hand of Emrakul",
+  "oracle_id": "b206d3bc-1203-4f00-997e-5da706346a24",
+  "mv": 9,
+  "rating": "decent",
+  "reason": "7/7 with annihilator 1 but undersized"
+ },
+ {
+  "name": "Herigast, Erupting Nullkite",
+  "oracle_id": "76243b38-cab1-465f-aa7d-5bc617541753",
+  "mv": 9,
+  "rating": "decent",
+  "reason": "6/6 flier somewhat undersized"
+ },
+ {
+  "name": "Hulking Metamorph",
+  "oracle_id": "b2b09dc3-8239-4f3b-91d2-e7cbbdc062f7",
+  "mv": 9,
+  "rating": "decent",
+  "reason": "7/7 with optional copy effect"
+ },
+ {
+  "name": "Infernal Spawn of Evil",
+  "oracle_id": "e88f6b45-0cde-4fd4-80f0-f252f6fd59fa",
+  "mv": 9,
+  "rating": "good",
+  "reason": "7/7 flying first strike"
+ },
+ {
+  "name": "Inkwell Leviathan",
+  "oracle_id": "dbdd0963-b395-4cb8-ad9a-ed85a3e9f2e5",
+  "mv": 9,
+  "rating": "good",
+  "reason": "7/11 trample shroud islandwalk"
+ },
+ {
+  "name": "Iona, Shield of Emeria",
+  "oracle_id": "5e816472-561d-43d1-ad28-80a829e2a91a",
+  "mv": 9,
+  "rating": "good",
+  "reason": "7/7 flier"
+ },
+ {
+  "name": "Kozilek, the Broken Reality",
+  "oracle_id": "39f4bf0e-47d5-4ae8-a504-71acda849850",
+  "mv": 9,
+  "rating": "decent",
+  "reason": "9/9 with colorless lord, mostly a vanilla"
+ },
+ {
+  "name": "Krang, Utrom Warlord",
+  "oracle_id": "2d56a491-b3eb-4f3e-82ab-981d3036c45d",
+  "mv": 9,
+  "rating": "good",
+  "reason": "9/9 flying trample indestructible haste"
+ },
+ {
+  "name": "Krosan Colossus",
+  "oracle_id": "703ab192-7e0a-4f02-8381-568ad2d999ca",
+  "mv": 9,
+  "rating": "decent",
+  "reason": "Vanilla 9/9"
+ },
+ {
+  "name": "Kuro, Pitlord",
+  "oracle_id": "c80a7d22-076a-4fd7-bcf4-4769143647f0",
+  "mv": 9,
+  "rating": "bad",
+  "reason": "Sacrifice unless paying BBBB each upkeep"
+ },
+ {
+  "name": "Lava-Field Overlord",
+  "oracle_id": "f19a8c7e-1552-4786-a403-dd51c5cb2a7d",
+  "mv": 9,
+  "rating": "good",
+  "reason": "5/4 flier with 4-damage ETB removal"
+ },
+ {
+  "name": "Leviathan",
+  "oracle_id": "d8c49932-9b4f-4cb0-a7e9-4b7eb12203ee",
+  "mv": 9,
+  "rating": "bad",
+  "reason": "Enters tapped and rarely untaps"
+ },
+ {
+  "name": "Mockery of Nature",
+  "oracle_id": "5da5240e-5d87-494f-aec9-64b7a3f0d935",
+  "mv": 9,
+  "rating": "bad",
+  "reason": "6/5 undersized; cast trigger lost"
+ },
+ {
+  "name": "Molderhulk",
+  "oracle_id": "a6fa840a-817c-4e84-9dd3-d28a011f2214",
+  "mv": 9,
+  "rating": "bad",
+  "reason": "6/6 undersized; ETB returns only a land"
+ },
+ {
+  "name": "Myojin of Life's Web",
+  "oracle_id": "8e3eafd7-5823-4cc1-bdb8-c456580e395a",
+  "mv": 9,
+  "rating": "decent",
+  "reason": "8/8, no divinity counter but near anchor"
+ },
+ {
+  "name": "Necropolis Fiend",
+  "oracle_id": "bb714bc6-9f32-42f6-9064-f28a383675b5",
+  "mv": 9,
+  "rating": "bad",
+  "reason": "4/5 flier undersized; ability needs graveyard"
+ },
+ {
+  "name": "Phage the Untouchable",
+  "oracle_id": "09d01406-b529-4c3b-900e-d8c889a4c400",
+  "mv": 7,
+  "rating": "bad",
+  "reason": "Loses the game when not cast"
+ },
+ {
+  "name": "Avenger of Zendikar",
+  "oracle_id": "4ba5b3f6-503b-43e6-b66e-4f8c55cffed7",
+  "mv": 7,
+  "rating": "good",
+  "reason": "5/5 plus many plants that grow with landfall"
+ },
+ {
+  "name": "Nullstone Gargoyle",
+  "oracle_id": "7b175a33-a05c-49fa-802a-36f7013c892a",
+  "mv": 9,
+  "rating": "bad",
+  "reason": "4/5 flier whose counter ability does nothing"
+ },
+ {
+  "name": "Phyrexian Triniform",
+  "oracle_id": "f8526a36-eb8f-457d-b532-e12b47622cfa",
+  "mv": 9,
+  "rating": "good",
+  "reason": "9/9 that leaves three 3/3 Golems"
+ },
+ {
+  "name": "Reya Dawnbringer",
+  "oracle_id": "08d1a5d1-141d-48e3-ac22-c2529191cb13",
+  "mv": 9,
+  "rating": "bad",
+  "reason": "4/6 flier; graveyard recursion has no targets"
+ },
+ {
+  "name": "Sailors' Bane",
+  "oracle_id": "5d22ab00-b454-4407-93d7-65b47f56cbaa",
+  "mv": 9,
+  "rating": "decent",
+  "reason": "7/7 ward 4"
+ },
+ {
+  "name": "Sibsig Muckdraggers",
+  "oracle_id": "423c1079-bdba-42fc-8732-59cb83ebafc3",
+  "mv": 9,
+  "rating": "bad",
+  "reason": "3/6 undersized; ETB needs graveyard creature"
+ },
+ {
+  "name": "Skitterbeam Battalion",
+  "oracle_id": "ff1dd9c1-d1e5-49dd-b8b2-df3e4a41d3e5",
+  "mv": 9,
+  "rating": "bad",
+  "reason": "4/4 with ETB copies needing cast"
+ },
+ {
+  "name": "Spirit of the Night",
+  "oracle_id": "73016220-2436-4072-96dd-65c0cb05fff4",
+  "mv": 9,
+  "rating": "decent",
+  "reason": "6/5 flying trample haste, protection from black, but undersized"
+ },
+ {
+  "name": "Sproutback Trudge",
+  "oracle_id": "d9826660-0f34-4d82-8915-cf2796ab8d9a",
+  "mv": 9,
+  "rating": "decent",
+  "reason": "9/7 trample near anchor"
+ },
+ {
+  "name": "Summon: Bahamut",
+  "oracle_id": "fe9f6825-597b-4d80-ab7c-f4ee4e824b6f",
+  "mv": 9,
+  "rating": "good",
+  "reason": "9/9 flier whose ETB chapters destroy permanents"
+ },
+ {
+  "name": "Suncrusher",
+  "oracle_id": "4e81ead0-df8b-4d9d-b1cb-d1d9dc503d4c",
+  "mv": 9,
+  "rating": "bad",
+  "reason": "3/3 with no counters, ability unusable"
+ },
+ {
+  "name": "Sunderflock",
+  "oracle_id": "c01b221f-3993-43ab-8cde-b42fb344e2a7",
+  "mv": 9,
+  "rating": "bad",
+  "reason": "5/5 flier; ETB bounce needs cast"
+ },
+ {
+  "name": "Teeka's Dragon",
+  "oracle_id": "6fb6e37e-d774-4a50-8ea3-b955535c2065",
+  "mv": 9,
+  "rating": "decent",
+  "reason": "5/5 flying trample, undersized but evasive"
+ },
+ {
+  "name": "The Lord of the Eagles",
+  "oracle_id": "3b38f314-d997-4c2a-b4c9-40dbe780993d",
+  "mv": 9,
+  "rating": "good",
+  "reason": "8/8 flier"
+ },
+ {
+  "name": "The Tarrasque",
+  "oracle_id": "bfd66214-e576-4a7e-8559-4e4e51d56b98",
+  "mv": 9,
+  "rating": "good",
+  "reason": "Fights a creature on every attack, 10/10"
+ },
+ {
+  "name": "The Unspeakable",
+  "oracle_id": "64e413c9-96e5-43c3-a182-84d53fef4327",
+  "mv": 9,
+  "rating": "decent",
+  "reason": "6/7 flying trample, a bit small"
+ },
+ {
+  "name": "The Ur-Dragon",
+  "oracle_id": "87b22b09-4f6d-4bc5-9cfc-663e4c7c6981",
+  "mv": 9,
+  "rating": "good",
+  "reason": "10/10 flier with attack-draw and permanent drop"
+ },
+ {
+  "name": "The Ur-Sphinx",
+  "oracle_id": "4a3fdb8e-4699-4bd9-84e6-3cc7fea0e1ef",
+  "mv": 9,
+  "rating": "good",
+  "reason": "10/10 flier"
+ },
+ {
+  "name": "Thing from the Deep",
+  "oracle_id": "9542bd7f-bb99-4b59-a4e3-b88ed9f798bf",
+  "mv": 9,
+  "rating": "bad",
+  "reason": "Sacrifices itself on attack unless Island sacrificed"
+ },
+ {
+  "name": "Titanoth Rex",
+  "oracle_id": "8656a32b-eb95-402b-9daf-0b6d876b4b13",
+  "mv": 9,
+  "rating": "good",
+  "reason": "11/11 trample"
+ },
+ {
+  "name": "Triplicate Titan",
+  "oracle_id": "56e05b17-aa1d-483d-857c-4cab4f12aa8a",
+  "mv": 9,
+  "rating": "good",
+  "reason": "9/9 flying trample vigilance, leaves three Golems"
+ },
+ {
+  "name": "Valgavoth, Terror Eater",
+  "oracle_id": "cae3ec72-436d-4086-9dcb-17b3d92ad5c4",
+  "mv": 9,
+  "rating": "good",
+  "reason": "9/9 flying lifelink with ward"
+ },
+ {
+  "name": "Void Winnower",
+  "oracle_id": "70ac902e-1eb5-4f83-a5a6-00ac89cfe50f",
+  "mv": 9,
+  "rating": "good",
+  "reason": "11/9 and opponents can't block with even-MV creatures"
+ },
+ {
+  "name": "Wurmcoil Broodmother",
+  "oracle_id": "874fcc11-9c8d-4991-ac4f-71a5756f2fc2",
+  "mv": 9,
+  "rating": "good",
+  "reason": "9/9 deathtouch lifelink that leaves two bodies"
+ },
+ {
+  "name": "Zacama, Primal Calamity",
+  "oracle_id": "23270e4a-a222-4ffb-a946-d0e20d665187",
+  "mv": 9,
+  "rating": "good",
+  "reason": "9/9 reach vigilance trample with abilities"
+ },
+ {
+  "name": "Zodiac Dragon",
+  "oracle_id": "e5c2cf0f-c1c0-4fd6-9b5f-7d4aa25246a7",
+  "mv": 9,
+  "rating": "decent",
+  "reason": "8/8, bounce on death does nothing"
+ }
+]

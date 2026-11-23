@@ -1,0 +1,541 @@
+[
+ {
+  "name": "Crimson Hellkite",
+  "oracle_id": "37a1f340-10d5-407e-bf2b-cbbbb6cab985",
+  "mv": 9,
+  "rating": "good",
+  "reason": "6/6 at MV9 is bad (12 vs 18); flying and repeatable X damage removal each move it up; pass 1 missed the stack."
+ },
+ {
+  "name": "Vagrant Plowbeasts",
+  "oracle_id": "e97870a3-855a-4701-8344-91a90095f70a",
+  "mv": 7,
+  "rating": "good",
+  "reason": "6/6 at MV7 is decent; repeatable {1} regeneration for all power-5+ creatures is a significant defensive ability; pass 1 ignored it."
+ },
+ {
+  "name": "Skyshroud Behemoth",
+  "oracle_id": "77bee041-6f96-44e3-a18c-b52e508b9bdf",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "10/10 is good (20 vs 14); fading 2 gives only two attacks before sacrifice and it enters tapped, a real drawback down one; pass 1 over-penalised, not severe."
+ },
+ {
+  "name": "Wirewood Guardian",
+  "oracle_id": "61ade140-5b11-4882-82e5-a075fc80b260",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "6/6 is decent (12 vs 14); forestcycling is irrelevant; pass 1 wrongly called 2N-2 bad."
+ },
+ {
+  "name": "Spearbreaker Behemoth",
+  "oracle_id": "025f8db8-11d1-4c59-8e1f-004c9c843fd8",
+  "mv": 7,
+  "rating": "good",
+  "reason": "5/5 is bad (10 vs 14); indestructible and the repeatable team indestructible grant to power 5+ are two significant abilities; pass 1 right, pass 2 missed the second."
+ },
+ {
+  "name": "Djinn Illuminatus",
+  "oracle_id": "d7dcf1be-2779-419d-8c90-03800f9e7ea2",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "3/5 is bad; flying moves it up; replicate text is irrelevant with no spells; pass 1 ignored flying."
+ },
+ {
+  "name": "Boros Battleshaper",
+  "oracle_id": "cf5bf1ef-e40b-4fb5-8148-d4ca7a307501",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "5/5 is bad (10 vs 14); repeatable forced attack/block plus can't-block each combat is one significant ability; pass 1 overrated."
+ },
+ {
+  "name": "Gargantuan Gorilla",
+  "oracle_id": "8314bdf5-1539-4215-949e-f46584cb43bb",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "7/7 is decent; Forest-sacrifice upkeep is a real drawback (down), repeatable fight is removal (up); pass 1 overweighted the drawback."
+ },
+ {
+  "name": "The Unknown Wizard",
+  "oracle_id": "29ef75e2-e3c9-4491-8345-b40ff39caadd",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "6/6 is decent; playtest-card effects do nothing in Momir; pass 1 wrongly called 2N-2 bad."
+ },
+ {
+  "name": "Brainstealer Dragon",
+  "oracle_id": "13cb958f-1e66-4219-901a-ff58275c8475",
+  "mv": 7,
+  "rating": "good",
+  "reason": "6/6 is decent at MV7; flying moves it up; library-exile extras are minor; pass 1 ignored flying."
+ },
+ {
+  "name": "Myr Battlesphere",
+  "oracle_id": "c53ba31a-ba27-4e17-9a92-311acb1cab29",
+  "mv": 7,
+  "rating": "good",
+  "reason": "4/7=11 is bad (2N-3); four Myr bodies move it up and the attack tap-Myr pump/direct damage is a second significant ability; pass 2 missed the second."
+ },
+ {
+  "name": "Tidespout Tyrant",
+  "oracle_id": "331b44e4-cf08-44f4-8afd-a7374e5dc5ed",
+  "mv": 8,
+  "rating": "decent",
+  "reason": "5/5 at MV8 is bad; flying moves it up; the cast trigger never fires; pass 1 ignored flying."
+ },
+ {
+  "name": "Hulk, Always Angry",
+  "oracle_id": "495054c8-d21d-4b89-9853-bb299d30ef63",
+  "mv": 7,
+  "rating": "good",
+  "reason": "9/9=18 vs 14 is good; trample minor and forced attack on a 9/9 trampler is mild, artifact wipe is symmetric but rarely matters; pass 2 over-penalised."
+ },
+ {
+  "name": "Velomachus Lorehold",
+  "oracle_id": "43832745-5d7d-4957-8e30-2072ad012564",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "5/5 is bad; flying plus haste is one significant ability, vigilance minor, library-cast trigger finds nothing; pass 1 overrated."
+ },
+ {
+  "name": "Quilled Slagwurm",
+  "oracle_id": "5114f3e0-339d-46d6-9d44-97fa0afbd7c5",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "8/8=16 is within 2N+2 so decent; vanilla; pass 1 overrated."
+ },
+ {
+  "name": "Arcades Sabboth",
+  "oracle_id": "8ead94c5-8447-4f20-87ec-efdccde689fc",
+  "mv": 8,
+  "rating": "decent",
+  "reason": "7/7 is decent; flying up; GWU upkeep each turn is a real drawback competing with Momir mana; pass 1 treated it as severe."
+ },
+ {
+  "name": "Drogskol Cavalry",
+  "oracle_id": "a8bac5a8-5a60-4f7a-a4d6-cb922da92472",
+  "mv": 7,
+  "rating": "good",
+  "reason": "4/4 is bad; flying and repeatable flying token making are two significant abilities; pass 1 missed the stack."
+ },
+ {
+  "name": "Fleet Swallower",
+  "oracle_id": "52d349e7-4bd2-468a-ab26-df8cd262f6f6",
+  "mv": 7,
+  "rating": "good",
+  "reason": "6/6 decent; each attack mills half a land-only library, a real win-clock; pass 1 underrated it."
+ },
+ {
+  "name": "Sifter Wurm",
+  "oracle_id": "ed36b1f6-2922-46a9-b48d-b9ebedb9a142",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "7/7 is decent; trample minor; ETB life from a land is 0; pass 1 wrongly called 14 good."
+ },
+ {
+  "name": "Veldrane of Sengir",
+  "oracle_id": "39322103-c40e-4d05-8e87-a92d1cbc7b68",
+  "mv": 7,
+  "rating": "bad",
+  "reason": "5/5 is bad; forestwalk trick costs 3 mana and drops power, minor; both agree."
+ },
+ {
+  "name": "Void Beckoner",
+  "oracle_id": "7185e345-d8a1-4dd3-a071-f90f265634b4",
+  "mv": 8,
+  "rating": "decent",
+  "reason": "8/8 is exactly 2N; deathtouch minor, cycling irrelevant; pass 1 overrated."
+ },
+ {
+  "name": "Blaster Hulk",
+  "oracle_id": "4b8ca7fd-3c8e-44fe-ab0a-0ddc2f2b047c",
+  "mv": 8,
+  "rating": "decent",
+  "reason": "8/8 is decent; haste alone is minor and eight energy takes four attacks; pass 1 overrated."
+ },
+ {
+  "name": "Greater Sandwurm",
+  "oracle_id": "d1dfed64-6e88-44c2-b479-9a2d072e4be7",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "7/7 is decent; can't be blocked by power 2 or less is only partial evasion; pass 1 overrated."
+ },
+ {
+  "name": "Errant Ephemeron",
+  "oracle_id": "c77b89ec-4514-4e62-a508-2012f38a3e15",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "4/4 is bad; flying moves it up; suspend irrelevant; pass 1 ignored flying."
+ },
+ {
+  "name": "Hatchery Spider",
+  "oracle_id": "d1950094-2cc9-48ce-ae1a-0ae78ba252c1",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "5/7=12 is decent; reach minor; cast trigger never happens; pass 1 misread 12 vs 14."
+ },
+ {
+  "name": "Vampiric Dragon",
+  "oracle_id": "e8941499-2b31-417b-b2d2-10a144826703",
+  "mv": 8,
+  "rating": "good",
+  "reason": "5/5 at MV8 is bad; flying and repeatable ping both move it up; growth is a bonus; pass 1 missed the stack."
+ },
+ {
+  "name": "Faultgrinder",
+  "oracle_id": "4aa34391-d532-48e5-a125-2619d04f27ff",
+  "mv": 7,
+  "rating": "bad",
+  "reason": "4/4 is bad; trample minor and destroying a land is not creature removal; pass 1 overrated it."
+ },
+ {
+  "name": "Sphinx of Uthuun",
+  "oracle_id": "4b4f268d-34ae-416d-a412-66f4fe37659c",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "5/6=11 is 2N-3 so bad; flying moves it up; library-draw ETB is lands only; pass 1 overrated."
+ },
+ {
+  "name": "Famished Worldsire",
+  "oracle_id": "e7f53928-a4cc-41ed-877d-b72d786e77d9",
+  "mv": 8,
+  "rating": "good",
+  "reason": "0/0 with devour land 3: sacrificing a few lands makes a 12/12+ and the ETB fetches back lands (a land-only library); ward minor; pass 1 ignored devour."
+ },
+ {
+  "name": "Dread Linnorm // Scale Deflection",
+  "oracle_id": "1bf04a2a-7f96-412c-9d91-034bef26e1b6",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "7/6=13 is decent; partial evasion (power 3 or less) is minor; pass 2 overrated."
+ },
+ {
+  "name": "Spotter Thopter",
+  "oracle_id": "ccf13531-60bd-4ebd-9a5b-68e2d05ce620",
+  "mv": 8,
+  "rating": "decent",
+  "reason": "4/5 is bad; flying moves it up; scry irrelevant; pass 1 ignored flying."
+ },
+ {
+  "name": "Tunneler Wurm",
+  "oracle_id": "31370fdf-c666-40d2-a7ff-3ba1dfe350cd",
+  "mv": 8,
+  "rating": "decent",
+  "reason": "6/6=12 is bad at MV8; repeatable regeneration (discarding lands) moves it up one; pass 1 ignored it, though discarding fuel costs something."
+ },
+ {
+  "name": "Benthic Behemoth",
+  "oracle_id": "aea98950-536e-451d-bd25-ae6e3e459ffb",
+  "mv": 8,
+  "rating": "decent",
+  "reason": "7/6=13 is 2N-3 so bad; islandwalk is effectively unblockable (Islands are usually present) so up one; pass 1 misjudged the body."
+ },
+ {
+  "name": "Aurora Awakener",
+  "oracle_id": "cf9d13e2-bdcc-4c66-95ad-654ef795dbd3",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "7/7 is decent; trample minor, vivid ETB can drop a few lands; pass 1 overrated."
+ },
+ {
+  "name": "Soul of Migration",
+  "oracle_id": "f90ebf35-08f9-4277-92d9-75165f32a84e",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "2/4 body is bad; flying moves it up; two 1/1 flying Birds are only two small bodies, not several; pass 2 over-stacked."
+ },
+ {
+  "name": "Fleshpulper Giant",
+  "oracle_id": "7cdeecb5-354a-4a6c-989f-d8c9554befb7",
+  "mv": 7,
+  "rating": "bad",
+  "reason": "4/4 is bad; ETB kill is limited to toughness 2 or less, a narrow effect that often has no target; pass 2 overrated."
+ },
+ {
+  "name": "Primoc Escapee",
+  "oracle_id": "28a1e053-eb14-4fbf-afd1-bfb6117a839a",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "4/4 is bad; flying moves it up; cycling irrelevant; pass 1 ignored flying."
+ },
+ {
+  "name": "Highcliff Felidar",
+  "oracle_id": "43296f8b-58d9-446e-a538-1c4921552c41",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "5/5 is bad; ETB destroys the opponent's biggest creature, one significant ability; vigilance minor; pass 1 overrated."
+ },
+ {
+  "name": "Kilnmouth Dragon",
+  "oracle_id": "5cb73cd3-2cd2-45e2-a593-a498a73b2cf5",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "5/5 is bad; flying moves it up; amplify and the counter-based ping do nothing (hand is lands); pass 2 counted a dead ability."
+ },
+ {
+  "name": "Isleback Spawn",
+  "oracle_id": "05ad7ec4-f48d-4cbe-be58-f871dc19702b",
+  "mv": 7,
+  "rating": "good",
+  "reason": "4/8=12 is decent; shroud moves it up; pass 1 ignored shroud."
+ },
+ {
+  "name": "Torgaar, Famine Incarnate",
+  "oracle_id": "4229140f-fa5b-4727-a16a-cbbd756d979e",
+  "mv": 8,
+  "rating": "decent",
+  "reason": "7/6=13 is bad at MV8; ETB halving a player's life (to 10 from 20) is a big swing so up one; pass 1 overrated the body."
+ },
+ {
+  "name": "Sunderflock",
+  "oracle_id": "c01b221f-3993-43ab-8cde-b42fb344e2a7",
+  "mv": 9,
+  "rating": "decent",
+  "reason": "5/5 at MV9 is bad; flying moves it up; bounce ETB needs a cast; pass 1 ignored flying."
+ },
+ {
+  "name": "Panglacial Wurm",
+  "oracle_id": "49d4aef7-d2d1-4f66-bc2a-79ec8cc96565",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "9/5=14 is exactly 2N; trample minor; pass 1 overrated."
+ },
+ {
+  "name": "Hogaak, Arisen Necropolis",
+  "oracle_id": "97acd977-164d-49d5-b3a1-72e0d75c9016",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "8/8=16 is decent at MV7 (2N+2); trample minor; pass 1 miscalculated as good."
+ },
+ {
+  "name": "Spined Megalodon",
+  "oracle_id": "3a124fe5-f525-43e5-9746-501c68a98330",
+  "mv": 7,
+  "rating": "good",
+  "reason": "5/7=12 is decent; hexproof moves it up; scry minor; pass 1 ignored hexproof."
+ },
+ {
+  "name": "Colossal Whale",
+  "oracle_id": "cd04b735-125f-47b5-a68e-ab2a008100b9",
+  "mv": 7,
+  "rating": "good",
+  "reason": "5/5 is bad; islandwalk (Islands usually present) and attack-trigger exile removal are two significant abilities; pass 2 missed islandwalk."
+ },
+ {
+  "name": "Hideous Taskmaster",
+  "oracle_id": "8f48c43e-fa70-4c4f-bb88-be0526303453",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "7/2=9 is bad; annihilator 1 moves it up; cast steal trigger never happens; haste+trample are not evasion; pass 1 overrated."
+ },
+ {
+  "name": "Sundering Titan",
+  "oracle_id": "d17d071d-dbee-4d65-8435-137f35cd89ca",
+  "mv": 8,
+  "rating": "good",
+  "reason": "7/10=17 is decent; ETB and leave destroy a land of each basic type and I choose, so it can wreck the opponent's lands twice, a board-swinging ability; pass 1 misread as hurting only me."
+ },
+ {
+  "name": "Skitterbeam Battalion",
+  "oracle_id": "ff1dd9c1-d1e5-49dd-b8b2-df3e4a41d3e5",
+  "mv": 9,
+  "rating": "bad",
+  "reason": "4/4 at MV9 is bad; trample and haste lack evasion and the copy ETB needs a cast; pass 2 over-credited."
+ },
+ {
+  "name": "Dusk Feaster",
+  "oracle_id": "3d56d82b-03a6-41cf-9833-c4efd8be6ea7",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "4/5 is bad; flying moves it up; delirium cost reduction irrelevant; pass 1 ignored flying."
+ },
+ {
+  "name": "Cavern-Hoard Dragon",
+  "oracle_id": "939e8448-013a-4aef-9a92-7c883a77a1a0",
+  "mv": 9,
+  "rating": "decent",
+  "reason": "6/6 at MV9 is bad; flying plus haste counts as one significant ability, trample minor; pass 1 overrated."
+ },
+ {
+  "name": "Belligerent Brontodon",
+  "oracle_id": "fa2d8440-a44a-44fe-8624-0e8b4be53f44",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "4/6=10 is bad but damage equals toughness, so it hits for 6 as do your other toughness-heavy creatures, lifting it one level; pass 2 undervalued."
+ },
+ {
+  "name": "Resolute Archangel",
+  "oracle_id": "0d6dc95d-55ce-4ef8-b065-d7203f5bf642",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "4/4 is bad; flying moves it up; life reset is minor; pass 1 ignored flying."
+ },
+ {
+  "name": "Laccolith Titan",
+  "oracle_id": "0d9ac5e0-2b4e-4e7b-937e-9e9bfce7e96b",
+  "mv": 7,
+  "rating": "good",
+  "reason": "6/6 is decent; when blocked it can deal 6 to a creature, repeatable removal moving it up; pass 1 undervalued."
+ },
+ {
+  "name": "Devourer of Destiny",
+  "oracle_id": "89215e6d-ebe7-4eb0-9999-11ee2e6eb1d2",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "6/6 is decent; cast and opening-hand abilities do nothing; pass 1 wrongly called it bad."
+ },
+ {
+  "name": "Galecaster Colossus",
+  "oracle_id": "d8379d8f-df17-4473-938d-7ac198d17980",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "5/6=11 is bad; repeatable tapping-bounce of any permanent (kills tokens) moves it up one; pass 1 overrated."
+ },
+ {
+  "name": "Iona, Shield of Emeria",
+  "oracle_id": "5e816472-561d-43d1-ad28-80a829e2a91a",
+  "mv": 9,
+  "rating": "decent",
+  "reason": "7/7 at MV9 is 14 vs 18, bad; flying moves it up; spell lock is irrelevant; pass 1 overrated."
+ },
+ {
+  "name": "Gate Colossus",
+  "oracle_id": "386c5895-9713-4c28-9ba8-8ca0caa06c13",
+  "mv": 8,
+  "rating": "decent",
+  "reason": "8/8 is decent; partial evasion is minor; graveyard clause irrelevant; pass 2 overrated."
+ },
+ {
+  "name": "Pah-Wraith",
+  "oracle_id": "e47c340d-b20b-4103-955b-3f76424c43f8",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "4/4 is bad; attack pump of about +5/+0 to the team (five land names) is significant while haste/first strike are not evasion; pass 2 undervalued the pump."
+ },
+ {
+  "name": "Chancellor of the Mulligan",
+  "oracle_id": "1260e17d-0a78-47e3-b1a6-5c1abe2a456a",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "7/7 is decent; menace minor and card draw/mulligan only touch lands; pass 1 overrated."
+ },
+ {
+  "name": "Junk Winder",
+  "oracle_id": "5b677e88-bcc9-4a55-9c89-8bbd0e2344dc",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "5/6=11 is bad; every token entering (all creatures) taps down an opposing permanent, a repeatable effect; pass 1 overlooked that all creatures are tokens."
+ },
+ {
+  "name": "Black Dragon",
+  "oracle_id": "ad804712-18ba-49d7-9af2-4361edaa6cf8",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "4/4 is bad; flying moves it up; -3/-3 ETB only kills small creatures so it is not a full second step; pass 2 over-stacked."
+ },
+ {
+  "name": "Phantom Nishoba",
+  "oracle_id": "e43e06fb-52b7-4f38-8fac-f31973b043f7",
+  "mv": 7,
+  "rating": "good",
+  "reason": "0/0 with seven counters is 7/7 (decent); damage prevention only shrinks it by one counter and its lifelink-like gain with trample adds up, so up one; pass 2 undervalued."
+ },
+ {
+  "name": "Khalni Hydra",
+  "oracle_id": "d4649dd8-9a30-4f7e-8b9d-8edee8b2dbd7",
+  "mv": 8,
+  "rating": "decent",
+  "reason": "8/8 trample is exactly 2N at MV8; cost reduction irrelevant; pass 1 overrated."
+ },
+ {
+  "name": "Nullstone Gargoyle",
+  "oracle_id": "7b175a33-a05c-49fa-802a-36f7013c892a",
+  "mv": 9,
+  "rating": "decent",
+  "reason": "4/5 at MV9 is bad; flying moves it up; counter ability irrelevant; pass 1 ignored flying."
+ },
+ {
+  "name": "Armus, Skin of Evil",
+  "oracle_id": "42c77c4d-90bb-45d6-a9e0-36704b5a2b11",
+  "mv": 7,
+  "rating": "good",
+  "reason": "6/6 is decent; each end step the opponent discards two lands from hand, crippling their Momir fuel; menace minor; pass 1 undervalued."
+ },
+ {
+  "name": "Shattered Seraph",
+  "oracle_id": "92eae6af-b915-4eb8-93c4-527f732bb712",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "4/4 is bad; flying moves it up; 3 life minor; pass 1 ignored flying."
+ },
+ {
+  "name": "Howling Giant",
+  "oracle_id": "c616242a-95f0-4cd8-99a1-9237cfea0e57",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "5/5 is bad; two 2/2 Wolf tokens move it up; reach minor; pass 1 overrated."
+ },
+ {
+  "name": "Nylea's Colossus",
+  "oracle_id": "3d73dfd6-fd74-453f-b323-6505825caf4c",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "6/6 is decent; constellation doubling is a one-turn minor effect; pass 1 wrongly called it bad."
+ },
+ {
+  "name": "Maul Splicer",
+  "oracle_id": "b0d0c534-8bd2-4801-aadd-dcc9c92d6ec3",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "1/1 is bad but two 3/3 trample Golems bring total stats to 2N, moving it up; pass 1 overrated."
+ },
+ {
+  "name": "Transcendent Archaic",
+  "oracle_id": "fdd4b3a9-83ce-41bf-82e2-7808657e2c09",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "6/6 is decent; vigilance minor, draw only hits lands; pass 1 wrongly called it bad."
+ },
+ {
+  "name": "Interdisciplinary Mascot",
+  "oracle_id": "74d9331b-832b-420b-9249-f2a58253a361",
+  "mv": 8,
+  "rating": "bad",
+  "reason": "5/5 at MV8 is bad; ward is a minor keyword and the ETB only fetches a land; pass 2 treated ward as significant."
+ },
+ {
+  "name": "Darksteel Gargoyle",
+  "oracle_id": "73010421-374f-458e-aa88-248ef8ae4f8b",
+  "mv": 7,
+  "rating": "good",
+  "reason": "3/3 is bad; flying and indestructible are separate significant abilities; pass 1 missed the stack."
+ },
+ {
+  "name": "Themberchaud",
+  "oracle_id": "a422a5b0-1aff-4d07-bcc5-edfbda09dc44",
+  "mv": 7,
+  "rating": "bad",
+  "reason": "5/5 is bad; Mountain-count ETB damage is small and hits my own non-fliers and me, exert flying costs untaps; pass 1 overrated."
+ },
+ {
+  "name": "Pit Spawn",
+  "oracle_id": "f536acf3-ff8e-48da-8509-00e7ce4a1678",
+  "mv": 7,
+  "rating": "bad",
+  "reason": "6/4=10 is bad; first strike plus exile is a significant combat ability but the BB upkeep is a real drawback, netting out; pass 1 overrated."
+ },
+ {
+  "name": "Angel of the Dire Hour",
+  "oracle_id": "8b1e6b7c-892d-4058-b183-9121cdd623f0",
+  "mv": 7,
+  "rating": "decent",
+  "reason": "5/4=9 is bad; flying moves it up; exile-attackers ETB needs a hand cast; pass 1 ignored flying."
+ },
+ {
+  "name": "Skarrgan Skybreaker",
+  "oracle_id": "0a45d8d4-2a5e-4b5b-b430-fc2fd5fd82c0",
+  "mv": 7,
+  "rating": "bad",
+  "reason": "Usually a 3/3 (bloodthirst needs damage first) and sacrifice burn is a one-shot; even at 6/6 it only reaches decent; pass 1 overrated."
+ }
+]
