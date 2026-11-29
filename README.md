@@ -10,6 +10,11 @@ value: your token, ready to put on the battlefield.
   <img src="docs/images/slip-status.png" width="260" alt="The box's status slip showing Wi-Fi, read-only mode and card counts">
 </p>
 
+The story of building it is on my blog:
+[Building a Momir Basic printer](https://jakereeves.dev/posts/momir-basic-printer/). For a
+step-by-step build with the parts list, a wiring diagram and photos, see
+[How to build a Momir Basic printer](https://jakereeves.dev/posts/momir-basic-printer-build-guide/).
+
 ## What it does
 
 - **Every creature card from the history of Magic,** about 18,000 of them, rolled uniformly at
@@ -45,6 +50,9 @@ Everything fits in streamie_weenie's
 case, with two wall plugs. Parts cost about $200 in November 2026.
 
 ## Build your own
+
+The [build guide on my blog](https://jakereeves.dev/posts/momir-basic-printer-build-guide/)
+walks through all of this in one place, with photos. The details live in this repo:
 
 1. **Buy the parts:** [docs/hardware.md](docs/hardware.md) has the shopping list, with links
    and wiring.
