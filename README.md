@@ -1,128 +1,106 @@
 # Momir Vig printer
 
-A device for Magic: The Gathering's **Momir Basic** format: choose a mana value, and it prints a
-random creature card with that mana value on a 58 mm thermal printer, as the token you create.
+A small box for playing Magic: The Gathering's **Momir Basic** format at the table. Turn the knob
+to a mana value and press it, and a thermal printer prints a random creature with that mana
+value: your token, ready to put on the battlefield.
 
-Background research and the build plan are in
-[reports/Momir Vig printer build guide.md](reports/Momir%20Vig%20printer%20build%20guide.md).
-Setting up the Pi: [docs/pi-setup.md](docs/pi-setup.md); problems and fixes: [docs/troubleshooting.md](docs/troubleshooting.md); every change in order, with commands: [docs/build-log.md](docs/build-log.md). Research: how good MV 7–9 creatures are as Momir tokens, [docs/research/mv-ratings.md](docs/research/mv-ratings.md). The hardware plan (Pi 4 and printer in one box, two wall plugs) and the shopping list with
-links and wiring are in [docs/hardware.md](docs/hardware.md). Case notes and remixes are in [cad/](cad/README.md).
+<p align="center">
+  <img src="docs/images/slip-common-curve-filler.png" width="260" alt="A printed slip for Common Curve Filler, a 5/5 with a Momir note">
+  &nbsp;&nbsp;
+  <img src="docs/images/slip-status.png" width="260" alt="The box's status slip showing Wi-Fi, read-only mode and card counts">
+</p>
 
-## Status
+## What it does
 
-| Stage | What | State |
-|---|---|---|
-| 1. Data | Card index, art pre-dithering, slip renderer, per-MV count checks, PNG dry runs | **done** |
-| 2. Bench print | ESC/POS driver (`momir print`, `print-test`); printer wired TTL direct to the Pi at 9600 baud | **done** (2026-11-21) |
-| 3. Controls | KY-040 knob (turn / press / hold), TM1637 display (`momir run`, `--mock` without hardware); starts at boot via systemd | **done** (2026-11-21) |
-| 4. Power | 9 V adapter → panel jack → printer; official USB-C supply → Pi 4 | **done** (bench) |
-| 5. Hardening | Read-only SD card (overlay file system), Wi-Fi power saving off, one-step updates (`deploy/update-pi.sh`) | **done** (2026-11-22) |
-| 6. Enclosure | Print the designer's original body + lid (Printables 1735878); assemble | ready to print |
+- **Every creature card from the history of Magic,** about 18,000 of them, rolled uniformly at
+  random for the chosen mana value (0–16).
+- **Full slips:**
+  - name, cost, dithered art, type line, full rules text and P/T;
+  - back faces for transform and flip cards;
+  - "First printed: set, year, rarity";
+  - the artist credit.
+- **Three pools,** switched by turning the knob below 0:
+  - **serious:** tournament-legal cards;
+  - **funny:** the Un-sets plus very silly joke cards;
+  - **both** together.
+- **Momir-aware.** Cards that don't make sense as a token get a short "Momir:" note. Examples
+  are B.F.M., which spans two cards, and Common Curve Filler, whose number is picked at
+  deckbuilding. See [the funny card review](docs/funny-review.md).
+- **Built for a table, not a desk:**
+  - a status slip for checking Wi-Fi and power without opening the case;
+  - a read-only SD card, so it's safe to unplug at any time;
+  - one-command updates from a computer.
 
-## Setup (PC)
+## How it works
+
+The card data is built on a computer from [Scryfall](https://scryfall.com/)'s bulk data. The art
+is pre-dithered to 1-bit. Both are copied to a **Raspberry Pi 4**, which drives:
+
+- a 58 mm TTL **thermal printer** (Maikrt MC206H) over its serial port;
+- a **TM1637** six-digit display;
+- a **KY-040** rotary encoder (the knob).
+
+Everything fits in streamie_weenie's
+[Momir Basic All-In-One MTG Printer](https://www.printables.com/model/1735878-momir-basic-all-in-one-mtg-printer)
+case, with two wall plugs. Parts cost about $200 in November 2026.
+
+## Build your own
+
+1. **Buy the parts:** [docs/hardware.md](docs/hardware.md) has the shopping list, with links
+   and wiring.
+2. **Print the case:** see [cad/README.md](cad/README.md).
+3. **Set up the Pi:** [docs/pi-setup.md](docs/pi-setup.md) goes from a blank SD card to a
+   working box in seven steps.
+4. **If something goes wrong:** see [docs/troubleshooting.md](docs/troubleshooting.md).
+
+## Try it without hardware
 
 ```bash
 python3 -m venv .venv && .venv/bin/pip install -e '.[dev]'
 ```
 
-## Build the card index
-
 ```bash
-.venv/bin/momir build-data
+.venv/bin/momir build-data && .venv/bin/momir build-art
 ```
 
-This downloads two Scryfall bulk files, cached in `data/cache/`:
-
-- `oracle_cards` (about 26 MB): one entry per card, which the pool is built from;
-- `default_cards` (about 81 MB): every printing, used to find each card's **original printing**.
-
-It then filters the cards to Momir-eligible creatures, writes `data/momir.db`, and runs the checks.
-The filter keeps cards whose **front face** is a creature and that aren't `not_legal` in Vintage.
-It drops tokens, art cards, planes and similar extras, meld results, and creatures that exist only
-on a back face. It deliberately does **not** filter on `games`, because that field describes only
-one printing.
-
-**Funny cards are in, as a separate pool: the Un-sets plus very silly cards.**
-
-- **Every Un-set creature:** Unglued, Unhinged, Unstable, Unsanctioned and Unfinity,
-  silver-border and acorn cards included.
-- **Very silly cards from everything else.** That means playtest sets, Mystery Booster and joke
-  promos, but only those whose rules are a joke: a real booster pack or toy, a 30-minute timer,
-  high-fives, puns that are the mechanic. They're the 136 on the reviewed list in
-  `momir/silly_keep.json`.
-- **Left out:** the plain or merely overpowered ones from those sets, like Maular, the Next
-  Evolution. See [docs/funny-review.md](docs/funny-review.md).
-
-They're flagged `funny_set`. Black-border Unfinity cards count as funny too; regular cards a
-joke set reprinted, like Steamflogger Boss, don't. Digital-only cards and previews of unreleased
-sets stay out, as do Unstable's augments (they can't exist alone) and Little Girl (mana value ½,
-which no X matches). Text-only playtest cards with no illustration print without art. Funny cards
-that printed wrong or made no sense were reviewed and fixed card by card; see
-[docs/funny-review.md](docs/funny-review.md).
-
-`pool` in `momir.ini` picks what the box draws from: `both` (default), `serious` (no funny cards)
-or `funny` (only funny cards). You can also switch while playing by turning the knob below 0.
-
-As of 2026-11-22 the pool is **18,550** entries: 18,076 serious and 474 funny (B.F.M. counts once,
-Common Curve Filler once at each MV 1–9). In the serious
-pool, MV 14 and anything above 16 are empty.
-
-The original printing is the earliest paper printing, with one exception for promos. A promo from
-less than a year before the card's first real set (prerelease, Game Day, FNM, convention) counts
-as a preview of that set, so the set is named. A card that came out as a promo long before any set keeps the promo,
-e.g. Nalathni Dragon (Dragon Con, 1994). Only 4 cards in the pool do.
-
-`momir verify` checks the invariants (MV 13 is only Emrakul, MV 16 is only Draco, Palinchron is
-present, Brisela is absent, …). It also compares per-MV counts with `snapshots/mv_counts.json`.
-A count that drops, or grows by more than a set release could explain, fails the check. After a
-new set release, look at the diff and accept it:
-
 ```bash
-.venv/bin/momir verify --update-snapshot
+.venv/bin/momir run --mock
 ```
 
-## Art
+`--mock` uses the keyboard as the knob and the terminal as the display, and saves slips as PNGs
+in `data/samples/printed/`.
 
-```bash
-.venv/bin/momir build-art --mv 7 8          # some mana values
-.venv/bin/momir build-art --name "Draco"    # specific cards
-.venv/bin/momir build-art                   # everything
-```
+The art download is about 1.4 GB. To skip it, run `momir build-data` only; slips then print
+without art. More is in [docs/development.md](docs/development.md).
 
-This downloads Scryfall art crops to `data/cache/art_src/` (about 75 KB each, roughly 1.4 GB for
-the whole pool). It then resizes them to 384 dots and applies gamma and Atkinson dithering,
-writing 1-bit PNGs to `data/art/` (about 12 KB each, roughly 210 MB in total). Only `data/art/`
-and `data/momir.db` go on the device. To re-tune without downloading again, use
-`--redither --gamma 1.4`, or `--algorithm floyd-steinberg`.
+## Documentation
 
-## Dry-run slips
+All docs are listed in [docs/README.md](docs/README.md). They include the hardware and setup
+guides, troubleshooting, the development guide, and a build log of every change. They also
+include research write-ups:
 
-```bash
-.venv/bin/momir roll 4 --scale 2            # random MV-4 creature -> data/samples/*.png
-.venv/bin/momir render "Delver of Secrets"
-.venv/bin/momir samples                     # edge cases: MV 0/13/14/16, DFC, flip, adventure, longest text
-```
+- how Momir printers are built;
+- how good every MV 7–9 creature is as a token;
+- how the funny pool was curated.
 
-Each slip is 384 × 704 dots, which is 48 × 88 mm, a card's long edge. It shows the name and
-cost, the art, the type line and rules text, and P/T. Transform and flip cards also get their
-back face. The footer has the original printing ("First printed: Urza's Legacy (ULG) 1999 ·
-Rare"), the artist / ™ & © credit, and "MOMIR TOKEN · MV n · 1 of N". The art and artist come
-from Scryfall's chosen printing (usually the best scan), which may be a later one.
-If a card doesn't fit, the layout first drops reminder text, then shrinks the text, then drops
-the art. Rules text is never cut.
+## Credits
 
-## Tests
+- **Case:** [Momir Basic All-In-One MTG Printer](https://www.printables.com/model/1735878-momir-basic-all-in-one-mtg-printer)
+  by **streamie_weenie** (CC BY-NC-SA 4.0).
+- **Card data and images:** [Scryfall](https://scryfall.com/docs/api). Every request sends an
+  identifying User-Agent, and bulk files are cached. This repo doesn't include card data or art;
+  you download your own copy with `momir build-data`.
+- **Development:** built with the help of [Claude Code](https://claude.com/claude-code). Some
+  research steps used Claude subagents; their method, prompts and raw outputs are in
+  [docs/research/](docs/research/).
 
-```bash
-.venv/bin/pytest
-```
+## License
 
-The unit tests use synthetic cards. `tests/test_dataset.py` runs the invariant and snapshot
-checks against the real `data/momir.db` once that file has been built.
+- **Code and docs:** [MIT](LICENSE).
+- **Case remixes in [cad/](cad/):** [CC BY-NC-SA 4.0](cad/LICENSE), following the original
+  model.
 
-## Data and image terms
-
-Card data and images come from [Scryfall](https://scryfall.com/docs/api). Every request sends an
-identifying User-Agent, and bulk files are cached. Card text and art are © Wizards of the Coast,
-and art is © its artists, who are credited on every slip. This is a personal, non-commercial
-project. Don't re-host the bulk data or the art.
+Momir Vig printer is unofficial Fan Content permitted under the
+[Fan Content Policy](https://company.wizards.com/en/legal/fancontentpolicy). Not
+approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the
+Coast. ©Wizards of the Coast LLC. Card art is © its artists, who are credited on every slip.

@@ -84,7 +84,7 @@ ssh -t pi@momir.local 'sudo /usr/local/sbin/momir-rw on && sudo install -m 755 ~
 it printed. But the Pi couldn't be reached over the network:
 
 - `ssh pi@momir.local` failed: "Could not resolve hostname";
-- its old address, 192.168.1.50, didn't answer.
+- its usual address didn't answer.
 
 It stayed that way through clean restarts and with the box right next to the router.
 
@@ -97,8 +97,9 @@ connect.
 
 **How it was diagnosed.**
 
-1. A sweep of every address on the network (192.168.1.1–254; the Mac's netmask is /24) found
-   no device with the Pi's Wi-Fi MAC, `aa:bb:cc:dd:ee:ff`:
+1. A sweep of every address on the home network (a /24, so 254 addresses) found no device with
+   the Pi's Wi-Fi MAC address. Replace `192.168.1` with your network's prefix, and `aa:bb:cc`
+   with the start of the Pi's MAC (from `ip link` on the Pi, or your router's client list):
 
    ```bash
    for i in $(seq 1 254); do (ping -c1 -t1 192.168.1.$i >/dev/null 2>&1) & done; wait; arp -an | grep -i aa:bb:cc
@@ -113,7 +114,7 @@ connect.
    ssh-keygen -F momir.local -l
    ```
 
-3. The router (ASUS router, http://192.168.1.1) was checked.
+3. The router (an ASUS, through its web admin page) was checked.
    - **Its client list is misleading:** it showed "momir" as online with its old address, because
      it remembers devices for a while.
    - **The live station list is reliable:** *System Log → Wireless Log* (`Main_WStatus_Content.asp`)

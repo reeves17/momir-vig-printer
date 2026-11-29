@@ -6,13 +6,13 @@ the project got to its current state and why. Problems and fixes are in
 [troubleshooting.md](troubleshooting.md).
 
 Conventions: Mac commands run in the repo root; the Pi is `pi@momir.local`. Work is committed
-straight to `main` and pushed to GitHub (`reeves17/momir-vig-printer`, private).
+straight to `main` and pushed to GitHub (`reeves17/momir-vig-printer`).
 
 ## 2026-11-16: research, card data, hardware plan, Pi software
 
 | Commit | What |
 |---|---|
-| `489ae04` | Research report ([reports/](../reports/)) and stage 1: card index from Scryfall `oracle_cards`, art dithering, slip renderer, per-MV checks. |
+| `489ae04` | Research report ([research/build-guide.md](research/build-guide.md)) and stage 1: card index from Scryfall `oracle_cards`, art dithering, slip renderer, per-MV checks. |
 | `66a9405` | Battery-powered case remix and parts list (kept as an alternative in [cad/README.md](../cad/README.md)). |
 | `7baeeeb` | Switched to a plugged-in build: the designer's case, unchanged, with two wall plugs. |
 | `c95e045` | Pi 4 1GB, with a shopping list of verified links ([hardware.md](hardware.md)). |
@@ -38,7 +38,7 @@ Commit `a8b3716`.
 - **SD card.** Flashed with Raspberry Pi Imager 2.0.12: Pi OS Lite 64-bit (Debian 13 trixie),
   hostname `momir`, user `pi` with a password, home Wi-Fi, SSH on. `ssh-copy-id pi@momir.local`
   from the Mac.
-- **Root setup.** `deploy/pi-root-setup.sh`, run by the user because `sudo` needs the password:
+- **Root setup.** `deploy/pi-root-setup.sh`, run by hand over `ssh -t` because `sudo` asks for the password:
   full UART on GPIO14/15, DejaVu font, password-free `systemctl poweroff`. Then the venv and
   `momir.ini` (pi-setup.md steps 2–3).
 - **Bench test.** `momir print-test` and `momir print 3` printed; `display-test` showed
@@ -63,7 +63,7 @@ Commit `a8b3716`.
   left `/etc/netplan/` with two empty files. Diagnosed through the router's live station list
   and fixed with `deploy/wifi-repair.sh` from the SD card in the Mac. The full write-up, with
   commands, is in [troubleshooting.md](troubleshooting.md#pi-boots-but-never-joins-wi-fi).
-- **Read-only mode.** `deploy/pi-readonly-setup.sh`, run once by the user, turned on the
+- **Read-only mode.** `deploy/pi-readonly-setup.sh`, run once by hand with sudo, turned on the
   overlay file system, plus the `momir-rw` helper for updates (pi-setup.md step 6).
 - **Updates.** From then on, updates use `deploy/update-pi.sh`.
 
@@ -134,15 +134,15 @@ Two follow-ups in the same session:
   automatically when the joined file is missing or older than its halves
   (`test_build_art_recombines_over_an_old_single_half`). That manual step is no longer needed.
 
-### Enolc, Perfect Clone (same day, after the user spotted it)
+### Enolc, Perfect Clone (same day, caught on a read-through)
 
 - **The miss.** The reviewers had flagged Enolc as broken, but triage filed it as a dud. With no
   commander, its cost and `*/*` are undefined, so its slip didn't make sense.
 - **The fix.** A "Momir:" note in `momir/fixes.py`. The first version (commit `a3daff1`) made it
-  a Clone: a copy of another creature you control, keeping its name. The user pointed out
-  that's too strong. At MV 0, Momir costs no mana (just a discarded land), so it was a free copy
+  a Clone: a copy of another creature you control, keeping its name. That turned out to be too
+  strong. At MV 0, Momir costs no mana (just a discarded land), so it was a free copy
   of your best creature, far beyond any other MV 0 roll. The options were a Clone moved to MV 4,
-  or an honest dud. The user chose the dud. The note now reads "there are no commanders, so it
+  or an honest dud, and the dud was chosen. The note now reads "there are no commanders, so it
   copies nothing. It's a 0/0 and dies", and `verify` checks that it's still at MV 0 with its
   note.
 - **The pool-wide scan.** Every funny card was scanned for undefined cost or stats. Only Enolc
@@ -157,7 +157,7 @@ Two follow-ups in the same session:
 
 ### B.F.M. note (same day)
 
-- **Why.** The user asked what happens when B.F.M. is rolled. As a token it's one 99/99 that
+- **Why.** The question came up of what happens when B.F.M. is rolled. As a token it's one 99/99 that
   can only be blocked by three or more creatures. Two of its sentences ("you must cast both
   B.F.M. cards…" and "sacrifice the other") are about the real two-card set, and do nothing
   for a token that isn't cast.
@@ -172,7 +172,7 @@ Two follow-ups in the same session:
 
 ### MV 7-9 card ratings (research, no code change to the box)
 
-- **The ask.** The user asked for Sonnet agents to rate every creature at MV 7, 8 and 9 as
+- **The ask.** Have Sonnet agents rate every creature at MV 7, 8 and 9 as
   bad, decent or good, anchored on "an 8 mana 8/8 is decent".
 - **The rounds:**
   1. pass 1, eight agents;
@@ -186,7 +186,7 @@ Two follow-ups in the same session:
 
 ### Doctor Strange, Master of Magic removed (same day)
 
-- **Why.** The user asked for it out of the funny pool as "not interesting": a 2/3 flier whose
+- **Why.** Taken out of the funny pool as "not interesting": a 2/3 flier whose
   other abilities need cast spells.
 - **How.** `momir/fixes.py` gained an `EXCLUDE` list, with a reason for each card. `momir
   verify` fails if an excluded card comes back. There's a test for it.
@@ -199,7 +199,7 @@ Two follow-ups in the same session:
 
 ### Funny pool: only Un-sets and very silly cards (same day)
 
-- **Why.** The user wanted only Un-set cards and very silly cards; the playtest sets had plain or
+- **Why.** The funny pool should be only Un-set cards and very silly cards; the playtest sets had plain or
   overpowered ones like Maular.
 - **The classification.** Four Sonnet subagents classified the 565 funny cards without an Un-set
   printing as keep or drop. The keep list was then reviewed by hand, with four overrides.
@@ -214,6 +214,32 @@ Two follow-ups in the same session:
 ```bash
 .venv/bin/momir build-data && .venv/bin/momir verify --update-snapshot
 ```
+
+## 2026-11-29: public release
+
+The repo was made public, so it was cleaned up for outside readers:
+
+- **Private details removed.** Home Wi-Fi network names, the router model, the Pi's MAC address,
+  home-network IP addresses and a time-zone hint were in the docs, a test and two scripts.
+  They're replaced with generic examples (`HomeNet`, `192.168.1.50`), and the Wi-Fi repair
+  report now lists the strongest networks instead of named ones. They were also in three older
+  commits, so the history was rewritten with `git filter-repo --replace-text` and force-pushed.
+  Commit IDs before this entry changed.
+- **Docs reorganized:**
+  - the README rewritten for visitors: what it is, how to build one, try it without hardware,
+    credits, license;
+  - the developer material moved to [development.md](development.md);
+  - a docs index at [docs/README.md](README.md);
+  - the research report and notes moved from `reports/` and `research_notes/` into
+    [research/](research/);
+  - wording that read like a chat log rewritten neutrally.
+- **Licensing:** MIT for code and docs ([LICENSE](../LICENSE)), and CC BY-NC-SA 4.0 for the case
+  remixes ([cad/LICENSE](../cad/LICENSE)), following the original model. The Wizards of the
+  Coast Fan Content Policy notice is in the README.
+- **Example slips** in `docs/images/` are rendered without card art (Scryfall asks that art not
+  be re-hosted), and with placeholder network data.
+- **CI.** GitHub Actions runs the tests on Python 3.9 and 3.13
+  (`.github/workflows/tests.yml`); the dataset checks skip without a card index.
 
 ## Updating the box (any time)
 

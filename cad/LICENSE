@@ -1,0 +1,17 @@
+The case files in this folder (remix.py, preview.py, the STL files and preview
+images in out/) are remixes of:
+
+  "Momir Basic All-In-One MTG Printer" by streamie_weenie
+  https://www.printables.com/model/1735878-momir-basic-all-in-one-mtg-printer
+  licensed under CC BY-NC-SA 4.0
+
+and are themselves licensed under the Creative Commons
+Attribution-NonCommercial-ShareAlike 4.0 International License (CC BY-NC-SA 4.0):
+https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+You may share and adapt them, but you must credit streamie_weenie (the original
+model) and this project, you may not use them for commercial purposes, and you
+must share your adaptations under the same license.
+
+The original model's files are not included here; remix.py downloads them into
+cad/vendor/ (ignored by git). Get them from the Printables page above.

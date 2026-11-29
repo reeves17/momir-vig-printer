@@ -33,13 +33,13 @@ what was fixed, and how to repeat it after a new joke set comes out.
      a frame baked into the art.
    - **Leave it** when the card is merely weak or inert as a token, because regular Momir works
      the same way: 0/0 X creatures die, "when you cast" never triggers, commander-only text does
-     nothing.
+     nothing. That covers Hydradoodle, Sawtooth Avenger, The Spike Cactus, Trapeze Artist,
+     sticker, ticket, Attraction and Contraption cards, conjure, and Rulebreaker text.
    - **But a card whose cost or stats don't exist in Momir is never "just a dud".** Examples are
      stats that come from a commander or are chosen during deckbuilding. These always need a
-     fix. Enolc, Perfect Clone was wrongly filed as a dud in the first triage, and the user
-     caught it. `scripts/funny_review_export.py` now lists every such card that has no fix
-     ("undefined cost or stats with no fix"), and that list must be empty. That covers Hydradoodle, Sawtooth Avenger, The Spike Cactus, Trapeze Artist,
-     sticker, ticket, Attraction and Contraption cards, conjure, and Rulebreaker text.
+     fix. Enolc, Perfect Clone was wrongly filed as a dud in the first triage and was caught on
+     a later read-through. `scripts/funny_review_export.py` now lists every such card that has
+     no fix ("undefined cost or stats with no fix"), and that list must be empty.
 
 ## What was fixed
 
@@ -66,7 +66,7 @@ Card fixes, in `momir/fixes.py`:
 
 ## Only Un-sets and very silly cards (2026-11-22)
 
-**The user's call:** "only unset cards and very silly cards". The rest of the funny pool had cards
+**The decision:** only Un-set cards and very silly cards. The rest of the funny pool had cards
 that are just overpowered or plain, like Maular, the Next Evolution, a 10/10 Rulebreaker.
 
 **How it was decided:**
@@ -112,7 +112,7 @@ To add or remove a card, edit `momir/silly_keep.json` (name → reason) and rebu
 
 | Card | Why |
 |---|---|
-| Doctor Strange, Master of Magic | 2026-11-22, the user's call: "not interesting". It's a 2/3 flier from Secret Lair Countdown whose other abilities need you to cast spells, which never happens in Momir. The regular Doctor Strange, Surgeon stays in the serious pool. |
+| Doctor Strange, Master of Magic | 2026-11-22: "not interesting". It's a 2/3 flier from Secret Lair Countdown whose other abilities need you to cast spells, which never happens in Momir. The regular Doctor Strange, Surgeon stays in the serious pool. |
 
 `momir verify` checks that the B.F.M., Common Curve Filler, Awoken Nephilim and Enolc fixes are
 still applied after every rebuild, and `tests/test_fixes.py` covers each fix.

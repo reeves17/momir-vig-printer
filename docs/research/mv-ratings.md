@@ -1,7 +1,7 @@
 # How good are the MV 7, 8 and 9 creatures as Momir tokens?
 
 Every creature at mana value 7, 8 and 9 in the box's pool (931 cards, both pools, as of
-2026-11-22) was rated **bad**, **decent** or **good** as a Momir token. The anchor is the user's:
+2026-11-22) was rated **bad**, **decent** or **good** as a Momir token. The anchor:
 **a vanilla N/N at MV N is decent** (an 8/8 for 8). Ratings were done by Claude Sonnet subagents
 in several rounds and checked for consistency.
 

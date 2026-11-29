@@ -1,6 +1,6 @@
 """Which Scryfall oracle objects belong in the Momir pool, and what to print for them.
 
-Rules (see reports/Momir Vig printer build guide.md):
+Rules (see docs/research/build-guide.md):
 
 * Momir makes a token copy of a random *creature card* with mana value X.
   Off the battlefield a card has its front face's characteristics (split cards

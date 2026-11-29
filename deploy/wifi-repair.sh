@@ -75,8 +75,8 @@ for i in $(seq 1 45); do
 done
 run nmcli radio
 run nmcli -f GENERAL.STATE,GENERAL.CONNECTION,IP4.ADDRESS dev show wlan0
-echo; echo "\$ nmcli dev wifi list   (home networks only)"
-nmcli -f SSID,CHAN,SIGNAL,SECURITY dev wifi list 2>&1 | grep -E '^SSID|HomeNet|HomeNet-2G'
+echo; echo "\$ nmcli dev wifi list   (strongest 15)"
+nmcli -f SSID,CHAN,SIGNAL,SECURITY dev wifi list 2>&1 | head -16
 run iw dev wlan0 link
 run journalctl -b --no-pager -u NetworkManager -n 60
 
