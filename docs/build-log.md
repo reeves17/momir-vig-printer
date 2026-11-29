@@ -238,8 +238,9 @@ The repo was made public, so it was cleaned up for outside readers:
   Coast Fan Content Policy notice is in the README.
 - **Example slips** in `docs/images/` are rendered without card art (Scryfall asks that art not
   be re-hosted), and with placeholder network data.
-- **CI.** GitHub Actions runs the tests on Python 3.9 and 3.13
-  (`.github/workflows/tests.yml`); the dataset checks skip without a card index.
+- **CI.** GitHub Actions runs the tests on Python 3.10 and 3.13
+  (`.github/workflows/tests.yml`); the dataset checks skip without a card index. The first run
+  also tried 3.9, which the Ubuntu 26.04 runner no longer has; 3.9 is still tested locally.
 
 ## Updating the box (any time)
 
